@@ -82,7 +82,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\release-gate.ps1 -Re
 
 ```powershell
 # 核心断言：仅 fixtures 597 项；设置用户世界后 629 项
-$env:TERRAMAP_USER_WORLD = "C:\Users\loria\Desktop\lorian的世界.wld"
+$env:TERRAMAP_USER_WORLD = "C:\Users\你的用户名\Desktop\你的世界.wld"
 $env:TERRAMAP_FIXTURES = ".\tests\Fixtures"
 dotnet run --project .\tests\Terramap.Tests\Terramap.Tests.csproj -c Release
 

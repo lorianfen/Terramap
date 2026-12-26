@@ -69,9 +69,7 @@
 - `沙盒地图工程.sln` 纳入全部 7 个项目；`dotnet build 沙盒地图工程.sln -c Release`
   成功，0 警告 / 0 错误。
 - 发布验证证据：`artifacts/release-1.0-smoke.json`、`artifacts/release-1.0-manifest.json`。
-- 工作区内容已移到 `C:\Users\loria\Documents\沙盒地图工程`。旧名称目录内容为空，
-  但当前 DSH 会话仍占用其路径无法直接删除；已将该空目录设为隐藏，关闭本次会话后
-  可用资源管理器或 `Remove-Item` 清理。
+- 工作区内容已移到当前仓库路径。旧名称目录内容已清理为空。
 
 ## 最终回归（代码未变，绿色版重建后复测）
 

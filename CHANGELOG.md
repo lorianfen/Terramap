@@ -22,7 +22,7 @@
 - 世界信息字段 **“已有 NPC 名称” → “已有 NPC”**（界面、测试期望和当前文档同步）。
 - **默认导出只写 PNG，不再写 `<stem>.report.json`。** 之前默认生成的 `.report.json` 是机器可读的导出审计/复现数据（世界/图像元数据、图像 SHA-256、数据表 ID、ItemLocator 扫描统计、6 条数据层断言）。它不影响地图查看，但可用于校验、回归和问题复现，因此保留为显式可选的 `export ... --report <json>`；GUI 与默认 CLI export 不再产生 JSON。
 - 默认导出会安全清理同主名的旧 Terramap report（仅删除 schema/tool/world/image.fileName 匹配的旧文件）；`.markers.json` 仍不生成。
-- 清理 `C:\Users\loria\Documents\泰拉自动化工程` 下的构建副本、smoke 输出、临时目录和旧 GUI DLL 备份；清理后该文件夹为空。
+- 清理开发期临时构建目录下的构建副本、smoke 输出、临时目录和旧 GUI DLL 备份；清理后该目录为空。
 
 ## 阶段 14 — 测距端点、删除用户标记与导出标记清理（左导航调整随后撤销）
 

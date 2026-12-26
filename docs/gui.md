@@ -16,7 +16,7 @@
 .\terramap.cmd
 
 # 也可以把世界路径作为参数传入
-.\terramap.cmd "C:\Users\loria\Desktop\lorian的世界.wld"
+.\terramap.cmd "C:\Users\你的用户名\Desktop\你的世界.wld"
 ```
 
 - 项目 TFM 是 `net8.0-windows`、`UseWPF=true`，需要 `Microsoft.WindowsDesktop.App 8`。入口是 `artifacts/gui/Terramap.Gui.exe`（framework-dependent）。
