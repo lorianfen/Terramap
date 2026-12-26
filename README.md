@@ -7,7 +7,7 @@
 
 Terramap 是一个面向 Windows 的只读 Terraria 世界浏览器、分析器和地图导出工具。它包含 WPF 桌面界面与命令行程序 `terrascope`，支持 Terraria 世界格式版本 194–329（1.3.5.3–1.4.6.2）。它不会写回 `.wld`；不实现世界生成，也不解析 tModLoader 的 `.twld` 或 mod 内容。
 
-![Terramap 地图界面](site/assets/screenshot-map.png)
+![Terramap 地图界面](docs/assets/screenshot-map.png)
 
 ## 特性
 
@@ -106,7 +106,7 @@ GUI smoke 代码全部在 `#if SMOKE_TESTS` 内，只有 `-p:SmokeTests=true` �
 - `data/`：可替换的 JSON 目录、颜色与贴图选帧元数据。
 - `tests/`：单元/集成、CLI 进程测试与基准。
 - `docs/`：技术说明、许可与版本历史。
-- `site/`：GitHub Pages 中文主页与截图资源。
+- `docs/`：技术文档、许可与 GitHub Pages 中文主页（`docs/index.html`）。
 - `artifacts/`：本地构建、验证证据与发布清单（不纳入 Git）。
 
 1.1 的性能取舍与发布验证见 [docs/optimization-1.1.md](docs/optimization-1.1.md)。
