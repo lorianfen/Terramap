@@ -65,5 +65,5 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\release-gate.ps1 -Re
 - 独立 `SmokeTests=true` GUI smoke 通过：`smokePassed=true`、stage14/stage10/search 通过、`reportExists=false`，默认 1px PNG SHA-256 保持 `bb8a94a8e7a54db7144e9147111cf9ffaffb4bf04c5582dc5ddb6e11af215c7b`。
 - 对最终绿色版直接运行 CLI `export --pixels-per-tile 1`，PNG 哈希同为上述值，且未产生 report。
 - 最终绿色版正常启动可达主窗口。与清理前相比，文件从 55,925,795 B 降到 **55,356,449 B**；zip 从 31,474,266 B 降到 **31,264,952 B**（R2R 保留）。
-- 最终 `Terramap_v1.1_绿色版.zip` SHA-256：`FE7F3BBB059ED6B749719B6A7E724EE1F6BBBF516FDF6CD3969869A3ECED9BD3`。
+- 最终 GitHub 附件 `Terramap-v1.1.0-win-x64-green.zip` SHA-256：`FE7F3BBB059ED6B749719B6A7E724EE1F6BBBF516FDF6CD3969869A3ECED9BD3`。
 - 最终 manifest 41 项、目录 42 个文件（含 SHA256SUMS），zip 42 entries，无 `portable-data`。证据在 `artifacts/stage17/`。

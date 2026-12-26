@@ -23,7 +23,7 @@ Terramap 是一个面向 Windows 的只读 Terraria 世界浏览器、分析器�
 
 ## 运行
 
-从 [Releases](https://github.com/LorianFen/Terramap/releases/latest) 下载 `Terramap_v1.1_绿色版.zip`，解压后的文件夹是 `Terramap_v1.1_绿色版`。需要 Windows 10/11 x64 与 **Microsoft .NET 8 Desktop Runtime (x64)**（含 Microsoft.WindowsDesktop.App 8）；发布包不内嵌运行时。
+从 [Releases](https://github.com/LorianFen/Terramap/releases/latest) 下载 `Terramap-v1.1.0-win-x64-green.zip`，解压后的文件夹是 `Terramap_v1.1_绿色版`。需要 Windows 10/11 x64 与 **Microsoft .NET 8 Desktop Runtime (x64)**（含 Microsoft.WindowsDesktop.App 8）；发布包不内嵌运行时。
 
 - 推荐双击 `启动Terramap.cmd`。脚本会检查 .NET 运行时，缺失时给中文提示并打开官方下载页。
 - 也可直接运行 `Terramap.Gui.exe`，或把世界路径作为参数传入。

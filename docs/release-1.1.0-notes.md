@@ -4,7 +4,7 @@ Terramap 是一个只读的《泰拉瑞亚》世界地图浏览器、分析器�
 
 ## 下载
 
-- 发布附件：`Terramap_v1.1_绿色版.zip`
+- 发布附件：`Terramap-v1.1.0-win-x64-green.zip`（解压后文件夹：`Terramap_v1.1_绿色版`）
 - 要求：Windows 10 / 11 x64，安装 Microsoft .NET 8 Desktop Runtime（x64）
 - 使用：解压后运行 `启动Terramap.cmd`
 - 作者：lorian
