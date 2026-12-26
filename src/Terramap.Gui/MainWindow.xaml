@@ -1,0 +1,1035 @@
+<Window x:Class="Terramap.Gui.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:Terramap.Gui.Controls"
+        Title="Terramap — Terraria 世界浏览器"
+        Icon="Assets/Terramap.ico"
+        Width="1340" Height="840"
+        MinWidth="1120" MinHeight="680"
+        WindowStartupLocation="CenterScreen"
+        Background="{DynamicResource Brush.WindowBackground}"
+        Foreground="{DynamicResource Brush.TextPrimary}"
+        FontFamily="{DynamicResource AppFontFamily}"
+        FontSize="15"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True"
+        TextOptions.TextFormattingMode="Display"
+        AllowDrop="True"
+        PreviewKeyDown="OnPreviewKeyDown"
+        DragOver="OnWindowDragOver"
+        Drop="OnWindowDrop"
+        Closing="OnWindowClosing">
+    <Grid x:Name="RootLayout">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Windows 10 Settings-style navigation pane -->
+        <Border Grid.Column="0"
+                Background="{DynamicResource Brush.PaneBackground}"
+                BorderBrush="{DynamicResource Brush.WindowDivider}"
+                BorderThickness="0,0,1,0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="0" Margin="16,22,16,18">
+                    <StackPanel Orientation="Horizontal">
+                        <Border Width="34" Height="34" CornerRadius="4"
+                                Background="{DynamicResource Brush.Accent}">
+                            <TextBlock Text="&#xE81D;" Style="{StaticResource GlyphStyle}"
+                                       FontSize="19"
+                                       Foreground="{DynamicResource Brush.AccentForeground}"
+                                       HorizontalAlignment="Center" />
+                        </Border>
+                        <StackPanel Margin="11,0,0,0" VerticalAlignment="Center">
+                            <TextBlock Text="Terramap" FontSize="19" FontWeight="SemiBold" />
+                            <TextBlock Text="Terraria 世界浏览器" FontSize="13"
+                                       Foreground="{DynamicResource Brush.TextSecondary}" />
+                        </StackPanel>
+                    </StackPanel>
+                </StackPanel>
+
+                <StackPanel Grid.Row="1" Margin="8,0">
+                    <TextBlock Text="导航" Margin="13,0,0,8"
+                               Style="{StaticResource CaptionStyle}" />
+
+                    <RadioButton x:Name="NavMap" GroupName="NavigationGroup"
+                                 Style="{StaticResource NavRadioStyle}"
+                                 IsChecked="True" Tag="map"
+                                 AutomationProperties.Name="地图浏览">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE81D;" Style="{StaticResource GlyphStyle}"
+                                       FontSize="18" Width="26" />
+                            <TextBlock Text="地图浏览" FontSize="15" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavWorld" GroupName="NavigationGroup"
+                                 Style="{StaticResource NavRadioStyle}"
+                                 Tag="world" AutomationProperties.Name="世界信息">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE774;" Style="{StaticResource GlyphStyle}"
+                                       FontSize="18" Width="26" />
+                            <TextBlock Text="世界信息" FontSize="15" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavAbout" GroupName="NavigationGroup"
+                                 Style="{StaticResource NavRadioStyle}"
+                                 Tag="about" AutomationProperties.Name="指南与关于">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE946;" Style="{StaticResource GlyphStyle}"
+                                       FontSize="18" Width="26" />
+                            <TextBlock Text="指南与关于" FontSize="15" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </RadioButton>
+                </StackPanel>
+
+                <StackPanel Grid.Row="2" Margin="14,12,14,18">
+                    <Border Height="1" Background="{DynamicResource Brush.WindowDivider}"
+                            Margin="0,0,0,14" />
+                    <TextBlock Text="当前世界" Style="{StaticResource CaptionStyle}" />
+                    <TextBlock x:Name="NavWorldName" Text="尚未打开世界"
+                               Margin="0,4,0,0" FontWeight="SemiBold"
+                               TextTrimming="CharacterEllipsis" />
+                    <TextBlock x:Name="NavWorldMeta" Text="Ctrl+O 打开 .wld"
+                               Margin="0,3,0,0"
+                               Style="{StaticResource CaptionStyle}"
+                               TextTrimming="CharacterEllipsis" />
+                    <TextBlock Text="本地只读解析 · 不上传数据"
+                               Margin="0,16,0,0"
+                               Style="{StaticResource CaptionStyle}"
+                               Foreground="{DynamicResource Brush.TextTertiary}" />
+                    <TextBlock x:Name="FontFallbackNotice" Visibility="Collapsed"
+                               Text="内嵌字体不可用，已回退到 Microsoft YaHei UI。"
+                               Margin="0,10,0,0"
+                               Style="{StaticResource CaptionStyle}"
+                               Foreground="{DynamicResource Brush.Error}"
+                               FontWeight="SemiBold"
+                               TextWrapping="Wrap"
+                               AutomationProperties.Name="字体回退提示" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <!-- Page heading + persistent open-world action -->
+            <Grid x:Name="PageHeaderGrid" Grid.Row="0" Margin="32,24,32,18">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <StackPanel x:Name="PageHeadingPanel">
+                    <TextBlock x:Name="PageTitleText" Text="地图浏览"
+                               FontSize="27" FontWeight="SemiBold"
+                               TextWrapping="Wrap" />
+                    <TextBlock x:Name="PageSubtitleText"
+                               Text="在世界上拖动、缩放，实时查看原始图格的颜色。"
+                               Margin="0,5,0,0"
+                               Foreground="{DynamicResource Brush.TextSecondary}"
+                               TextWrapping="Wrap" />
+                </StackPanel>
+
+                <WrapPanel x:Name="HeaderActionsPanel" Grid.Column="1"
+                           Orientation="Horizontal"
+                           HorizontalAlignment="Right"
+                           VerticalAlignment="Center">
+
+                    <Button x:Name="HeaderOpenButton" Margin="0,0,8,0"
+                            Style="{StaticResource SecondaryButtonStyle}"
+                            Click="OnOpenWorldClick" ToolTip="Ctrl+O"
+                            AutomationProperties.Name="打开世界">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE8E5;" Style="{StaticResource GlyphStyle}"
+                                       FontSize="16" Width="23" />
+                            <TextBlock x:Name="HeaderOpenText" Text="打开世界" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="HeaderSaveWindowButton" Margin="0,0,8,0"
+                            Style="{StaticResource SecondaryButtonStyle}"
+                            Click="OnSaveViewportClick"
+                            AutomationProperties.Name="保存窗口">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE74E;" Style="{StaticResource GlyphStyle}"
+                                       FontSize="16" Width="22" />
+                            <TextBlock x:Name="HeaderSaveWindowText" Text="保存窗口" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </Button>
+                    <Button x:Name="HeaderExportMapButton"
+                            Style="{StaticResource PrimaryButtonStyle}"
+                            Click="OnExportMapClick"
+                            AutomationProperties.Name="导出地图">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="&#xE896;" Style="{StaticResource GlyphStyle}"
+                                       FontSize="16" Width="22" />
+                            <TextBlock x:Name="HeaderExportMapText" Text="导出地图" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </Button>
+                    <Border x:Name="ExportBusyPanel"
+                            Visibility="Collapsed"
+                            Background="{DynamicResource Brush.AccentSoft}"
+                            BorderBrush="{DynamicResource Brush.AccentBorder}"
+                            BorderThickness="1"
+                            CornerRadius="4"
+                            Padding="10,4,4,4">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock x:Name="ExportBusySpinner"
+                                       Text="&#xE72C;"
+                                       Style="{StaticResource GlyphStyle}"
+                                       FontSize="16"
+                                       Width="20"
+                                       Foreground="{DynamicResource Brush.Accent}"
+                                       RenderTransformOrigin="0.5,0.5">
+                                <TextBlock.RenderTransform>
+                                    <RotateTransform Angle="0" />
+                                </TextBlock.RenderTransform>
+                                <TextBlock.Triggers>
+                                    <EventTrigger RoutedEvent="FrameworkElement.Loaded">
+                                        <BeginStoryboard>
+                                            <Storyboard>
+                                                <DoubleAnimation
+                                                    Storyboard.TargetProperty="(UIElement.RenderTransform).(RotateTransform.Angle)"
+                                                    From="0" To="360"
+                                                    Duration="0:0:0.9"
+                                                    RepeatBehavior="Forever" />
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </EventTrigger>
+                                </TextBlock.Triggers>
+                            </TextBlock>
+                            <TextBlock x:Name="ExportBusyText"
+                                       Text="正在导出地图…"
+                                       VerticalAlignment="Center"
+                                       Margin="2,0,8,0" />
+                            <Button x:Name="HeaderCancelExportButton"
+                                    Content="取消"
+                                    Style="{StaticResource GhostButtonStyle}"
+                                    Click="OnCancelExportClick"
+                                    AutomationProperties.Name="取消导出地图" />
+                        </StackPanel>
+                    </Border>
+                </WrapPanel>
+            </Grid>
+
+            <Grid Grid.Row="1">
+                <!-- MAP PAGE -->
+                <Grid x:Name="MapPage" Margin="32,0,32,20">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="320" />
+                    </Grid.ColumnDefinitions>
+
+                    <Border x:Name="PageNoticeBar"
+                            Grid.Row="0" Grid.ColumnSpan="2"
+                            Visibility="Collapsed"
+                            Margin="0,0,0,12"
+                            Padding="12,8"
+                            Background="{DynamicResource Brush.BadgeBackground}"
+                            BorderBrush="{DynamicResource Brush.CardBorder}"
+                            BorderThickness="1"
+                            CornerRadius="3">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock x:Name="PageNoticeText"
+                                       VerticalAlignment="Center"
+                                       TextWrapping="Wrap"
+                                       Foreground="{DynamicResource Brush.TextSecondary}" />
+                            <StackPanel Grid.Column="1" Orientation="Horizontal"
+                                        Margin="12,0,0,0" VerticalAlignment="Center">
+                                <Button x:Name="ChooseTextureButton"
+                                        Content="选择安装目录…"
+                                        Style="{StaticResource GhostButtonStyle}"
+                                        Visibility="Collapsed"
+                                        Click="OnChooseTextureClick"
+                                        AutomationProperties.Name="选择 Terraria 安装目录" />
+                                <Button x:Name="RetryTextureButton"
+                                        Content="重新检测"
+                                        Style="{StaticResource GhostButtonStyle}"
+                                        Visibility="Collapsed"
+                                        Margin="4,0,0,0"
+                                        Click="OnRetryTextureClick" />
+                                <Button x:Name="DismissNoticeButton"
+                                        Content="关闭"
+                                        Style="{StaticResource GhostButtonStyle}"
+                                        Visibility="Collapsed"
+                                        Margin="4,0,0,0"
+                                        Click="OnDismissNoticeClick" />
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+
+                    <Border Grid.Row="1" Grid.Column="0" Style="{StaticResource CardStyle}" Padding="0">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+
+                            <Border Grid.Row="0" Padding="16,12"
+                                    BorderBrush="{DynamicResource Brush.CardBorder}"
+                                    BorderThickness="0,0,0,1">
+                                <Grid>
+                                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                        <TextBlock Text="实时视口" Style="{StaticResource SectionTitleStyle}" />
+                                        <Button x:Name="MeasureButton"
+                                                Content="测距"
+                                                Margin="12,0,0,0"
+                                                Style="{StaticResource GhostButtonStyle}"
+                                                Click="OnMeasureClick"
+                                                ToolTip="两点测距（左键取点，右键或 Esc 取消）"
+                                                AutomationProperties.Name="测距工具" />
+                                        <Border x:Name="MeasureReadoutPanel"
+                                                Margin="12,0,0,0"
+                                                Style="{StaticResource OverlayPillBorderStyle}"
+                                                VerticalAlignment="Center"
+                                                IsHitTestVisible="False"
+                                                Visibility="Collapsed">
+                                            <TextBlock x:Name="MeasureReadoutText"
+                                                       Style="{StaticResource OverlayPillTextStyle}" />
+                                        </Border>
+                                    </StackPanel>
+                                    <StackPanel x:Name="ZoomPanel" Orientation="Horizontal"
+                                                HorizontalAlignment="Right" VerticalAlignment="Center"
+                                                ToolTip="最小缩放为适应窗口，最大 4×；滚轮以鼠标位置为锚">
+                                        <TextBlock Text="缩放" Margin="0,0,9,0"
+                                                   VerticalAlignment="Center"
+                                                   Style="{StaticResource CaptionStyle}" />
+                                        <Button x:Name="FitButton" Content="适应窗口"
+                                                Style="{StaticResource GhostButtonStyle}"
+                                                Click="OnFitClick" Margin="0,0,6,0"
+                                                ToolTip="适应窗口（F）"
+                                                AutomationProperties.Name="适应窗口" />
+                                        <Button x:Name="ZoomOneButton" Content="1×"
+                                                Style="{StaticResource GhostButtonStyle}"
+                                                Click="OnZoomPresetClick" Tag="1"
+                                                ToolTip="1×（每图格 16 像素）"
+                                                AutomationProperties.Name="1×" />
+                                        <Button x:Name="ZoomHalfButton" Content="0.5×"
+                                                Style="{StaticResource GhostButtonStyle}"
+                                                Click="OnZoomPresetClick" Tag="0.5"
+                                                ToolTip="0.5×（每图格 8 像素）"
+                                                AutomationProperties.Name="0.5×" />
+                                        <Button x:Name="RecenterButton" Style="{StaticResource GhostButtonStyle}"
+                                                Click="OnRecenterClick" Margin="6,0,0,0"
+                                                ToolTip="出生点（Home 键）"
+                                                AutomationProperties.Name="出生点">
+                                            <StackPanel Orientation="Horizontal">
+                                                <TextBlock Text="&#xE80F;" Style="{StaticResource GlyphStyle}"
+                                                           FontSize="15" Width="21" />
+                                                <TextBlock x:Name="SpawnButtonText" Text="出生点" VerticalAlignment="Center" />
+                                            </StackPanel>
+                                        </Button>
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+
+                            <Border Grid.Row="1" Background="{DynamicResource Brush.MapSurround}"
+                                    ClipToBounds="True">
+                                <Grid>
+                                    <controls:ViewportCanvas x:Name="MapCanvas"
+                                                             AutomationProperties.Name="世界视口" />
+                                    <Canvas x:Name="SearchFlashLayer" IsHitTestVisible="False">
+                                        <Rectangle x:Name="SearchFlashRectangle"
+                                                   Visibility="Collapsed"
+                                                   Style="{StaticResource SearchHighlightRectangleStyle}" />
+                                    </Canvas>
+                                    <Canvas x:Name="MeasurementLayer" IsHitTestVisible="False">
+                                        <Rectangle x:Name="MeasureRegionOutline"
+                                                   Visibility="Collapsed"
+                                                   Style="{StaticResource MeasurementRegionRectangleStyle}" />
+                                    </Canvas>
+                                    <Border x:Name="ViewportOverlayPanel"
+                                            HorizontalAlignment="Left" VerticalAlignment="Top"
+                                            Margin="16"
+                                            Style="{StaticResource OverlayPillBorderStyle}">
+                                        <TextBlock x:Name="MapOverlayText"
+                                                   Style="{StaticResource OverlayPillTextStyle}" />
+                                    </Border>
+                                    <Border x:Name="MinimapPanel"
+                                            HorizontalAlignment="Left"
+                                            VerticalAlignment="Bottom"
+                                            Margin="16,0,0,16"
+                                            Padding="3"
+                                            CornerRadius="4"
+                                            Background="{DynamicResource Brush.OverlayBackdrop}"
+                                            Visibility="Collapsed">
+                                        <Grid x:Name="MinimapHost"
+                                              ClipToBounds="True"
+                                              Cursor="Hand">
+                                            <Image x:Name="MinimapImage"
+                                                   Stretch="Fill"
+                                                   SnapsToDevicePixels="True"
+                                                   RenderOptions.BitmapScalingMode="NearestNeighbor"
+                                                   AutomationProperties.Name="世界鸟瞰小地图" />
+                                            <Canvas x:Name="MinimapOverlayCanvas"
+                                                    Background="Transparent"
+                                                    MouseLeftButtonDown="OnMinimapMouseDown"
+                                                    MouseMove="OnMinimapMouseMove"
+                                                    MouseLeftButtonUp="OnMinimapMouseUp"
+                                                    LostMouseCapture="OnMinimapLostMouseCapture">
+                                                <Rectangle x:Name="MinimapViewportRect"
+                                                           Fill="#33FFFF00"
+                                                           Stroke="#FFFFD21F"
+                                                           StrokeThickness="1.5"
+                                                           IsHitTestVisible="False" />
+                                            </Canvas>
+                                        </Grid>
+                                    </Border>
+                                    <Border HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                                            Margin="16" Padding="10,6" CornerRadius="4"
+                                            Background="{DynamicResource Brush.OverlayBackdrop}">
+                                        <TextBlock Text="左键单击固定 · 拖动平移 · 滚轮缩放"
+                                                   Foreground="{DynamicResource Brush.OverlayForeground}"
+                                                   FontSize="13" />
+                                    </Border>
+                                </Grid>
+                            </Border>
+
+                        </Grid>
+                    </Border>
+
+                    <ScrollViewer x:Name="MapSidebarScroll" Grid.Row="1" Grid.Column="1" Margin="20,0,0,0"
+                                  VerticalScrollBarVisibility="Auto"
+                                  HorizontalScrollBarVisibility="Disabled">
+                        <StackPanel>
+
+                            <Border x:Name="SearchCard" Style="{StaticResource CardStyle}" Padding="18,16"
+                                    Margin="0,0,0,16">
+                                <StackPanel>
+                                    <TextBlock Text="搜索定位" Style="{StaticResource SectionTitleStyle}" />
+                                    <Grid Margin="0,8,0,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBox x:Name="SearchBox"
+                                                 Padding="8,5"
+                                                 Background="{DynamicResource Brush.BadgeBackground}"
+                                                 BorderBrush="{DynamicResource Brush.CardBorder}"
+                                                 BorderThickness="1"
+                                                 Foreground="{DynamicResource Brush.TextPrimary}"
+                                                 ToolTip="输入图格名或物品名"
+                                                 AutomationProperties.Name="搜索图格或物品"
+                                                 TextChanged="OnSearchBoxTextChanged"
+                                                 KeyDown="OnSearchBoxKeyDown" />
+                                        <TextBlock x:Name="SearchPlaceholder"
+                                                   Text="物品"
+                                                   Margin="11,0,0,0"
+                                                   VerticalAlignment="Center"
+                                                   Foreground="{DynamicResource Brush.TextTertiary}"
+                                                   IsHitTestVisible="False" />
+                                        <Button x:Name="SearchGoButton"
+                                                Grid.Column="1"
+                                                Content="定位"
+                                                Margin="6,0,0,0"
+                                                Style="{StaticResource SecondaryButtonStyle}"
+                                                Click="OnSearchGoClick"
+                                                AutomationProperties.Name="搜索图格或物品" />
+                                        <Button x:Name="SearchResetButton"
+                                                Grid.Column="2"
+                                                Content="重置"
+                                                Margin="6,0,0,0"
+                                                Style="{StaticResource GhostButtonStyle}"
+                                                IsEnabled="False"
+                                                Click="OnSearchResetClick"
+                                                ToolTip="清空搜索栏和定位框，不移动视口，也不改变地图色块选中"
+                                                AutomationProperties.Name="重置搜索定位" />
+                                    </Grid>
+                                    <TextBlock x:Name="SearchSummaryText"
+                                               Margin="0,6,0,0"
+                                               Style="{StaticResource CaptionStyle}"
+                                               TextWrapping="Wrap"
+                                            Text="输入图格名或物品名。" />
+                                    <ListBox x:Name="SearchResultList"
+                                             Height="148"
+                                             Margin="0,8,0,0"
+                                             BorderThickness="0"
+                                             Background="Transparent"
+                                             Padding="0"
+                                             Visibility="Collapsed"
+                                             ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                                             ScrollViewer.VerticalScrollBarVisibility="Auto"
+                                             ItemContainerStyle="{StaticResource ChoiceListBoxItemStyle}"
+                                             SelectionChanged="OnSearchResultSelectionChanged"
+                                             AutomationProperties.Name="搜索结果">
+                                        <ListBox.ItemTemplate>
+                                            <DataTemplate>
+                                                <Grid Margin="4,3">
+                                                    <Grid.ColumnDefinitions>
+                                                        <ColumnDefinition Width="*" />
+                                                        <ColumnDefinition Width="Auto" />
+                                                    </Grid.ColumnDefinitions>
+                                                    <StackPanel>
+                                                        <TextBlock Text="{Binding Title}"
+                                                                   FontWeight="SemiBold"
+                                                                   TextTrimming="CharacterEllipsis" />
+                                                        <TextBlock Text="{Binding Detail}"
+                                                                   Style="{StaticResource CaptionStyle}"
+                                                                   TextTrimming="CharacterEllipsis" />
+                                                    </StackPanel>
+                                                    <Border Grid.Column="1"
+                                                            Margin="8,0,0,0"
+                                                            Padding="6,1"
+                                                            VerticalAlignment="Center"
+                                                            Background="{DynamicResource Brush.BadgeBackground}"
+                                                            BorderBrush="{DynamicResource Brush.CardBorder}"
+                                                            BorderThickness="1"
+                                                            CornerRadius="3">
+                                                        <TextBlock Text="{Binding Kind}"
+                                                                   FontSize="12"
+                                                                   Foreground="{DynamicResource Brush.TextSecondary}" />
+                                                    </Border>
+                                                </Grid>
+                                            </DataTemplate>
+                                        </ListBox.ItemTemplate>
+                                    </ListBox>
+                                    <Grid Margin="0,8,0,0">
+                                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                                            <Button x:Name="SearchPreviousButton"
+                                                    Content="上一处"
+                                                    Style="{StaticResource GhostButtonStyle}"
+                                                    IsEnabled="False"
+                                                    Click="OnSearchPreviousClick"
+                                                    AutomationProperties.Name="上一个搜索结果位置" />
+                                            <Button x:Name="SearchNextButton"
+                                                    Content="下一处"
+                                                    Margin="8,0,0,0"
+                                                    Style="{StaticResource GhostButtonStyle}"
+                                                    IsEnabled="False"
+                                                    Click="OnSearchNextClick"
+                                                    AutomationProperties.Name="下一个搜索结果位置" />
+                                        </StackPanel>
+                                        <TextBlock x:Name="SearchPositionText"
+                                                   HorizontalAlignment="Right"
+                                                   VerticalAlignment="Center"
+                                                   Style="{StaticResource CaptionStyle}" />
+                                    </Grid>
+                                </StackPanel>
+                            </Border>
+
+                            <Border x:Name="HoverCard" Style="{StaticResource CardStyle}" Padding="18,16">
+                                <StackPanel>
+                                    <TextBlock Text="悬停识别" Style="{StaticResource SectionTitleStyle}" />
+                                    <Grid x:Name="HoverIdentityHeader"
+                                          Visibility="Collapsed"
+                                          Margin="0,7,0,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel>
+                                            <StackPanel Orientation="Horizontal">
+                                                <TextBlock Text="识别对象"
+                                                           Style="{StaticResource CaptionStyle}" />
+                                                <Border x:Name="HoverPinnedBadge"
+                                                        Visibility="Collapsed"
+                                                        Margin="8,0,0,0"
+                                                        Padding="6,1"
+                                                        VerticalAlignment="Center"
+                                                        Background="{DynamicResource Brush.AccentSoft}"
+                                                        BorderBrush="{DynamicResource Brush.AccentBorder}"
+                                                        BorderThickness="1"
+                                                        CornerRadius="3">
+                                                    <TextBlock Text="已固定"
+                                                               FontSize="12"
+                                                               FontWeight="SemiBold"
+                                                               Foreground="{DynamicResource Brush.Accent}" />
+                                                </Border>
+                                            </StackPanel>
+                                            <TextBlock x:Name="HoverObjectNameText"
+                                                       Margin="0,2,0,0"
+                                                       FontSize="18"
+                                                       FontWeight="SemiBold"
+                                                       TextWrapping="Wrap" />
+                                        </StackPanel>
+                                        <Button x:Name="HoverUnpinButton"
+                                                Grid.Column="1"
+                                                Content="取消固定"
+                                                Style="{StaticResource GhostButtonStyle}"
+                                                Visibility="Collapsed"
+                                                Margin="8,0,0,0"
+                                                VerticalAlignment="Top"
+                                                Click="OnUnpinHoverClick"
+                                                AutomationProperties.Name="取消固定悬停对象" />
+                                    </Grid>
+                                    <Border x:Name="HoverChestPanel"
+                                            Visibility="Collapsed"
+                                            Margin="0,8,0,0"
+                                            Padding="10,8"
+                                            Background="{DynamicResource Brush.BadgeBackground}"
+                                            BorderBrush="{DynamicResource Brush.CardBorder}"
+                                            BorderThickness="1"
+                                            CornerRadius="3">
+                                        <StackPanel>
+                                            <ItemsControl x:Name="HoverChestItemsList" Margin="0,6,0,0">
+                                                <ItemsControl.ItemTemplate>
+                                                    <DataTemplate>
+                                                        <Grid Margin="0,2">
+                                                            <Grid.ColumnDefinitions>
+                                                                <ColumnDefinition Width="26" />
+                                                                <ColumnDefinition Width="*" />
+                                                                <ColumnDefinition Width="Auto" />
+                                                            </Grid.ColumnDefinitions>
+                                                            <Image Width="24" Height="24"
+                                                                   HorizontalAlignment="Left"
+                                                                   VerticalAlignment="Center"
+                                                                   Source="{Binding Icon}"
+                                                                   RenderOptions.BitmapScalingMode="NearestNeighbor" />
+                                                            <TextBlock Grid.Column="1"
+                                                                       Text="{Binding Name}"
+                                                                       Margin="6,0,8,0"
+                                                                       VerticalAlignment="Center"
+                                                                       TextWrapping="Wrap" />
+                                                            <TextBlock Grid.Column="2"
+                                                                       Text="{Binding Quantity}"
+                                                                       VerticalAlignment="Center"
+                                                                       Style="{StaticResource CaptionStyle}" />
+                                                        </Grid>
+                                                    </DataTemplate>
+                                                </ItemsControl.ItemTemplate>
+                                            </ItemsControl>
+                                            <TextBlock x:Name="HoverChestEmptyText"
+                                                       Text="空箱"
+                                                       Margin="0,6,0,0"
+                                                       Visibility="Collapsed"
+                                                       Style="{StaticResource CaptionStyle}" />
+                                            <TextBlock x:Name="HoverChestTextureNoticeText"
+                                                       Text="贴图不可用，仅显示名称"
+                                                       Margin="0,6,0,0"
+                                                       Visibility="Collapsed"
+                                                       Foreground="{DynamicResource Brush.Error}"
+                                                       TextWrapping="Wrap" />
+                                        </StackPanel>
+                                    </Border>
+                                    <TextBlock x:Name="HoverEmptyText"
+                                               Text="将鼠标移到地图上，查看识别对象、墙、液体、环境和宝箱内容。"
+                                               Margin="0,6,0,0"
+                                               Style="{StaticResource CaptionStyle}"
+                                               TextWrapping="Wrap" />
+                                    <StackPanel x:Name="HoverDetailsPanel" Visibility="Collapsed">
+                                        <Grid Margin="0,8,0,0">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="42" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="Auto" />
+                                            </Grid.RowDefinitions>
+                                            <TextBlock Text="墙" Tag="HoverFieldLabel" Style="{StaticResource CaptionStyle}" />
+                                            <TextBlock Grid.Column="1" x:Name="HoverWallText" TextWrapping="Wrap" />
+                                            <TextBlock Grid.Row="1" Text="液体" Tag="HoverFieldLabel" Style="{StaticResource CaptionStyle}" Margin="0,5,0,0" />
+                                            <TextBlock Grid.Row="1" Grid.Column="1" x:Name="HoverLiquidText" TextWrapping="Wrap" Margin="0,5,0,0" />
+                                            <TextBlock Grid.Row="2" Text="环境" Tag="HoverFieldLabel" Style="{StaticResource CaptionStyle}" Margin="0,5,0,0" />
+                                            <TextBlock Grid.Row="2" Grid.Column="1" x:Name="HoverBiomeText" TextWrapping="Wrap" Margin="0,5,0,0" />
+                                        </Grid>
+                                    </StackPanel>
+                                </StackPanel>
+                            </Border>
+
+                            <Border x:Name="TileLegendCard" Style="{StaticResource CardStyle}" Padding="18,16"
+                                    Margin="0,16,0,0">
+                                <StackPanel>
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Grid.Column="0" Text="地图色块"
+                                                   VerticalAlignment="Center"
+                                                   Style="{StaticResource SectionTitleStyle}" />
+                                        <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                                            <Button x:Name="TileLegendSortButton"
+                                                    Content="数量"
+                                                    Style="{StaticResource GhostButtonStyle}"
+                                                    Click="OnTileLegendSortToggleClick"
+                                                    AutomationProperties.Name="切换地图色块排序"
+                                                    ToolTip="点击切换地图色块排序：数量 / 名称" />
+                                            <Button x:Name="TileLegendResetButton"
+                                                    Content="重置"
+                                                    Margin="8,0,0,0"
+                                                    Style="{StaticResource GhostButtonStyle}"
+                                                    Click="OnTileLegendResetClick"
+                                                    ToolTip="清除全部选中色块，恢复完整地图；不改变当前视口和筛选"
+                                                    AutomationProperties.Name="重置地图色块选择" />
+                                        </StackPanel>
+                                    </Grid>
+                                    <Grid Margin="0,10,0,0">
+                                        <TextBox x:Name="TileLegendFilterBox"
+                                                 Padding="8,5"
+                                                 Background="{DynamicResource Brush.BadgeBackground}"
+                                                 BorderBrush="{DynamicResource Brush.CardBorder}"
+                                                 BorderThickness="1"
+                                                 Foreground="{DynamicResource Brush.TextPrimary}"
+                                                 ToolTip="按中文名或图格编号筛选"
+                                                 AutomationProperties.Name="筛选图格名称或编号" />
+                                        <TextBlock x:Name="TileLegendFilterPlaceholder"
+                                                   Text="物品/编号"
+                                                   Margin="10,0,0,0"
+                                                   VerticalAlignment="Center"
+                                                   Foreground="{DynamicResource Brush.TextTertiary}"
+                                                   IsHitTestVisible="False" />
+                                    </Grid>
+                                    <ListBox x:Name="TileLegendList"
+                                             Height="260"
+                                             Margin="0,8,0,0"
+                                             BorderThickness="0"
+                                             Background="Transparent"
+                                             ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                                             ScrollViewer.VerticalScrollBarVisibility="Auto"
+                                             ItemContainerStyle="{StaticResource ChoiceListBoxItemStyle}"
+                                             VirtualizingPanel.IsVirtualizing="True"
+                                             VirtualizingPanel.VirtualizationMode="Recycling"
+                                             VirtualizingPanel.ScrollUnit="Pixel"
+                                             SelectionMode="Multiple"
+                                             SelectionChanged="OnTileLegendSelectionChanged"
+                                             AutomationProperties.Name="地图色块列表">
+                                         <ListBox.ItemTemplate>
+                                            <DataTemplate>
+                                                <Grid ToolTip="{Binding Tooltip}">
+                                                    <Grid.ColumnDefinitions>
+                                                        <ColumnDefinition Width="22" />
+                                                        <ColumnDefinition Width="*" />
+                                                        <ColumnDefinition Width="Auto" MinWidth="96" />
+                                                    </Grid.ColumnDefinitions>
+                                                    <Border Width="16" Height="16"
+                                                            HorizontalAlignment="Left"
+                                                            VerticalAlignment="Center"
+                                                            CornerRadius="2"
+                                                            BorderThickness="1"
+                                                            BorderBrush="{DynamicResource Brush.ControlBorder}"
+                                                            Background="{Binding Swatch}" />
+                                                    <TextBlock Grid.Column="1"
+                                                               Text="{Binding Name}"
+                                                               Margin="2,0,4,0"
+                                                               VerticalAlignment="Center"
+                                                               TextTrimming="CharacterEllipsis" />
+                                                    <TextBlock Grid.Column="2"
+                                                               Text="{Binding CountText}"
+                                                               VerticalAlignment="Center"
+                                                               TextAlignment="Right"
+                                                               Padding="0,0,2,0"
+                                                               Style="{StaticResource CaptionStyle}" />
+                                                </Grid>
+                                            </DataTemplate>
+                                        </ListBox.ItemTemplate>
+                                    </ListBox>
+                                    <TextBlock x:Name="TileLegendEmptyText"
+                                               Text="没有匹配的图格"
+                                               Visibility="Collapsed"
+                                               Margin="2,8,0,0"
+                                               Style="{StaticResource CaptionStyle}" />
+                                </StackPanel>
+                            </Border>
+
+                        </StackPanel>
+                    </ScrollViewer>
+                </Grid>
+
+                <!-- WORLD INFO PAGE -->
+                <ScrollViewer x:Name="WorldPage" Margin="32,0,32,20"
+                              Visibility="Collapsed"
+                              VerticalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <Border Style="{StaticResource CardStyle}" Padding="24,21">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <StackPanel>
+                                    <TextBlock Text="世界" Style="{StaticResource CaptionStyle}" />
+                                    <TextBlock x:Name="InfoWorldName" Text="—" Margin="0,4,0,0"
+                                               FontSize="30" FontWeight="SemiBold"
+                                               TextWrapping="Wrap" />
+                                    <TextBlock x:Name="InfoWorldSubtitle" Text="—" Margin="0,6,0,0"
+                                               Foreground="{DynamicResource Brush.TextSecondary}" />
+                                    <WrapPanel Margin="0,14,0,0">
+                                        <Border Background="{DynamicResource Brush.AccentSoft}"
+                                                BorderBrush="{DynamicResource Brush.AccentBorder}"
+                                                BorderThickness="1" CornerRadius="3"
+                                                Padding="9,4" Margin="0,0,8,0">
+                                            <TextBlock x:Name="InfoVersionBadge" FontSize="13" />
+                                        </Border>
+                                        <Border Background="{DynamicResource Brush.BadgeBackground}"
+                                                BorderBrush="{DynamicResource Brush.CardBorder}"
+                                                BorderThickness="1" CornerRadius="3"
+                                                Padding="9,4" Margin="0,0,8,0">
+                                            <TextBlock x:Name="InfoFileBadge" FontSize="13" />
+                                        </Border>
+                                        <Border Background="{DynamicResource Brush.BadgeBackground}"
+                                                BorderBrush="{DynamicResource Brush.CardBorder}"
+                                                BorderThickness="1" CornerRadius="3"
+                                                Padding="9,4">
+                                            <TextBlock x:Name="InfoPaletteBadge" FontSize="13" />
+                                        </Border>
+                                    </WrapPanel>
+                                    <WrapPanel Margin="0,12,0,0">
+                                        <Button x:Name="CopySeedButton"
+                                                Content="复制种子"
+                                                Style="{StaticResource GhostButtonStyle}"
+                                                Click="OnCopySeedClick"
+                                                ToolTip="复制当前世界的原始种子字符串"
+                                                AutomationProperties.Name="复制世界种子" />
+                                        <Button x:Name="FavoriteWorldButton"
+                                                Content="☆ 收藏世界"
+                                                Margin="8,0,0,0"
+                                                Style="{StaticResource GhostButtonStyle}"
+                                                Click="OnFavoriteWorldClick"
+                                                ToolTip="把当前世界加入收藏"
+                                                AutomationProperties.Name="收藏当前世界" />
+                                    </WrapPanel>
+                                </StackPanel>
+                                <TextBlock Grid.Column="1" Text="&#xE774;"
+                                           Style="{StaticResource GlyphStyle}"
+                                           FontSize="72" Opacity="0.13"
+                                           Foreground="{DynamicResource Brush.Accent}"
+                                           VerticalAlignment="Center" Margin="22,0,8,0" />
+                            </Grid>
+                        </Border>
+
+                        <Border x:Name="WorldInfoCard" Style="{StaticResource CardStyle}" Margin="0,16,0,0">
+                            <StackPanel>
+                                <TextBlock Text="世界信息" Style="{StaticResource SectionTitleStyle}" />
+                                <TextBlock Text="来自 .wld 头部与存档区段；只读，不修改或写回世界。"
+                                           Style="{StaticResource CaptionStyle}"
+                                           Margin="0,4,0,0" />
+                                <TextBlock Text="世界头部" Tag="WorldInfoGroup" FontSize="15"
+                                           FontWeight="SemiBold" Margin="0,18,0,0" />
+                                <ItemsControl x:Name="WorldHeaderItems" Margin="0,6,0,0">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Border BorderBrush="{DynamicResource Brush.CardBorder}"
+                                                    BorderThickness="0,0,0,1" Padding="0,8">
+                                                <Grid>
+                                                    <Grid.ColumnDefinitions>
+                                                        <ColumnDefinition Width="170" />
+                                                        <ColumnDefinition Width="*" />
+                                                    </Grid.ColumnDefinitions>
+                                                    <TextBlock Text="{Binding Label}"
+                                                               Style="{StaticResource CaptionStyle}"
+                                                               TextWrapping="Wrap" />
+                                                    <TextBlock Grid.Column="1" Text="{Binding Value}"
+                                                               Margin="16,0,0,0"
+                                                               FontSize="15"
+                                                               TextWrapping="Wrap" />
+                                                </Grid>
+                                            </Border>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                                <TextBlock Text="存档计数" Tag="WorldInfoGroup" FontSize="15"
+                                           FontWeight="SemiBold" Margin="0,20,0,0" />
+                                <ItemsControl x:Name="WorldContentItems" Margin="0,6,0,0">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Border BorderBrush="{DynamicResource Brush.CardBorder}"
+                                                    BorderThickness="0,0,0,1" Padding="0,8">
+                                                <Grid>
+                                                    <Grid.ColumnDefinitions>
+                                                        <ColumnDefinition Width="170" />
+                                                        <ColumnDefinition Width="*" />
+                                                    </Grid.ColumnDefinitions>
+                                                    <TextBlock Text="{Binding Label}"
+                                                               Style="{StaticResource CaptionStyle}"
+                                                               TextWrapping="Wrap" />
+                                                    <TextBlock Grid.Column="1" Text="{Binding Value}"
+                                                               Margin="16,0,0,0"
+                                                               FontSize="15"
+                                                               TextWrapping="Wrap" />
+                                                </Grid>
+                                            </Border>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+
+                <!-- GUIDE / ABOUT PAGE -->
+                <ScrollViewer x:Name="AboutPage" Margin="32,0,32,20"
+                              Visibility="Collapsed"
+                              VerticalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <Border Style="{StaticResource CardStyle}" Padding="24,21">
+                            <StackPanel>
+                                <TextBlock Text="边界与数据" Style="{StaticResource SectionTitleStyle}" />
+                                <TextBlock Text="说明" Tag="AboutSection" FontSize="15" FontWeight="SemiBold" Margin="0,16,0,0" />
+                                <TextBlock Text="Terramap 是只读的 Terraria 桌面世界浏览器（作者：lorian）。只支持原版结构的 .wld；不解析 tModLoader 的 .twld 或 mod 内容。它不写回 .wld，不实现世界生成；seed 只校验输入并提示使用官方服务端。图格实体、世界生成还原与跨平台 GUI 不在范围内。"
+                                           Margin="0,5,0,0" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource Brush.TextSecondary}" />
+                                <TextBlock Text="功能" Tag="AboutSection" FontSize="15" FontWeight="SemiBold" Margin="0,16,0,0" />
+                                <TextBlock Text="读取世界信息与物品名称，提供连续缩放视口、悬停识别、地图色块选择与高亮、搜索定位和两点测距；通过页眉可打开世界、保存窗口 PNG，并在独立命令行进程中导出仅地形的整图与可选审计报告。纯色回退使用 TerraMap 1.4.5 动态规则；高缩放从本机安装按需读取 Terraria 贴图，找不到时回退纯色并提示。"
+                                           Margin="0,5,0,0" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource Brush.TextSecondary}" />
+                                <TextBlock Text="相关许可" Tag="AboutSection" FontSize="15" FontWeight="SemiBold" Margin="0,16,0,0" />
+                                <TextBlock Text="• TEdit：MS-PL；物品、图格与墙的名称以及部分规则与 XNB 桥接来源于此。"
+                                           Margin="0,5,0,0" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource Brush.TextSecondary}" />
+                                <TextBlock Text="• TerraMap：仓库 LICENSE 为 MIT，package.json 声明 ISC；Terramap 按 MIT 文本遵循并记录这一冲突，不隐藏。"
+                                           Margin="0,5,0,0" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource Brush.TextSecondary}" />
+                                <TextBlock Text="• 内嵌京華老宋体：Font © Copyright 2022 TerryWang. All rights reserved.；字体元数据的可安装嵌入标志不等于完整再分发许可，字体不单独分发。"
+                                           Margin="0,5,0,0" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource Brush.TextSecondary}" />
+                                <TextBlock Text="• 贴图从用户本机已有的 Terraria 安装读取，不随工具分发；自动探测只是定位本机已有安装。Terraria 贴图版权归 Re-Logic 及其许可方。"
+                                           Margin="0,5,0,0" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource Brush.TextSecondary}" />
+                                <TextBlock Text="• 其他依赖（MonoGame、SkiaSharp 及传递依赖）的完整声明与许可文本随程序附在 licenses/ 与 THIRD_PARTY_NOTICES.md。"
+                                           Margin="0,5,0,0" TextWrapping="Wrap"
+                                           Foreground="{DynamicResource Brush.TextSecondary}" />
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+
+                <!-- EMPTY STATE -->
+                <Border x:Name="EmptyState"
+                        Background="{DynamicResource Brush.WindowBackground}"
+                        Padding="32">
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center"
+                                MaxWidth="620">
+                        <Border Width="84" Height="84" CornerRadius="12"
+                                HorizontalAlignment="Center"
+                                Background="{DynamicResource Brush.AccentSoft}">
+                            <TextBlock Text="&#xE81D;" Style="{StaticResource GlyphStyle}"
+                                       FontSize="42"
+                                       Foreground="{DynamicResource Brush.Accent}"
+                                       HorizontalAlignment="Center" />
+                        </Border>
+                        <TextBlock Text="打开一个 Terraria 世界"
+                                   Margin="0,22,0,0"
+                                   FontSize="28" FontWeight="SemiBold"
+                                   TextAlignment="Center" />
+                        <TextBlock Text="选择 .wld 文件，或直接把它拖到这个窗口。解析只在本机进行，不会修改世界存档。"
+                                   Margin="0,10,0,0"
+                                   Foreground="{DynamicResource Brush.TextSecondary}"
+                                   TextWrapping="Wrap" TextAlignment="Center" />
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center"
+                                    Margin="0,24,0,0">
+                            <Button x:Name="EmptyOpenButton"
+                                    Style="{StaticResource PrimaryButtonStyle}"
+                                    Click="OnOpenWorldClick"
+                                    AutomationProperties.Name="选择世界文件">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="&#xE8E5;" Style="{StaticResource GlyphStyle}"
+                                               FontSize="16" Width="22" />
+                                    <TextBlock Text="选择世界文件…" VerticalAlignment="Center" />
+                                </StackPanel>
+                            </Button>
+                            <TextBlock Text="Ctrl+O"
+                                       Margin="14,0,0,0"
+                                       VerticalAlignment="Center"
+                                       Style="{StaticResource CaptionStyle}" />
+                        </StackPanel>
+                        <Border HorizontalAlignment="Center" Margin="0,28,0,0"
+                                Padding="14,9" CornerRadius="4"
+                                Background="{DynamicResource Brush.BadgeBackground}"
+                                BorderBrush="{DynamicResource Brush.CardBorder}"
+                                BorderThickness="1">
+                            <TextBlock Text="支持 Terraria 桌面 .wld 版本 194–329（1.3.5.3–1.4.6.2）"
+                                       Style="{StaticResource CaptionStyle}" />
+                        </Border>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <Border Grid.Row="2" Background="{DynamicResource Brush.PaneBackground}"
+                    BorderBrush="{DynamicResource Brush.WindowDivider}"
+                    BorderThickness="0,1,0,0"
+                    Padding="32,8">
+                <Grid>
+                    <TextBlock Text="Terramap 桌面浏览器 · 本地 · CPU 渲染"
+                               HorizontalAlignment="Right"
+                               Style="{StaticResource CaptionStyle}"
+                               Foreground="{DynamicResource Brush.TextTertiary}" />
+                </Grid>
+            </Border>
+        </Grid>
+
+        <Border x:Name="FeedbackToast"
+                Grid.Column="1"
+                Visibility="Collapsed"
+                Panel.ZIndex="50"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Bottom"
+                Margin="32,0,32,56"
+                MaxWidth="720"
+                Padding="14,10"
+                Background="{DynamicResource Brush.CardBackground}"
+                BorderBrush="{DynamicResource Brush.ControlBorder}"
+                BorderThickness="1"
+                CornerRadius="6"
+                SnapsToDevicePixels="True">
+            <StackPanel>
+                <TextBlock x:Name="FeedbackTitleText"
+                           FontSize="15"
+                           FontWeight="SemiBold"
+                           TextWrapping="Wrap" />
+                <TextBlock x:Name="FeedbackMessageText"
+                           Margin="0,4,0,0"
+                           TextWrapping="Wrap"
+                           Foreground="{DynamicResource Brush.TextSecondary}" />
+                <StackPanel Orientation="Horizontal"
+                            HorizontalAlignment="Right"
+                            Margin="0,8,0,0">
+                    <Button x:Name="FeedbackDetailsButton"
+                            Content="查看详情"
+                            Style="{StaticResource GhostButtonStyle}"
+                            Click="OnFeedbackDetailsClick"
+                            Visibility="Collapsed"
+                            Margin="0,0,6,0"
+                            AutomationProperties.Name="查看导出详情" />
+                    <Button x:Name="FeedbackDismissButton"
+                            Content="关闭"
+                            Style="{StaticResource GhostButtonStyle}"
+                            Click="OnFeedbackDismissClick"
+                            AutomationProperties.Name="关闭导出反馈" />
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <Grid x:Name="BusyOverlay" Grid.ColumnSpan="2"
+              Background="{DynamicResource Brush.BusyBackdrop}"
+              Visibility="Collapsed" Panel.ZIndex="100">
+            <Border Style="{StaticResource CardStyle}"
+                    Width="380" Padding="24"
+                    HorizontalAlignment="Center" VerticalAlignment="Center">
+                <StackPanel>
+                    <TextBlock x:Name="BusyTitle" Text="正在读取世界…"
+                               FontSize="18" FontWeight="SemiBold" />
+                    <TextBlock x:Name="BusyDetail" Text="正在解析 .wld 文件"
+                               Margin="0,6,0,16"
+                               Foreground="{DynamicResource Brush.TextSecondary}"
+                               TextWrapping="Wrap" />
+                    <ProgressBar IsIndeterminate="True" Height="4"
+                                 Foreground="{DynamicResource Brush.Accent}"
+                                 Background="{DynamicResource Brush.ControlHover}" />
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

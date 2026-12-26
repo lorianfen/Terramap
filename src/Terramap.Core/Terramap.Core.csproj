@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Terramap.Core</RootNamespace>
+    <AssemblyName>Terramap.Core</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Terramap.Tests" Condition="'$(RuntimeIdentifier)' == '' and '$(PublicRelease)' != 'true'" />
+    <InternalsVisibleTo Include="Terramap.Benchmarks" Condition="'$(RuntimeIdentifier)' == '' and '$(PublicRelease)' != 'true'" />
+  </ItemGroup>
+</Project>

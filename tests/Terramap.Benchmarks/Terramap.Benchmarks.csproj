@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Terramap.Benchmarks</RootNamespace>
+    <AssemblyName>Terramap.Benchmarks</AssemblyName>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Terramap.Core\Terramap.Core.csproj" />
+    <ProjectReference Include="..\..\src\Terramap.Rendering\Terramap.Rendering.csproj" />
+    <Content Include="..\..\data\*.json" Link="data\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

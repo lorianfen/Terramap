@@ -1,0 +1,71 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{7685FA09-E165-489D-8A23-159B71CA1931}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terramap.Core", "src\Terramap.Core\Terramap.Core.csproj", "{7A331E13-43E7-4778-923C-13E1AB81AA81}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terramap.Rendering", "src\Terramap.Rendering\Terramap.Rendering.csproj", "{7454CC34-44F9-4E09-AE11-B488DD6656E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terramap.Gui", "src\Terramap.Gui\Terramap.Gui.csproj", "{8E87009E-AEC5-4E80-9AFD-8FADCA24907A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terramap.Cli", "src\Terramap.Cli\Terramap.Cli.csproj", "{689F840D-B254-4977-BC19-85E71AD32087}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9026A2C4-D8AE-4BEE-923E-6018E0471695}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terramap.Tests", "tests\Terramap.Tests\Terramap.Tests.csproj", "{5B168827-0720-4AD6-BFF5-8C7277DA2B13}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terramap.CliTests", "tests\Terramap.CliTests\Terramap.CliTests.csproj", "{EC034C66-1AA2-41AD-B276-BC8D0A262816}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terramap.Benchmarks", "tests\Terramap.Benchmarks\Terramap.Benchmarks.csproj", "{AF13A5AA-A573-44C3-B7E9-4FB2FCCB5DD8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A331E13-43E7-4778-923C-13E1AB81AA81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A331E13-43E7-4778-923C-13E1AB81AA81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A331E13-43E7-4778-923C-13E1AB81AA81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A331E13-43E7-4778-923C-13E1AB81AA81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7454CC34-44F9-4E09-AE11-B488DD6656E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7454CC34-44F9-4E09-AE11-B488DD6656E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7454CC34-44F9-4E09-AE11-B488DD6656E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7454CC34-44F9-4E09-AE11-B488DD6656E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E87009E-AEC5-4E80-9AFD-8FADCA24907A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E87009E-AEC5-4E80-9AFD-8FADCA24907A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E87009E-AEC5-4E80-9AFD-8FADCA24907A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E87009E-AEC5-4E80-9AFD-8FADCA24907A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{689F840D-B254-4977-BC19-85E71AD32087}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{689F840D-B254-4977-BC19-85E71AD32087}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{689F840D-B254-4977-BC19-85E71AD32087}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{689F840D-B254-4977-BC19-85E71AD32087}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B168827-0720-4AD6-BFF5-8C7277DA2B13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B168827-0720-4AD6-BFF5-8C7277DA2B13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B168827-0720-4AD6-BFF5-8C7277DA2B13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B168827-0720-4AD6-BFF5-8C7277DA2B13}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC034C66-1AA2-41AD-B276-BC8D0A262816}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC034C66-1AA2-41AD-B276-BC8D0A262816}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC034C66-1AA2-41AD-B276-BC8D0A262816}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC034C66-1AA2-41AD-B276-BC8D0A262816}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF13A5AA-A573-44C3-B7E9-4FB2FCCB5DD8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF13A5AA-A573-44C3-B7E9-4FB2FCCB5DD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF13A5AA-A573-44C3-B7E9-4FB2FCCB5DD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF13A5AA-A573-44C3-B7E9-4FB2FCCB5DD8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7A331E13-43E7-4778-923C-13E1AB81AA81} = {7685FA09-E165-489D-8A23-159B71CA1931}
+		{7454CC34-44F9-4E09-AE11-B488DD6656E2} = {7685FA09-E165-489D-8A23-159B71CA1931}
+		{8E87009E-AEC5-4E80-9AFD-8FADCA24907A} = {7685FA09-E165-489D-8A23-159B71CA1931}
+		{689F840D-B254-4977-BC19-85E71AD32087} = {7685FA09-E165-489D-8A23-159B71CA1931}
+		{5B168827-0720-4AD6-BFF5-8C7277DA2B13} = {9026A2C4-D8AE-4BEE-923E-6018E0471695}
+		{EC034C66-1AA2-41AD-B276-BC8D0A262816} = {9026A2C4-D8AE-4BEE-923E-6018E0471695}
+		{AF13A5AA-A573-44C3-B7E9-4FB2FCCB5DD8} = {9026A2C4-D8AE-4BEE-923E-6018E0471695}
+	EndGlobalSection
+EndGlobal

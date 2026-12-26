@@ -1,0 +1,134 @@
+Terramap 1.1 绿色版（Windows x64）
+==================================
+
+作者：lorian
+版本：1.1.0
+
+一、这是什么
+------------
+Terramap 是《泰拉瑞亚》世界存档的只读查看、地图查看、图格识别与 PNG 导出工具，
+包含 WPF 桌面界面与可选命令行 terrascope。支持原版 .wld 格式版本 194–329
+（Terraria 1.3.5.3–1.4.6.2）。
+
+它不会修改或写回 .wld，不实现世界生成，不解析 tModLoader 的 .twld 或 mod 内容。
+本版本为绿色便携版，不需要安装程序；整个文件夹复制到任意可读位置即可。
+
+二、运行要求
+------------
+• Windows 10 或 Windows 11，x64。
+• Microsoft .NET 8 Desktop Runtime（x64，含 Microsoft.WindowsDesktop.App 8）。
+  发布包不内嵌 .NET 运行时。
+• 若未安装运行时，启动脚本会显示中文提示并打开微软官方下载页：
+  https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0
+
+三、启动
+--------
+推荐双击「启动Terramap.cmd」，也可以直接运行 Terramap.Gui.exe。
+启动脚本只检查运行时并启动界面，不写系统目录或注册表。
+也可以在命令行传入要打开的世界：
+
+  Terramap.Gui.exe "C:\我的世界\某个世界.wld"
+
+四、世界与界面
+--------------
+• 页眉「打开世界」或 Ctrl+O：列出默认 Terraria 存档、Steam 云存档和当前世界目录的
+  .wld，可刷新、浏览其他位置、打开所选；最近打开和收藏会置顶。
+• 地图浏览：适应窗口到 4× 的连续缩放和平移；滚轮以鼠标位置为锚；
+  出生点 / Home 会居中到 SpawnX/SpawnY 并设为精确 1×（无效坐标时按钮禁用）。
+• 悬停识别：显示识别对象、墙、液体与环境；宝箱按整箱命中，显示名称、图标、
+  数量和中文物品名。左键可固定，再点同对象、Esc、空白或取消固定可解除。
+• 搜索定位：可搜索图格中文名或箱子物品名；“定位 → 重置”在输入框右侧同一行。
+  图格位置扫描在后台运行，可取消；结果显示全图数量与所在箱数。
+  图格位置最多列出前 50,000 处并标注截取。重置只清搜索，不动视口和色块选中。
+• 测距：标题旁「测距」开始，左键 A，移动预览，左键 B；右键或 Esc 取消。
+  虚线矩形框贴图格边界，覆盖 A、B 及其中间区域；结果在按钮右侧只显示宽x高。
+• 地图色块：列出实际出现的前景图格颜色、中文名和数量，可搜索、多选，
+  按数量或完整拼音名称排序；选中色块以红色轮廓、去饱和和稀疏定位符突出。
+  图格色块「重置」只清选中，不影响视口或搜索。
+• 左下角鸟瞰小地图显示视口矩形，可点击或拖动以导航。
+• 世界信息：种子、尺寸、难度、GUID、出生点、存档计数、Boss/事件状态、
+  「已有 NPC」职业列表（按 SpriteId 显示中文职业，不显示玩家自定义名）。
+• 缩放到 0.5×（8 px/图格）及以上且找到本机 Terraria 贴图时显示图格、墙、
+  液体和树贴图；低缩放或无贴图时使用 TerraMap 动态配色。
+
+五、保存与导出
+--------------
+• 「保存窗口」：保存当前视口的无损 PNG，含地图色块高亮，并把当前可见的
+  搜索定位框、测距框合成在视口帧之上。不含坐标或结果文字、小地图、底部提示。
+  测距只有 A 点/预览时也保存当前框；取消后只留搜索框。
+• 「导出地图」：直接选择保存位置。由独立命令行进程导出整幅纯地形 PNG，
+  不含 Marker、图例带或图例文字，默认不写 JSON。
+• 可选审计报告：命令行 export 加 --report <json> 才会生成机器可读报告，
+  含图片哈希、数据表 ID、ItemLocator 扫描统计和 6 条数据层断言。
+  它不影响 PNG 或地图显示；默认导出不会生成它，旧的同主名 report 会被清理。
+• 旧 --markers / --no-markers / --no-legend 选项已删除；旧导出选项窗也已删除。
+
+六、命令行（可选）
+------------------
+  terrascope.exe --help
+  terrascope.exe parse "世界.wld" --json
+  terrascope.exe parse "世界.wld" --tile 5000,1500
+  terrascope.exe export "世界.wld" --output "地图.png" --pixels-per-tile 1
+  terrascope.exe export "世界.wld" --output "地图.png" --report "地图.report.json"
+  terrascope.exe viewport "世界.wld" --center 5000,1500 --width 1920 --height 1080 --zoom 2 --output "视口.png"
+  terrascope.exe seed 12345 --size small
+
+export 的 --pixels-per-tile 是静态地图每图格像素数（1 或 2，默认 2）；
+viewport 的 --zoom 是实时视口倍率（每图格 16 × zoom 像素）。viewport 只渲染视口，
+不含 Marker 或图例。seed 只做校验和提示，不生成世界。
+不存在的 --scale、--legend-font-size、--markers 等旧选项会报错。
+
+七、绿色版文件
+--------------
+Terramap.Gui.exe / .dll / .deps.json / .runtimeconfig.json
+    桌面界面。
+terrascope.exe / .dll / .deps.json / .runtimeconfig.json
+    命令行工具（GUI 导出地图时会调用它）。
+Terramap.Core.dll、Terramap.Rendering.dll、SkiaSharp.dll、
+MonoGame.Framework.dll、NVorbis.dll
+    程序运行库。
+libSkiaSharp.dll、SDL2.dll、openal.dll
+    Windows x64 原生库。
+data\                  颜色表、名称表、拼音排序键、贴图元数据等。
+licenses\              第三方许可原文。
+THIRD_PARTY_NOTICES.md 第三方来源与许可说明。
+许可与来源_中文摘要.txt 中文许可摘要。
+terramap.portable      绿色便携模式标记。
+启动Terramap.cmd       推荐启动脚本（检查 .NET 8 Desktop Runtime）。
+runtime-check.ps1      缺少 .NET 时的中文提示与官方下载页。
+README.txt             本说明。
+SHA256SUMS.txt        本绿色版其余文件的 SHA-256 校验值。
+
+八、便携设置与隐私
+------------------
+• 绿色版上次使用的 Terraria 贴图目录、最近打开/收藏世界列表保存在
+  portable-data\settings.json（首次成功选择或打开后创建）；不写入 .wld，
+  不保存游戏贴图。
+• 若本文件夹不可写，程序可能提示改用 %LOCALAPPDATA%\Terramap\settings.json。
+• 贴图只读取本机已有的 Terraria Content\Images，不随本工具分发；
+  找不到时自动回退纯色动态配色。可用 TERRAMAP_TEXTURE_ROOT、
+  TERRAMAP_TEXTURE_AUTODISCOVERY=0、TERRAMAP_DISABLE_TEXTURES=1 调整。
+• 地图色块排序、选择状态、字号等不会保存。旧右键备注功能及文件已删除。
+• 本工具不实现世界生成、TileEntities 渲染、.twld，也不修改游戏。
+
+九、常见问题
+------------
+1. 启动时提示未检测到 Microsoft .NET 8 Desktop Runtime：
+   点击确定后打开官方下载页；安装 .NET 8 Desktop Runtime x64 后重新运行启动脚本。
+2. 显示「贴图不可用，仅显示名称」：
+   未找到本机 Terraria 贴图，仍可用动态纯色配色；可在提示条中手动选择目录。
+3. 导出地图失败：
+   查看 toast 的「查看详情」；常见原因是输出目录不存在、没有写入权限或世界文件不完整。
+4. 「保存窗口」和「导出地图」有什么区别：
+   「保存窗口」是当前视口 PNG，含高亮以及搜索/测距覆盖层；「导出地图」是整幅
+   纯地形静态图，不含视口高亮、Marker 或图例。
+5. 为什么导出后没有 .report.json：
+   这是默认行为。需要机器可读审计数据时使用命令行 export 的 --report <路径>。
+
+十、数据来源和许可
+------------------
+中文名称、配色和贴图读取行为参考了 TEdit、TerraMap、terramap.cc 等公开项目；
+具体来源、版本与许可见 THIRD_PARTY_NOTICES.md、licenses\ 与许可摘要。
+《泰拉瑞亚》及其素材归 Re-Logic 及其许可方所有；本包不含游戏贴图或游戏程序。
+
+作者：lorian　版本：1.1.0

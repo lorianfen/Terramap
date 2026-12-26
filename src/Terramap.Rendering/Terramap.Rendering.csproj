@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Terramap.Rendering</RootNamespace>
+    <AssemblyName>Terramap.Rendering</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Terramap.Core\Terramap.Core.csproj" />
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.6.1" />
+    <PackageReference Include="SkiaSharp" Version="3.119.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Terramap.Tests" Condition="'$(RuntimeIdentifier)' == '' and '$(PublicRelease)' != 'true'" />
+    <InternalsVisibleTo Include="Terramap.Benchmarks" Condition="'$(RuntimeIdentifier)' == '' and '$(PublicRelease)' != 'true'" />
+  </ItemGroup>
+</Project>

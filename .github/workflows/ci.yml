@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up .NET 8 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Restore
+        shell: pwsh
+        run: dotnet restore .\沙盒地图工程.sln
+
+      - name: Build Release
+        shell: pwsh
+        run: dotnet build .\沙盒地图工程.sln -c Release --no-restore
+
+      - name: Core and reduction tests (fixtures)
+        shell: pwsh
+        run: |
+          $env:TERRAMAP_FIXTURES = (Resolve-Path '.\tests\Fixtures').Path
+          dotnet run --project .\tests\Terramap.Tests\Terramap.Tests.csproj -c Release --no-build
+
+      - name: CLI process tests
+        shell: pwsh
+        run: dotnet run --project .\tests\Terramap.CliTests\Terramap.CliTests.csproj -c Release --no-build
+
+      - name: Verify GUI smoke is excluded from Release
+        shell: pwsh
+        run: |
+          $dll = Get-Item '.\src\Terramap.Gui\bin\Release\net8.0-windows\Terramap.Gui.dll'
+          $bytes = [IO.File]::ReadAllBytes($dll.FullName)
+          $text = [Text.Encoding]::GetEncoding(28591).GetString($bytes)
+          if ($text.Contains('ForSmoke') -or $text.Contains('RunStage14Smoke')) {
+            throw 'Smoke test hooks leaked into the Release GUI assembly.'
+          }

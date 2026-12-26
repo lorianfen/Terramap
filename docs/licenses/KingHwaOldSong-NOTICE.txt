@@ -1,0 +1,22 @@
+京華老宋体 v3.0 / KingHwaOldSong
+
+File used: 京華老宋体v3.0.ttf (renamed copy: KingHwaOldSong.ttf)
+File size: 33,259,644 bytes
+SHA-256: F7FEF9FC413E9E2343F0BB432C51CCA41C44B8FE37F071DC86B050896AE9F9E2
+Family names reported by the font: KingHwaOldSong, 京華老宋体, 京華老宋體
+
+Copyright string in the font metadata:
+  Font © Copyright 2022 TerryWang.All rights reserved.
+
+Embedding permission read from the font:
+  OS/2 fsType = 0x0000 (Installable)
+  WPF GlyphTypeface.EmbeddingRights = Installable
+  This is an installable-embedding flag, not a full distribution license.
+
+The font metadata has no LicenseDescription value and no separate license
+text was found beside the original font file. The project owner confirmed
+that no copyright dispute is known for this project's embedded use. Keep the
+font metadata intact; do not redistribute the font as a standalone file.
+
+The unmodified TTF is included only as a WPF Resource of Terramap.Gui at
+src/Terramap.Gui/Assets/Fonts/KingHwaOldSong.ttf.

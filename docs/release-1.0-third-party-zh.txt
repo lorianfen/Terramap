@@ -1,0 +1,69 @@
+许可与来源（中文摘要）
+======================
+
+本文件是 THIRD_PARTY_NOTICES.md 与 licenses/ 的中文摘要，便于阅读；第三方许可的
+正式文本以 licenses/ 内的原文和 THIRD_PARTY_NOTICES.md 为准。
+
+一、TEdit（Microsoft Public License / MS-PL）
+------------------------------------------
+中文物品、图格和墙名称等事实数据参考或派生自 TEdit 的公开数据文件：
+src/TEdit.Terraria/Data/items.json、tiles.json、walls.json
+提交：543a84f71f79848b0d6e167afb0e0ed48a117f47
+项目：https://github.com/TEdit/Terraria-Map-Editor
+
+项目只保留所需的事实数据（编号、名称、颜色等），不包含 TEdit 源代码或游戏
+二进制。MS-PL 原文：licenses\TEdit-MS-PL.txt。
+
+二、TerraMap 1.4.5 动态配色（MIT）
+----------------------------------
+data\terramap-1.4.5-color-profile.json 与程序内的动态配色规则来自
+TerraMap/terramap.github.io：
+提交：19ef83a77235291f3be29839aac5a1727bf17766；包版本 0.1.13。
+参考文件包括 src/MapHelper.ts、tileMapColor.ts、mapRenderer.ts、
+paintColors.ts、walls.ts 等。
+
+其仓库根目录 LICENSE 为 MIT，版权 (c) 2015 Jason Coon，原文在
+licenses\TerraMap-MIT.txt；但 package.json 声明 ISC。项目按 MIT 原文遵循
+并记录了此差异。该规则用于动态配色，不是游戏原始贴图颜色。
+
+三、MonoGame 与 XNB 贴图读取
+----------------------------
+本项目引用 MonoGame.Framework.DesktopGL 3.8.6.1（NuGet，MS-PL）读取
+本机安装的 Terraria XNB 贴图；XNB 解码桥参考 TEdit.TexturePacks 的
+XnbTextureReader（MS-PL）。NuGet 依赖还会带来：
+• MonoGame.Library.SDL 2.32.10.2（zlib）
+• MonoGame.Library.OpenAL 1.24.3.4（BSD-3-Clause）
+• NVorbis 0.10.4（MIT）
+
+对应原文在 licenses\ 目录。游戏贴图只从用户本机自己的 Terraria 安装读取，
+不随本工具分发。Terraria 及其贴图属于 Re-Logic 及其许可方。
+
+四、terramap.cc 的贴图行为参考资料
+----------------------------------
+2026-12-24 检查了 terramap.cc/zh-cn 的 textureLoader 与
+viewerTextureViewport 公开 bundle，用于对照 tile 自动选帧、墙缝、特殊
+U/V、锚点、树装饰等行为；其中记录的 TEdit 提交为
+6ed49c5ec17791d3d8b723d7f89caa738480f61e（MS-PL）。
+data\tile-texture-metadata.json 仅保存数值型选帧规则，不包含像素。
+该项目未随包分发其站点 bundle，也不能确认该站点 bundle 另有许可。
+
+五、拼音排序键（pypinyin，MIT）
+------------------------------
+data\tile-name-pinyin-zh.json 由现有中文图格名生成，使用 pypinyin 0.56.0：
+https://github.com/mozillazg/python-pinyin
+Copyright (c) 2016 mozillazg；MIT 原文在 licenses\pypinyin-MIT.txt。
+pypinyin 只在开发时生成数据，不是本工具的运行时依赖；包内只含生成后的
+无声调拼音排序键，不含 pypinyin 源码。
+
+六、界面字体
+------------
+桌面界面内嵌 京華老宋体 v3.0（KingHwaOldSong.ttf）作为 WPF 资源。
+该字体元数据中的版权为“Font © Copyright 2022 TerryWang. All rights reserved.”。
+它只作为本工具资源整体使用，不能把字体文件单独取出再分发。
+详细元数据、哈希与备注见 licenses\KingHwaOldSong-NOTICE.txt 和
+THIRD_PARTY_NOTICES.md。
+
+七、不存在的内容
+----------------
+本工具不包含 Terraria 的游戏程序、游戏贴图或原创游戏素材，也不包含
+TEdit、TerraMap、terramap.cc 的源码。世界文件由用户自行选择；本工具只读。

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Terramap 是面向 Windows 的泰拉瑞亚世界地图浏览器：只读查看、悬停识别、搜索定位、测距与无损 PNG 导出。">
+  <meta name="theme-color" content="#07110f">
+  <title>Terramap — 泰拉瑞亚世界地图浏览器</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Terramap 首页">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span>Terramap</span>
+    </a>
+    <nav aria-label="页面导航">
+      <a href="#features">功能</a>
+      <a href="#screens">界面</a>
+      <a href="#download">下载</a>
+      <a href="https://github.com/LorianFen/Terramap">源码</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WINDOWS X64 · 中文界面 · 只读工具</p>
+        <h1>把泰拉瑞亚世界，<br><span>看得更清楚。</span></h1>
+        <p class="lead">
+          Terramap 是一个只读的泰拉瑞亚世界地图浏览器、分析器和 PNG 导出工具。
+          从世界信息、悬停识别到搜索定位与测距，它把广阔的世界放进一张可以自由探索的地图里。
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/LorianFen/Terramap/releases/latest">
+            下载 1.1 绿色版 <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button secondary" href="https://github.com/LorianFen/Terramap">查看 GitHub 源码</a>
+        </div>
+        <p class="fineprint">需要 Microsoft .NET 8 Desktop Runtime（x64） · 解压即用 · 不写回世界存档</p>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="window-preview">
+          <img src="assets/screenshot-map.png" alt="Terramap 桌面界面：左侧为地图色块列表，中间为泰拉瑞亚世界地图视口，底部为鸟瞰小地图。">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <p class="eyebrow">FEATURES</p>
+      <h2>浏览、识别、导出，一个窗口完成。</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">⌕</div>
+          <h3>搜索与定位</h3>
+          <p>搜索图格中文名或箱子里的物品。大世界的图格位置在后台扫描，可取消，不卡住界面；“上一处 / 下一处”循环定位。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>悬停识别</h3>
+          <p>鼠标所指的对象、墙、液体和大致环境一眼可见。宝箱按整箱命中，显示名称、数量、中文物品名与图标。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">／</div>
+          <h3>两点测距</h3>
+          <p>左键选 A、移动到 B 再左键。贴合图格边界的虚线矩形框覆盖两端及中间区域，结果只显示宽x高。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">▦</div>
+          <h3>色块与贴图</h3>
+          <p>按实际出现的前景图格列出色块、中文名与数量。高缩放可读取本机 Terraria 贴图，找不到时自动回退 TerraMap 动态配色。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">↓</div>
+          <h3>无损 PNG 导出</h3>
+          <p>整图导出只包含地形，没有标记或图例带；保存窗口则保留色块高亮，并合成当前搜索框和测距框。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◫</div>
+          <h3>世界信息</h3>
+          <p>查看种子、大小、难度、GUID、出生点、存档计数、Boss / 事件进度，以及去重排序的“已有 NPC”职业列表。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="screens" class="section screens">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">SCREENSHOTS</p>
+          <h2>一张地图，也可以很有信息量。</h2>
+        </div>
+        <p class="muted">支持 Terraria 世界格式版本 194–329（1.3.5.3–1.4.6.2）。</p>
+      </div>
+      <figure class="shot wide">
+        <img src="assets/screenshot-map.png" alt="Terramap 地图浏览界面，左侧为图格色块列表，主区域显示世界地图。" loading="lazy">
+        <figcaption><strong>地图浏览</strong> · 连续缩放、色块高亮、悬停识别与左下角鸟瞰小地图。</figcaption>
+      </figure>
+      <div class="shot-grid">
+        <figure class="shot">
+          <img src="assets/screenshot-highlight.png" alt="Terramap 选中多个地图色块后的红色轮廓与去饱和高亮效果。" loading="lazy">
+          <figcaption><strong>色块高亮</strong> · 红色轮廓、去饱和与稀疏定位符。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshot-world.png" alt="Terramap 世界信息页面，展示种子、尺寸与存档数据。" loading="lazy">
+          <figcaption><strong>世界信息</strong> · 种子、难度、存档计数与世界进度。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="download" class="section download">
+      <div class="download-copy">
+        <p class="eyebrow">DOWNLOAD</p>
+        <h2>下载 Terramap 1.1</h2>
+        <p class="lead">
+          面向 Windows 10 / 11 x64 的框架依赖绿色版。下载 zip、解压到任意目录，再运行
+          <code>启动Terramap.cmd</code>。首次启动若缺少 .NET 8 Desktop Runtime，脚本会给出中文提示并打开官方下载页。
+        </p>
+        <ul class="checks">
+          <li>WPF 桌面界面 + 独立命令行工具 <code>terrascope</code></li>
+          <li>无安装程序，不写注册表；便携设置放在 <code>portable-data/</code></li>
+          <li>不包含游戏贴图；高缩放贴图只读取本机已有的 Terraria 安装</li>
+          <li>不会修改或写回 <code>.wld</code>，不解析 tModLoader 的 <code>.twld</code></li>
+        </ul>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/LorianFen/Terramap/releases/latest">
+            前往 Releases 下载 <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button secondary" href="https://github.com/LorianFen/Terramap/blob/main/docs/release-1.1-readme.txt">阅读绿色版使用说明</a>
+        </div>
+      </div>
+      <aside class="terminal-card" aria-label="命令行示例">
+        <div class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <pre><code># 整图导出：默认只写 PNG
+.\terrascope.exe export "世界.wld" `
+  --output "地图.png" --pixels-per-tile 1
+
+# 查看世界摘要
+.\terrascope.exe parse "世界.wld" --json
+
+# 只渲染一个视口
+.\terrascope.exe viewport "世界.wld" `
+  --center 5000,1500 --width 1920 --height 1080 `
+  --zoom 2 --output "视口.png"</code></pre>
+        <p class="terminal-note">命令行与桌面界面共用只读世界解析与渲染核心。</p>
+      </aside>
+    </section>
+
+    <section class="section links">
+      <p class="eyebrow">DOCUMENTATION</p>
+      <h2>继续了解</h2>
+      <div class="link-grid">
+        <a href="https://github.com/LorianFen/Terramap#readme"><span>项目说明</span><small>功能、构建、测试、数据范围与运行要求</small></a>
+        <a href="https://github.com/LorianFen/Terramap/blob/main/docs/release-1.1-readme.txt"><span>绿色版使用说明</span><small>启动、界面、导出、常见问题</small></a>
+        <a href="https://github.com/LorianFen/Terramap/blob/main/docs/release-cleanup-1.1.md"><span>发布与验证</span><small>Smoke 隔离、路径清理、门禁与回归</small></a>
+        <a href="https://github.com/LorianFen/Terramap/blob/main/THIRD_PARTY_NOTICES.md"><span>第三方来源与许可</span><small>TEdit、TerraMap、SkiaSharp、MonoGame 等</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Terramap</strong> · 作者 lorian · Windows x64</p>
+    <p>非官方独立工具，与 Re-Logic 无隶属关系。Terraria 及相关素材归其权利人所有；本工具不包含游戏程序或游戏贴图。</p>
+    <p><a href="https://github.com/LorianFen/Terramap">GitHub</a> · <a href="https://github.com/LorianFen/Terramap/releases/latest">Releases</a> · <a href="https://github.com/LorianFen/Terramap/blob/main/THIRD_PARTY_NOTICES.md">第三方许可</a></p>
+  </footer>
+</body>
+</html>

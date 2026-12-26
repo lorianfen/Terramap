@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "terramap-vanilla-ores-1.4.6.2",
+  "source": "Tile ids/names selected from TEdit 543a84f src/TEdit.Terraria/Data/tiles.json (names ending in ' Ore'). Marker ARGB hues are Terramap-generated high-saturation approximations.",
+  "gameVersions": [
+    "1.4.6.2"
+  ],
+  "worldFileVersions": [
+    329
+  ],
+  "ores": [
+    {
+      "tileId": 6,
+      "name": "Iron Ore",
+      "key": "Iron",
+      "argb": "#FF2EE6FF"
+    },
+    {
+      "tileId": 7,
+      "name": "Copper Ore",
+      "key": "Copper",
+      "argb": "#FFFFDB2E"
+    },
+    {
+      "tileId": 8,
+      "name": "Gold Ore",
+      "key": "Gold",
+      "argb": "#FF9E2EFF"
+    },
+    {
+      "tileId": 9,
+      "name": "Silver Ore",
+      "key": "Silver",
+      "argb": "#FF2EFF61"
+    },
+    {
+      "tileId": 22,
+      "name": "Demonite Ore",
+      "key": "Demonite",
+      "argb": "#FFFF2E38"
+    },
+    {
+      "tileId": 37,
+      "name": "Meteorite Ore",
+      "key": "Meteorite",
+      "argb": "#FF2E75FF"
+    },
+    {
+      "tileId": 58,
+      "name": "Hellstone Ore",
+      "key": "Hellstone",
+      "argb": "#FFB2FF2E"
+    },
+    {
+      "tileId": 107,
+      "name": "Cobalt Ore",
+      "key": "Cobalt",
+      "argb": "#FFFF2EEF"
+    },
+    {
+      "tileId": 108,
+      "name": "Mythril Ore",
+      "key": "Mythril",
+      "argb": "#FF2EFFD2"
+    },
+    {
+      "tileId": 111,
+      "name": "Adamantite Ore",
+      "key": "Adamantite",
+      "argb": "#FFFF952E"
+    },
+    {
+      "tileId": 166,
+      "name": "Tin Ore",
+      "key": "Tin",
+      "argb": "#FF582EFF"
+    },
+    {
+      "tileId": 167,
+      "name": "Lead Ore",
+      "key": "Lead",
+      "argb": "#FF41FF2E"
+    },
+    {
+      "tileId": 168,
+      "name": "Tungsten Ore",
+      "key": "Tungsten",
+      "argb": "#FFFF2E7E"
+    },
+    {
+      "tileId": 169,
+      "name": "Platinum Ore",
+      "key": "Platinum",
+      "argb": "#FF2EBBFF"
+    },
+    {
+      "tileId": 204,
+      "name": "Crimtane Ore",
+      "key": "Crimtane",
+      "argb": "#FFF8FF2E"
+    },
+    {
+      "tileId": 211,
+      "name": "Chlorophyte Ore",
+      "key": "Chlorophyte",
+      "argb": "#FFC92EFF"
+    },
+    {
+      "tileId": 221,
+      "name": "Palladium Ore",
+      "key": "Palladium",
+      "argb": "#FF2EFF8C"
+    },
+    {
+      "tileId": 222,
+      "name": "Orichalcum Ore",
+      "key": "Orichalcum",
+      "argb": "#FFFF4F2E"
+    },
+    {
+      "tileId": 223,
+      "name": "Titanium Ore",
+      "key": "Titanium",
+      "argb": "#FF2E4AFF"
+    },
+    {
+      "tileId": 408,
+      "name": "Luminite Ore",
+      "key": "Luminite",
+      "argb": "#FF87FF2E"
+    }
+  ]
+}

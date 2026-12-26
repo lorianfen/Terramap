@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 2,
+  "window": {
+    "left": 84,
+    "right": 84,
+    "above": 62,
+    "below": 61
+  },
+  "source": {
+    "title": "Terraria Wiki: Biomes § Biome existence requirements",
+    "revision": 1037454,
+    "revisionTimestamp": "2026-11-06T20:50:20Z",
+    "gameVersion": "1.4.5.8",
+    "url": "https://terraria.wiki.gg/wiki/Biomes?oldid=1037454#Biome_existence_requirements"
+  },
+  "note": "Nearby-environment evidence uses active foreground TileIds only, never rendered colors, walls, liquids or sky. It emulates the Wiki scan box around the hovered tile (not the actual player); multiple compatible categories may match. approximate=true marks heuristics with no official numeric criterion, or where official wall/depth/location conditions are only proxied. forest is the default fallback.",
+  "categories": [
+    {
+      "key": "snow",
+      "name": "雪原",
+      "tileIds": [
+        147,
+        148,
+        161,
+        162,
+        163,
+        164,
+        200
+      ],
+      "threshold": 1500,
+      "approximate": false,
+      "fallback": false,
+      "note": "Wiki Biomes § Biome existence requirements；雪原实测需至少1500格（Skyblock阈值时300）；背景在1501格才切换。",
+      "adjustment": {
+        "skyblockThreshold": 300
+      }
+    },
+    {
+      "key": "desert",
+      "name": "沙漠",
+      "tileIds": [
+        53,
+        112,
+        116,
+        234,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403
+      ],
+      "threshold": 1500,
+      "approximate": true,
+      "fallback": false,
+      "note": "Wiki 官方沙/砂岩证据与1500格阈值（Skyblock 300）；Ocean 范围沙排除和层深例外尚未在本分类器复刻，因此整体保守标记为近似。",
+      "adjustment": {
+        "skyblockThreshold": 300
+      }
+    },
+    {
+      "key": "corruption",
+      "name": "腐化",
+      "tileIds": [
+        23,
+        24,
+        25,
+        32,
+        112,
+        163,
+        398,
+        400,
+        661
+      ],
+      "threshold": 300,
+      "approximate": false,
+      "fallback": false,
+      "note": "Wiki 官方数值；已录入向日葵/神圣格修正。",
+      "adjustment": {
+        "sunflowerTileId": 27,
+        "sunflowerPenalty": 80,
+        "opposingTileIds": [
+          109,
+          110,
+          113,
+          116,
+          117,
+          164,
+          402,
+          403,
+          492
+        ],
+        "opposingPenalty": 1
+      }
+    },
+    {
+      "key": "crimson",
+      "name": "猩红",
+      "tileIds": [
+        199,
+        200,
+        201,
+        203,
+        234,
+        352,
+        399,
+        401,
+        662
+      ],
+      "threshold": 300,
+      "approximate": false,
+      "fallback": false,
+      "note": "Wiki 官方数值；已录入向日葵/神圣格修正。",
+      "adjustment": {
+        "sunflowerTileId": 27,
+        "sunflowerPenalty": 80,
+        "opposingTileIds": [
+          109,
+          110,
+          113,
+          116,
+          117,
+          164,
+          402,
+          403,
+          492
+        ],
+        "opposingPenalty": 1
+      }
+    },
+    {
+      "key": "hallow",
+      "name": "神圣",
+      "tileIds": [
+        109,
+        110,
+        113,
+        116,
+        117,
+        164,
+        402,
+        403,
+        492
+      ],
+      "threshold": 125,
+      "approximate": false,
+      "fallback": false,
+      "note": "Wiki 官方数值；已录入腐败/猩红格修正。",
+      "adjustment": {
+        "opposingTileIds": [
+          23,
+          24,
+          25,
+          32,
+          112,
+          163,
+          199,
+          200,
+          201,
+          203,
+          234,
+          352,
+          398,
+          399,
+          400,
+          401,
+          661,
+          662
+        ],
+        "opposingPenalty": 1
+      }
+    },
+    {
+      "key": "jungle",
+      "name": "丛林",
+      "tileIds": [
+        60,
+        61,
+        62,
+        74,
+        225,
+        226
+      ],
+      "threshold": 140,
+      "approximate": false,
+      "fallback": false,
+      "note": "Wiki 列出的证据；普通泥块不计数，233 大型丛林植物不计数，红木/生命红木系列不计数。"
+    },
+    {
+      "key": "mushroom",
+      "name": "蘑菇",
+      "tileIds": [
+        70,
+        71,
+        72,
+        190,
+        528
+      ],
+      "threshold": 100,
+      "approximate": false,
+      "fallback": false,
+      "note": "Wiki 表格为100格；注释称功能切换101格/背景201格。本版按100格并保留该注记。"
+    },
+    {
+      "key": "dungeon",
+      "name": "地牢",
+      "tileIds": [
+        41,
+        43,
+        44,
+        481,
+        482,
+        483
+      ],
+      "threshold": 250,
+      "approximate": true,
+      "fallback": false,
+      "note": "250格砖块数值来自 Wiki；中心不安全墙/深度前提只能用悬停格代理，因此整体标近似。"
+    },
+    {
+      "key": "lihzahrd",
+      "name": "蜥蜴神庙",
+      "tileIds": [
+        226,
+        237,
+        303
+      ],
+      "threshold": 635,
+      "approximate": true,
+      "fallback": false,
+      "note": "Wiki 只给中心不安全墙条件，没有块数阈值；此处仅保留结构证据启发式并明确标近似。"
+    },
+    {
+      "key": "granite",
+      "name": "花岗岩",
+      "tileIds": [
+        368,
+        369,
+        576
+      ],
+      "threshold": 635,
+      "approximate": true,
+      "fallback": false,
+      "note": "Wiki 描述但没有官方检测阈值；沿用旧证据集，按官方扫描窗的3%密度重新设启发式阈值。"
+    },
+    {
+      "key": "marble",
+      "name": "大理石",
+      "tileIds": [
+        357,
+        367,
+        561
+      ],
+      "threshold": 635,
+      "approximate": true,
+      "fallback": false,
+      "note": "Wiki 描述但没有官方检测阈值；沿用旧证据集，按官方扫描窗的3%密度重新设启发式阈值。"
+    },
+    {
+      "key": "sky",
+      "name": "天空",
+      "tileIds": [
+        189,
+        196,
+        202
+      ],
+      "threshold": 635,
+      "approximate": true,
+      "fallback": false,
+      "note": "官方 Space 是层而非块数；当前云块证据只能近似，故明确标注。"
+    },
+    {
+      "key": "ocean",
+      "name": "海洋",
+      "tileIds": [
+        81,
+        322,
+        323,
+        324,
+        495,
+        518,
+        519,
+        529,
+        549
+      ],
+      "threshold": 635,
+      "approximate": true,
+      "fallback": false,
+      "note": "Wiki 用世界边界位置判定，1001格水只是钓鱼阈值；此处仍为植物证据启发式并标近似。"
+    },
+    {
+      "key": "underworld",
+      "name": "地狱",
+      "tileIds": [
+        57,
+        58,
+        76,
+        77,
+        633,
+        634,
+        635,
+        637,
+        638,
+        684
+      ],
+      "threshold": 635,
+      "approximate": true,
+      "fallback": false,
+      "note": "官方 Underworld 按底层位置判定；当前地狱块证据只能近似，故明确标注。"
+    },
+    {
+      "key": "forest",
+      "name": "森林",
+      "tileIds": [],
+      "threshold": 0,
+      "approximate": false,
+      "fallback": true,
+      "note": "Wiki 规则是“无其他群系且不在 Underworld”的默认，不是块数阈值；这里作为无其他达标时的默认提示。"
+    }
+  ]
+}

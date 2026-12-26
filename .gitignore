@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+.dotnet/
+TestResults/
+*.user
+*.pdb
+*.log
+
+# Local build outputs, smoke evidence, release staging and portable user settings.
+artifacts/
+portable-data/
+.ptc-repl-*
+Thumbs.db
+.DS_Store

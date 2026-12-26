@@ -1,0 +1,5696 @@
+{
+  "schemaVersion": 1,
+  "paletteId": "terramap-1.4.5-dynamic",
+  "approximate": true,
+  "source": "TerraMap 1.4.5 dynamic map-color profile (19ef83a77235291f3be29839aac5a1727bf17766), tile option0 / wall option0 / liquids as first-color presentation; terrain rendering is always TerraMapColorResolver (not these flat colors). Markers, legend and fallback presentation colors retained. No TEdit palette v3 colors remain.",
+  "gameVersions": [
+    "1.4.5"
+  ],
+  "worldFileVersions": [
+    329
+  ],
+  "tiles": [
+    {
+      "id": 0,
+      "name": "Dirt Block",
+      "argb": "#FF976B4B"
+    },
+    {
+      "id": 1,
+      "name": "Stone Block",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 2,
+      "name": "Grass Block",
+      "argb": "#FF1CD85E"
+    },
+    {
+      "id": 3,
+      "name": "Forest Short Plants",
+      "argb": "#FF1AC454"
+    },
+    {
+      "id": 4,
+      "name": "Torches",
+      "argb": "#FFFDDD03"
+    },
+    {
+      "id": 5,
+      "name": "Trees",
+      "argb": "#FF976B4B"
+    },
+    {
+      "id": 6,
+      "name": "Iron Ore",
+      "argb": "#FF8C6550"
+    },
+    {
+      "id": 7,
+      "name": "Copper Ore",
+      "argb": "#FF964316"
+    },
+    {
+      "id": 8,
+      "name": "Gold Ore",
+      "argb": "#FFB9A417"
+    },
+    {
+      "id": 9,
+      "name": "Silver Ore",
+      "argb": "#FFB9C2C3"
+    },
+    {
+      "id": 10,
+      "name": "Doors (Closed)",
+      "argb": "#FF77694F"
+    },
+    {
+      "id": 11,
+      "name": "Doors (Open)",
+      "argb": "#FF77694F"
+    },
+    {
+      "id": 12,
+      "name": "Crystal Heart",
+      "argb": "#FFAE1845"
+    },
+    {
+      "id": 13,
+      "name": "Placed Bottles",
+      "argb": "#FF85D5F7"
+    },
+    {
+      "id": 14,
+      "name": "Tables",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 15,
+      "name": "Chairs",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 16,
+      "name": "Anvils",
+      "argb": "#FF8C8274"
+    },
+    {
+      "id": 17,
+      "name": "Furnace",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 18,
+      "name": "Work Benches",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 19,
+      "name": "Platforms",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 20,
+      "name": "Saplings",
+      "argb": "#FFA37451"
+    },
+    {
+      "id": 21,
+      "name": "Chests",
+      "argb": "#FFAE815C"
+    },
+    {
+      "id": 22,
+      "name": "Demonite Ore",
+      "argb": "#FF625FA7"
+    },
+    {
+      "id": 23,
+      "name": "Corrupt Grass Block",
+      "argb": "#FF8D89DF"
+    },
+    {
+      "id": 24,
+      "name": "Corruption Short Plants",
+      "argb": "#FF7A74DA"
+    },
+    {
+      "id": 25,
+      "name": "Ebonstone Block",
+      "argb": "#FF6D5A80"
+    },
+    {
+      "id": 26,
+      "name": "Altars",
+      "argb": "#FF77657D"
+    },
+    {
+      "id": 27,
+      "name": "Sunflower",
+      "argb": "#FF369A36"
+    },
+    {
+      "id": 28,
+      "name": "Pots",
+      "argb": "#FF974F50"
+    },
+    {
+      "id": 29,
+      "name": "Piggy Bank",
+      "argb": "#FFAF6980"
+    },
+    {
+      "id": 30,
+      "name": "Wood",
+      "argb": "#FF976B4B"
+    },
+    {
+      "id": 31,
+      "name": "Orb Heart",
+      "argb": "#FF8D78A8"
+    },
+    {
+      "id": 32,
+      "name": "Corruption Thorns",
+      "argb": "#FF9787B7"
+    },
+    {
+      "id": 33,
+      "name": "Candles",
+      "argb": "#FFFDDD03"
+    },
+    {
+      "id": 34,
+      "name": "Chandeliers",
+      "argb": "#FFEBA687"
+    },
+    {
+      "id": 35,
+      "name": "Jack 'O Lantern",
+      "argb": "#FFE2911E"
+    },
+    {
+      "id": 36,
+      "name": "Presents",
+      "argb": "#FFE6595C"
+    },
+    {
+      "id": 37,
+      "name": "Meteorite Ore",
+      "argb": "#FF685654"
+    },
+    {
+      "id": 38,
+      "name": "Gray Brick",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 39,
+      "name": "Red Brick",
+      "argb": "#FFB53E3B"
+    },
+    {
+      "id": 40,
+      "name": "Clay Block",
+      "argb": "#FF925144"
+    },
+    {
+      "id": 41,
+      "name": "Blue Brick",
+      "argb": "#FF42546D"
+    },
+    {
+      "id": 42,
+      "name": "Lanterns",
+      "argb": "#FFFBEB7F"
+    },
+    {
+      "id": 43,
+      "name": "Green Brick",
+      "argb": "#FF54643F"
+    },
+    {
+      "id": 44,
+      "name": "Pink Brick",
+      "argb": "#FF6B4463"
+    },
+    {
+      "id": 45,
+      "name": "Gold Brick",
+      "argb": "#FFB9A417"
+    },
+    {
+      "id": 46,
+      "name": "Silver Brick",
+      "argb": "#FFB9C2C3"
+    },
+    {
+      "id": 47,
+      "name": "Copper Brick",
+      "argb": "#FF964316"
+    },
+    {
+      "id": 48,
+      "name": "Spike",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 49,
+      "name": "Water Candle",
+      "argb": "#FF59C9FF"
+    },
+    {
+      "id": 50,
+      "name": "Books",
+      "argb": "#FFAA3072"
+    },
+    {
+      "id": 51,
+      "name": "Cobweb",
+      "argb": "#FFC0CACB"
+    },
+    {
+      "id": 52,
+      "name": "Vines",
+      "argb": "#FF17B14C"
+    },
+    {
+      "id": 53,
+      "name": "Sand Block",
+      "argb": "#FFBAA854"
+    },
+    {
+      "id": 54,
+      "name": "Glass Block",
+      "argb": "#FFC8F6FE"
+    },
+    {
+      "id": 55,
+      "name": "Sign",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 56,
+      "name": "Obsidian Block",
+      "argb": "#FF2B2854"
+    },
+    {
+      "id": 57,
+      "name": "Ash Block",
+      "argb": "#FF44444C"
+    },
+    {
+      "id": 58,
+      "name": "Hellstone Ore",
+      "argb": "#FF8E4242"
+    },
+    {
+      "id": 59,
+      "name": "Mud Block",
+      "argb": "#FF5C4449"
+    },
+    {
+      "id": 60,
+      "name": "Jungle Grass Block",
+      "argb": "#FF8FD71D"
+    },
+    {
+      "id": 61,
+      "name": "Jungle Short Plants",
+      "argb": "#FF87C41A"
+    },
+    {
+      "id": 62,
+      "name": "Jungle Vines",
+      "argb": "#FF79B018"
+    },
+    {
+      "id": 63,
+      "name": "Sapphire Stone Block",
+      "argb": "#FF6E8CB6"
+    },
+    {
+      "id": 64,
+      "name": "Ruby Stone Block",
+      "argb": "#FFC46072"
+    },
+    {
+      "id": 65,
+      "name": "Emerald Stone Block",
+      "argb": "#FF389661"
+    },
+    {
+      "id": 66,
+      "name": "Topaz Stone Block",
+      "argb": "#FFA0763A"
+    },
+    {
+      "id": 67,
+      "name": "Amethyst Stone Block",
+      "argb": "#FF8C3AA6"
+    },
+    {
+      "id": 68,
+      "name": "Diamond Stone Block",
+      "argb": "#FF7DBFC5"
+    },
+    {
+      "id": 69,
+      "name": "Jungle Thorns",
+      "argb": "#FFBE965C"
+    },
+    {
+      "id": 70,
+      "name": "Mushroom Grass Block",
+      "argb": "#FF5D7FFF"
+    },
+    {
+      "id": 71,
+      "name": "Mushroom Plant",
+      "argb": "#FFB6AF82"
+    },
+    {
+      "id": 72,
+      "name": "Giant Glowing Mushroom (Underground)",
+      "argb": "#FFB6AF82"
+    },
+    {
+      "id": 73,
+      "name": "Forest Tall Plants",
+      "argb": "#FF1BC56D"
+    },
+    {
+      "id": 74,
+      "name": "Jungle Tall Plants",
+      "argb": "#FF60C51B"
+    },
+    {
+      "id": 75,
+      "name": "Obsidian Brick",
+      "argb": "#FF1A1A1A"
+    },
+    {
+      "id": 76,
+      "name": "Hellstone Brick",
+      "argb": "#FF8E4242"
+    },
+    {
+      "id": 77,
+      "name": "Hellforge",
+      "argb": "#FFEE5546"
+    },
+    {
+      "id": 78,
+      "name": "Clay Pot",
+      "argb": "#FF796E61"
+    },
+    {
+      "id": 79,
+      "name": "Beds",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 80,
+      "name": "Cactus Plant",
+      "argb": "#FF497811"
+    },
+    {
+      "id": 81,
+      "name": "Coral",
+      "argb": "#FFF585BF"
+    },
+    {
+      "id": 82,
+      "name": "Herbs (Sprout)",
+      "argb": "#FFF6C51A"
+    },
+    {
+      "id": 83,
+      "name": "Herbs (Mature)",
+      "argb": "#FFF6C51A"
+    },
+    {
+      "id": 84,
+      "name": "Herbs (Bloom)",
+      "argb": "#FFF6C51A"
+    },
+    {
+      "id": 85,
+      "name": "Tombstones",
+      "argb": "#FFC0C0C0"
+    },
+    {
+      "id": 86,
+      "name": "Loom",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 87,
+      "name": "Pianos",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 88,
+      "name": "Dressers",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 89,
+      "name": "Benches",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 90,
+      "name": "Bathtubs",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 91,
+      "name": "Banners",
+      "argb": "#FF0D5882"
+    },
+    {
+      "id": 92,
+      "name": "Lamp Post",
+      "argb": "#FFD5E5ED"
+    },
+    {
+      "id": 93,
+      "name": "Lamps",
+      "argb": "#FFFDDD03"
+    },
+    {
+      "id": 94,
+      "name": "Keg",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 95,
+      "name": "Chinese Lantern",
+      "argb": "#FFFFA21F"
+    },
+    {
+      "id": 96,
+      "name": "Cooking Pots",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 97,
+      "name": "Safe",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 98,
+      "name": "Skull Lantern",
+      "argb": "#FFFDDD03"
+    },
+    {
+      "id": 99,
+      "name": "Trash Can",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 100,
+      "name": "Candelabras",
+      "argb": "#FFFDDD03"
+    },
+    {
+      "id": 101,
+      "name": "Bookcases",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 102,
+      "name": "Throne",
+      "argb": "#FFE5D449"
+    },
+    {
+      "id": 103,
+      "name": "Bowls",
+      "argb": "#FF8D624D"
+    },
+    {
+      "id": 104,
+      "name": "Clocks",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 105,
+      "name": "Statue",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 106,
+      "name": "Sawmill",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 107,
+      "name": "Cobalt Ore",
+      "argb": "#FF0B508F"
+    },
+    {
+      "id": 108,
+      "name": "Mythril Ore",
+      "argb": "#FF5BA9A9"
+    },
+    {
+      "id": 109,
+      "name": "Hallowed Grass Block",
+      "argb": "#FF4EC1E3"
+    },
+    {
+      "id": 110,
+      "name": "Hallow Short Plants",
+      "argb": "#FF30BA87"
+    },
+    {
+      "id": 111,
+      "name": "Adamantite Ore",
+      "argb": "#FF801A34"
+    },
+    {
+      "id": 112,
+      "name": "Ebonsand Block",
+      "argb": "#FF67627A"
+    },
+    {
+      "id": 113,
+      "name": "Hallow Tall Plants",
+      "argb": "#FF30D0EA"
+    },
+    {
+      "id": 114,
+      "name": "Tinkerer's Workshop",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 115,
+      "name": "Hallowed Vines",
+      "argb": "#FF21ABCF"
+    },
+    {
+      "id": 116,
+      "name": "Pearlsand Block",
+      "argb": "#FFEEE1DA"
+    },
+    {
+      "id": 117,
+      "name": "Pearlstone Block",
+      "argb": "#FFB5ACBE"
+    },
+    {
+      "id": 118,
+      "name": "Pearlstone Brick",
+      "argb": "#FFEEE1DA"
+    },
+    {
+      "id": 119,
+      "name": "Iridescent Brick",
+      "argb": "#FF6B5C6C"
+    },
+    {
+      "id": 120,
+      "name": "Mudstone Brick",
+      "argb": "#FF5C4449"
+    },
+    {
+      "id": 121,
+      "name": "Cobalt Brick",
+      "argb": "#FF0B508F"
+    },
+    {
+      "id": 122,
+      "name": "Mythril Brick",
+      "argb": "#FF5BA9A9"
+    },
+    {
+      "id": 123,
+      "name": "Silt Block",
+      "argb": "#FF6A6B76"
+    },
+    {
+      "id": 124,
+      "name": "Wooden Beam",
+      "argb": "#FF493324"
+    },
+    {
+      "id": 125,
+      "name": "Crystal Ball",
+      "argb": "#FF8DAFFF"
+    },
+    {
+      "id": 126,
+      "name": "Disco Ball",
+      "argb": "#FF9FD1E5"
+    },
+    {
+      "id": 127,
+      "name": "Ice (Ice Rod)",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 128,
+      "name": "Mannequin (Legacy)",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 129,
+      "name": "Crystal Shard",
+      "argb": "#FFFF75E0"
+    },
+    {
+      "id": 130,
+      "name": "Active Stone Block",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 131,
+      "name": "Inactive Stone Block",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 132,
+      "name": "Lever",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 133,
+      "name": "Forges",
+      "argb": "#FFE73538"
+    },
+    {
+      "id": 134,
+      "name": "Anvils (Hardmode)",
+      "argb": "#FFA6BB99"
+    },
+    {
+      "id": 135,
+      "name": "Pressure Plates",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 136,
+      "name": "Switch",
+      "argb": "#FFD5CBCC"
+    },
+    {
+      "id": 137,
+      "name": "Traps",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 138,
+      "name": "Boulder",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 139,
+      "name": "Music Boxes",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 140,
+      "name": "Demonite Brick",
+      "argb": "#FF625FA7"
+    },
+    {
+      "id": 141,
+      "name": "Explosives",
+      "argb": "#FFC03B3B"
+    },
+    {
+      "id": 142,
+      "name": "Inlet Pump",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 143,
+      "name": "Outlet Pump",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 144,
+      "name": "Timers",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 145,
+      "name": "Red Candy Cane Block",
+      "argb": "#FFC01E1E"
+    },
+    {
+      "id": 146,
+      "name": "Green Candy Cane Block",
+      "argb": "#FF2BC01E"
+    },
+    {
+      "id": 147,
+      "name": "Snow Block",
+      "argb": "#FFD3ECF1"
+    },
+    {
+      "id": 148,
+      "name": "Snow Brick",
+      "argb": "#FFD3ECF1"
+    },
+    {
+      "id": 149,
+      "name": "Holiday Lights",
+      "argb": "#FFDC3232"
+    },
+    {
+      "id": 150,
+      "name": "Adamantite Beam",
+      "argb": "#FF801A34"
+    },
+    {
+      "id": 151,
+      "name": "Sandstone Brick",
+      "argb": "#FFBEAB5E"
+    },
+    {
+      "id": 152,
+      "name": "Ebonstone Brick",
+      "argb": "#FF8085B8"
+    },
+    {
+      "id": 153,
+      "name": "Red Stucco",
+      "argb": "#FFEF8D7E"
+    },
+    {
+      "id": 154,
+      "name": "Yellow Stucco",
+      "argb": "#FFBEAB5E"
+    },
+    {
+      "id": 155,
+      "name": "Green Stucco",
+      "argb": "#FF83A2A1"
+    },
+    {
+      "id": 156,
+      "name": "Gray Stucco",
+      "argb": "#FFAAAB9D"
+    },
+    {
+      "id": 157,
+      "name": "Ebonwood",
+      "argb": "#FF68647E"
+    },
+    {
+      "id": 158,
+      "name": "Rich Mahogany",
+      "argb": "#FF915155"
+    },
+    {
+      "id": 159,
+      "name": "Pearlwood",
+      "argb": "#FF948562"
+    },
+    {
+      "id": 160,
+      "name": "Rainbow Brick",
+      "argb": "#FFFF4C4C"
+    },
+    {
+      "id": 161,
+      "name": "Ice Block",
+      "argb": "#FF90C3E8"
+    },
+    {
+      "id": 162,
+      "name": "Thin Ice Block",
+      "argb": "#FFB8DBF0"
+    },
+    {
+      "id": 163,
+      "name": "Purple Ice Block",
+      "argb": "#FFAE91D6"
+    },
+    {
+      "id": 164,
+      "name": "Pink Ice Block",
+      "argb": "#FFDAB6CC"
+    },
+    {
+      "id": 165,
+      "name": "Cave Decos",
+      "argb": "#FF73ADE5"
+    },
+    {
+      "id": 166,
+      "name": "Tin Ore",
+      "argb": "#FF817D5D"
+    },
+    {
+      "id": 167,
+      "name": "Lead Ore",
+      "argb": "#FF3E5272"
+    },
+    {
+      "id": 168,
+      "name": "Tungsten Ore",
+      "argb": "#FF849D7F"
+    },
+    {
+      "id": 169,
+      "name": "Platinum Ore",
+      "argb": "#FF98ABC6"
+    },
+    {
+      "id": 170,
+      "name": "Pine Tree Block",
+      "argb": "#FF1B6D45"
+    },
+    {
+      "id": 171,
+      "name": "Christmas Tree",
+      "argb": "#FF218755"
+    },
+    {
+      "id": 172,
+      "name": "Sinks",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 173,
+      "name": "Platinum Candelabra",
+      "argb": "#FFFDDD03"
+    },
+    {
+      "id": 174,
+      "name": "Platinum Candle",
+      "argb": "#FFFDDD03"
+    },
+    {
+      "id": 175,
+      "name": "Tin Brick",
+      "argb": "#FF817D5D"
+    },
+    {
+      "id": 176,
+      "name": "Tungsten Brick",
+      "argb": "#FF849D7F"
+    },
+    {
+      "id": 177,
+      "name": "Platinum Brick",
+      "argb": "#FF98ABC6"
+    },
+    {
+      "id": 178,
+      "name": "Gems",
+      "argb": "#FFD05EC9"
+    },
+    {
+      "id": 179,
+      "name": "Green Moss Block",
+      "argb": "#FF318672"
+    },
+    {
+      "id": 180,
+      "name": "Yellow Moss Block",
+      "argb": "#FF7E8631"
+    },
+    {
+      "id": 181,
+      "name": "Red Moss Block",
+      "argb": "#FF863B31"
+    },
+    {
+      "id": 182,
+      "name": "Blue Moss Block",
+      "argb": "#FF2B568C"
+    },
+    {
+      "id": 183,
+      "name": "Purple Moss Block",
+      "argb": "#FF793186"
+    },
+    {
+      "id": 184,
+      "name": "Moss Plants",
+      "argb": "#FF1D6A58"
+    },
+    {
+      "id": 185,
+      "name": "Small Decos",
+      "argb": "#FF636363"
+    },
+    {
+      "id": 186,
+      "name": "Decos (3x2)",
+      "argb": "#FF636363"
+    },
+    {
+      "id": 187,
+      "name": "Decos (3x2) (Group 2)",
+      "argb": "#FF636363"
+    },
+    {
+      "id": 188,
+      "name": "Cactus Block",
+      "argb": "#FF497811"
+    },
+    {
+      "id": 189,
+      "name": "Cloud Block",
+      "argb": "#FFDFFFFF"
+    },
+    {
+      "id": 190,
+      "name": "Glowing Mushroom Block",
+      "argb": "#FFB6AF82"
+    },
+    {
+      "id": 191,
+      "name": "Living Wood Block",
+      "argb": "#FF976B4B"
+    },
+    {
+      "id": 192,
+      "name": "Living Leaf Block",
+      "argb": "#FF1AC454"
+    },
+    {
+      "id": 193,
+      "name": "Slime Block",
+      "argb": "#FF3879FF"
+    },
+    {
+      "id": 194,
+      "name": "Bone Block",
+      "argb": "#FF9D9D6B"
+    },
+    {
+      "id": 195,
+      "name": "Flesh Block",
+      "argb": "#FF861622"
+    },
+    {
+      "id": 196,
+      "name": "Rain Cloud Block",
+      "argb": "#FF9390B2"
+    },
+    {
+      "id": 197,
+      "name": "Frozen Slime Block",
+      "argb": "#FF61C8E1"
+    },
+    {
+      "id": 198,
+      "name": "Asphalt Block",
+      "argb": "#FF3E3D34"
+    },
+    {
+      "id": 199,
+      "name": "Crimson Grass Block",
+      "argb": "#FFD05050"
+    },
+    {
+      "id": 200,
+      "name": "Red Ice Block",
+      "argb": "#FFD89890"
+    },
+    {
+      "id": 201,
+      "name": "Crimson Short Plants",
+      "argb": "#FFCB3D40"
+    },
+    {
+      "id": 202,
+      "name": "Sunplate Block",
+      "argb": "#FFD5B21C"
+    },
+    {
+      "id": 203,
+      "name": "Crimstone Block",
+      "argb": "#FF802C2D"
+    },
+    {
+      "id": 204,
+      "name": "Crimtane Ore",
+      "argb": "#FF7D3741"
+    },
+    {
+      "id": 205,
+      "name": "Crimson Vines",
+      "argb": "#FFBA3234"
+    },
+    {
+      "id": 206,
+      "name": "Ice Brick",
+      "argb": "#FF7CAFC9"
+    },
+    {
+      "id": 207,
+      "name": "Water Fountains",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 208,
+      "name": "Shadewood",
+      "argb": "#FF586976"
+    },
+    {
+      "id": 209,
+      "name": "Cannons",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 210,
+      "name": "Land Mine",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 211,
+      "name": "Chlorophyte Ore",
+      "argb": "#FFBFE973"
+    },
+    {
+      "id": 212,
+      "name": "Snowball Launcher",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 213,
+      "name": "Rope",
+      "argb": "#FF897843"
+    },
+    {
+      "id": 214,
+      "name": "Chain",
+      "argb": "#FF676767"
+    },
+    {
+      "id": 215,
+      "name": "Campfires",
+      "argb": "#FFFE7902"
+    },
+    {
+      "id": 216,
+      "name": "Rockets",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 217,
+      "name": "Blend-O-Matic",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 218,
+      "name": "Meat Grinder",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 219,
+      "name": "Extractinator",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 220,
+      "name": "Solidifier",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 221,
+      "name": "Palladium Ore",
+      "argb": "#FFEF5A32"
+    },
+    {
+      "id": 222,
+      "name": "Orichalcum Ore",
+      "argb": "#FFE760E4"
+    },
+    {
+      "id": 223,
+      "name": "Titanium Ore",
+      "argb": "#FF395565"
+    },
+    {
+      "id": 224,
+      "name": "Slush Block",
+      "argb": "#FF6B848B"
+    },
+    {
+      "id": 225,
+      "name": "Hive Block",
+      "argb": "#FFE37D16"
+    },
+    {
+      "id": 226,
+      "name": "Lihzahrd Brick",
+      "argb": "#FF8D3800"
+    },
+    {
+      "id": 227,
+      "name": "Dye Plants",
+      "argb": "#FF4AC59B"
+    },
+    {
+      "id": 228,
+      "name": "Dye Vat",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 229,
+      "name": "Honey Block",
+      "argb": "#FFFF9C0C"
+    },
+    {
+      "id": 230,
+      "name": "Crispy Honey Block",
+      "argb": "#FF834F0D"
+    },
+    {
+      "id": 231,
+      "name": "Larva",
+      "argb": "#FFE0C265"
+    },
+    {
+      "id": 232,
+      "name": "Wooden Spike",
+      "argb": "#FF915155"
+    },
+    {
+      "id": 233,
+      "name": "Jungle Large Plants",
+      "argb": "#FF6BB61D"
+    },
+    {
+      "id": 234,
+      "name": "Crimsand Block",
+      "argb": "#FF352C29"
+    },
+    {
+      "id": 235,
+      "name": "Teleporter",
+      "argb": "#FFD6B82E"
+    },
+    {
+      "id": 236,
+      "name": "Life Fruit Plant",
+      "argb": "#FF95E857"
+    },
+    {
+      "id": 237,
+      "name": "Lihzahrd Altar",
+      "argb": "#FFFFF133"
+    },
+    {
+      "id": 238,
+      "name": "Plantera's Bulb",
+      "argb": "#FFE180CE"
+    },
+    {
+      "id": 239,
+      "name": "Ore Bars",
+      "argb": "#FFE0C265"
+    },
+    {
+      "id": 240,
+      "name": "Wall Hangings 3x3",
+      "argb": "#FF78553C"
+    },
+    {
+      "id": 241,
+      "name": "Catacombs",
+      "argb": "#FF4D4A48"
+    },
+    {
+      "id": 242,
+      "name": "Paintings 6x4",
+      "argb": "#FF63321E"
+    },
+    {
+      "id": 243,
+      "name": "Imbuing Station",
+      "argb": "#FFC6C4AA"
+    },
+    {
+      "id": 244,
+      "name": "Bubble Machine",
+      "argb": "#FFC8F5FD"
+    },
+    {
+      "id": 245,
+      "name": "Paintings 2x3",
+      "argb": "#FF63321E"
+    },
+    {
+      "id": 246,
+      "name": "Paintings 3x2",
+      "argb": "#FF63321E"
+    },
+    {
+      "id": 247,
+      "name": "Autohammer",
+      "argb": "#FF8C9696"
+    },
+    {
+      "id": 248,
+      "name": "Palladium Column",
+      "argb": "#FFDB4726"
+    },
+    {
+      "id": 249,
+      "name": "Bubblegum Block",
+      "argb": "#FFEB26E7"
+    },
+    {
+      "id": 250,
+      "name": "Titanstone Block",
+      "argb": "#FF56555C"
+    },
+    {
+      "id": 251,
+      "name": "Pumpkin Block",
+      "argb": "#FFEB9617"
+    },
+    {
+      "id": 252,
+      "name": "Hay Block",
+      "argb": "#FF99832C"
+    },
+    {
+      "id": 253,
+      "name": "Spooky Wood",
+      "argb": "#FF393061"
+    },
+    {
+      "id": 254,
+      "name": "Pumpkin Plant",
+      "argb": "#FFF89E5C"
+    },
+    {
+      "id": 255,
+      "name": "Amethyst Gemspark Block (Offline)",
+      "argb": "#FF6B319A"
+    },
+    {
+      "id": 256,
+      "name": "Topaz Gemspark Block (Offline)",
+      "argb": "#FF9A9431"
+    },
+    {
+      "id": 257,
+      "name": "Sapphire Gemspark Block (Offline)",
+      "argb": "#FF31319A"
+    },
+    {
+      "id": 258,
+      "name": "Emerald Gemspark Block (Offline)",
+      "argb": "#FF319A44"
+    },
+    {
+      "id": 259,
+      "name": "Ruby Gemspark Block (Offline)",
+      "argb": "#FF9A314D"
+    },
+    {
+      "id": 260,
+      "name": "Diamond Gemspark Block (Offline)",
+      "argb": "#FF555976"
+    },
+    {
+      "id": 261,
+      "name": "Amber Gemspark Block (Offline)",
+      "argb": "#FF9A5331"
+    },
+    {
+      "id": 262,
+      "name": "Amethyst Gemspark Block",
+      "argb": "#FFDD4FFF"
+    },
+    {
+      "id": 263,
+      "name": "Topaz Gemspark Block",
+      "argb": "#FFFAFF4F"
+    },
+    {
+      "id": 264,
+      "name": "Sapphire Gemspark Block",
+      "argb": "#FF4F66FF"
+    },
+    {
+      "id": 265,
+      "name": "Emerald Gemspark Block",
+      "argb": "#FF4FFF59"
+    },
+    {
+      "id": 266,
+      "name": "Ruby Gemspark Block",
+      "argb": "#FFFF4F4F"
+    },
+    {
+      "id": 267,
+      "name": "Diamond Gemspark Block",
+      "argb": "#FFF0F0F7"
+    },
+    {
+      "id": 268,
+      "name": "Amber Gemspark Block",
+      "argb": "#FFFF914F"
+    },
+    {
+      "id": 269,
+      "name": "Womannequin (Legacy)",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 270,
+      "name": "Firefly in a Bottle",
+      "argb": "#FFBBFF6B"
+    },
+    {
+      "id": 271,
+      "name": "Lightning Bug in a Bottle",
+      "argb": "#FF6BFAFF"
+    },
+    {
+      "id": 272,
+      "name": "Cog Block",
+      "argb": "#FF797765"
+    },
+    {
+      "id": 273,
+      "name": "Stone Slab",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 274,
+      "name": "Sandstone Slab",
+      "argb": "#FFBEAB5E"
+    },
+    {
+      "id": 275,
+      "name": "Bunny Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 276,
+      "name": "Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 277,
+      "name": "Mallard Duck Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 278,
+      "name": "Duck Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 279,
+      "name": "Bird Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 280,
+      "name": "Blue Jay Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 281,
+      "name": "Cardinal Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 282,
+      "name": "Fish Bowl",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 283,
+      "name": "Heavy Work Bench",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 284,
+      "name": "Copper Plating",
+      "argb": "#FF964316"
+    },
+    {
+      "id": 285,
+      "name": "Snail Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 286,
+      "name": "Glowing Snail Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 287,
+      "name": "Ammo Box",
+      "argb": "#FF4F8011"
+    },
+    {
+      "id": 288,
+      "name": "Monarch Butterfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 289,
+      "name": "Purple Emperor Butterfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 290,
+      "name": "Red Admiral Butterfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 291,
+      "name": "Ulysses Butterfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 292,
+      "name": "Sulphur Butterfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 293,
+      "name": "Tree Nymph Butterfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 294,
+      "name": "Zebra Swallowtail Butterfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 295,
+      "name": "Julia Butterfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 296,
+      "name": "Scorpion Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 297,
+      "name": "Black Scorpion Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 298,
+      "name": "Frog Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 299,
+      "name": "Mouse Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 300,
+      "name": "Bone Welder",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 301,
+      "name": "Flesh Cloning Vat",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 302,
+      "name": "Glass Kiln",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 303,
+      "name": "Lihzahrd Furnace",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 304,
+      "name": "Living Loom",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 305,
+      "name": "Sky Mill",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 306,
+      "name": "Ice Machine",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 307,
+      "name": "Steampunk Boiler",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 308,
+      "name": "Honey Dispenser",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 309,
+      "name": "Penguin Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 310,
+      "name": "Worm Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 311,
+      "name": "Dynasty Wood",
+      "argb": "#FF753D19"
+    },
+    {
+      "id": 312,
+      "name": "Red Dynasty Shingles",
+      "argb": "#FFCC5D49"
+    },
+    {
+      "id": 313,
+      "name": "Blue Dynasty Shingles",
+      "argb": "#FF57969A"
+    },
+    {
+      "id": 314,
+      "name": "Minecart Track",
+      "argb": "#FFB5A47D"
+    },
+    {
+      "id": 315,
+      "name": "Coralstone Block",
+      "argb": "#FFEB7250"
+    },
+    {
+      "id": 316,
+      "name": "Blue Jellyfish Jar",
+      "argb": "#FF9DB0E2"
+    },
+    {
+      "id": 317,
+      "name": "Green Jellyfish Jar",
+      "argb": "#FF76E381"
+    },
+    {
+      "id": 318,
+      "name": "Pink Jellyfish Jar",
+      "argb": "#FFE376D7"
+    },
+    {
+      "id": 319,
+      "name": "Ship in a Bottle",
+      "argb": "#FF604430"
+    },
+    {
+      "id": 320,
+      "name": "Seaweed Planter",
+      "argb": "#FFCBB997"
+    },
+    {
+      "id": 321,
+      "name": "Boreal Wood",
+      "argb": "#FF604D40"
+    },
+    {
+      "id": 322,
+      "name": "Palm Wood",
+      "argb": "#FFC6AA68"
+    },
+    {
+      "id": 323,
+      "name": "Palm Trees",
+      "argb": "#FFB68D56"
+    },
+    {
+      "id": 324,
+      "name": "Seashells",
+      "argb": "#FFE4D5AD"
+    },
+    {
+      "id": 325,
+      "name": "Tin Plating",
+      "argb": "#FF817D5D"
+    },
+    {
+      "id": 326,
+      "name": "Waterfall Block",
+      "argb": "#FF093DBF"
+    },
+    {
+      "id": 327,
+      "name": "Lavafall Block",
+      "argb": "#FFFD2003"
+    },
+    {
+      "id": 328,
+      "name": "Confetti Block",
+      "argb": "#FFC8F6FE"
+    },
+    {
+      "id": 329,
+      "name": "Midnight Confetti Block",
+      "argb": "#FF0F0F0F"
+    },
+    {
+      "id": 330,
+      "name": "Copper Coin Pile",
+      "argb": "#FFE2764C"
+    },
+    {
+      "id": 331,
+      "name": "Silver Coin Pile",
+      "argb": "#FFA1ACAD"
+    },
+    {
+      "id": 332,
+      "name": "Gold Coin Pile",
+      "argb": "#FFCCB548"
+    },
+    {
+      "id": 333,
+      "name": "Platinum Coin Pile",
+      "argb": "#FFBEBEB2"
+    },
+    {
+      "id": 334,
+      "name": "Weapon Rack (Legacy - DO NOT USE)",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 335,
+      "name": "Fireworks Box",
+      "argb": "#FFD9AE89"
+    },
+    {
+      "id": 336,
+      "name": "Living Fire Block",
+      "argb": "#FFFD3E03"
+    },
+    {
+      "id": 337,
+      "name": "Text Statue",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 338,
+      "name": "Firework Fountain",
+      "argb": "#FF55FFA0"
+    },
+    {
+      "id": 339,
+      "name": "Grasshopper Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 340,
+      "name": "Living Cursed Fire Block",
+      "argb": "#FF60F802"
+    },
+    {
+      "id": 341,
+      "name": "Living Demon Fire Block",
+      "argb": "#FF694ACA"
+    },
+    {
+      "id": 342,
+      "name": "Living Frost Fire Block",
+      "argb": "#FF1DF0FF"
+    },
+    {
+      "id": 343,
+      "name": "Living Ichor Fire Block",
+      "argb": "#FFFECA50"
+    },
+    {
+      "id": 344,
+      "name": "Living Ultrabright Fire Block",
+      "argb": "#FF83FCF5"
+    },
+    {
+      "id": 345,
+      "name": "Honeyfall Block",
+      "argb": "#FFFF9C0C"
+    },
+    {
+      "id": 346,
+      "name": "Chlorophyte Brick",
+      "argb": "#FF95D459"
+    },
+    {
+      "id": 347,
+      "name": "Crimtane Brick",
+      "argb": "#FFEC4A4F"
+    },
+    {
+      "id": 348,
+      "name": "Shroomite Plating",
+      "argb": "#FF2C1AE9"
+    },
+    {
+      "id": 349,
+      "name": "Mushroom Statue",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 350,
+      "name": "Martian Conduit Plating",
+      "argb": "#FF37619B"
+    },
+    {
+      "id": 351,
+      "name": "Smoke Block",
+      "argb": "#FF1F1F1F"
+    },
+    {
+      "id": 352,
+      "name": "Crimtane Thorns",
+      "argb": "#FFEE615E"
+    },
+    {
+      "id": 353,
+      "name": "Vine Rope",
+      "argb": "#FF1CD85E"
+    },
+    {
+      "id": 354,
+      "name": "Bewitching Table",
+      "argb": "#FF8D6B59"
+    },
+    {
+      "id": 355,
+      "name": "Alchemy Table",
+      "argb": "#FF8D6B59"
+    },
+    {
+      "id": 356,
+      "name": "Enchanted Sundial",
+      "argb": "#FFE9CB18"
+    },
+    {
+      "id": 357,
+      "name": "Smooth Marble Block",
+      "argb": "#FFA8B2CC"
+    },
+    {
+      "id": 358,
+      "name": "Gold Bird Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 359,
+      "name": "Gold Bunny Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 360,
+      "name": "Gold Butterfly Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 361,
+      "name": "Gold Frog Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 362,
+      "name": "Gold Grasshopper Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 363,
+      "name": "Gold Mouse Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 364,
+      "name": "Gold Worm Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 365,
+      "name": "Silk Rope",
+      "argb": "#FF9288CD"
+    },
+    {
+      "id": 366,
+      "name": "Web Rope",
+      "argb": "#FFDFE8E9"
+    },
+    {
+      "id": 367,
+      "name": "Marble Block",
+      "argb": "#FFA8B2CC"
+    },
+    {
+      "id": 368,
+      "name": "Granite Block",
+      "argb": "#FF322E68"
+    },
+    {
+      "id": 369,
+      "name": "Smooth Granite Block",
+      "argb": "#FF322E68"
+    },
+    {
+      "id": 370,
+      "name": "Meteorite Brick",
+      "argb": "#FF7F74C2"
+    },
+    {
+      "id": 371,
+      "name": "Pink Slime Block",
+      "argb": "#FFF965BD"
+    },
+    {
+      "id": 372,
+      "name": "Peace Candle",
+      "argb": "#FFFC80C9"
+    },
+    {
+      "id": 373,
+      "name": "Water Drip",
+      "argb": "#FF093DBF"
+    },
+    {
+      "id": 374,
+      "name": "Lava Drip",
+      "argb": "#FFFD2003"
+    },
+    {
+      "id": 375,
+      "name": "Honey Drip",
+      "argb": "#FFFF9C0C"
+    },
+    {
+      "id": 376,
+      "name": "Fishing Crates",
+      "argb": "#FFA0785C"
+    },
+    {
+      "id": 377,
+      "name": "Sharpening Station",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 378,
+      "name": "Target Dummy",
+      "argb": "#FFA07864"
+    },
+    {
+      "id": 379,
+      "name": "Bubble",
+      "argb": "#FFFBD1F0"
+    },
+    {
+      "id": 380,
+      "name": "Planter Boxes",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 381,
+      "name": "Lava Moss",
+      "argb": "#FFFE7902"
+    },
+    {
+      "id": 382,
+      "name": "Flower Vines",
+      "argb": "#FF1CD85E"
+    },
+    {
+      "id": 383,
+      "name": "Living Mahogany Block",
+      "argb": "#FFDD8890"
+    },
+    {
+      "id": 384,
+      "name": "Living Mahogany Leaves Block",
+      "argb": "#FF83CE0C"
+    },
+    {
+      "id": 385,
+      "name": "Crystal Block",
+      "argb": "#FF571590"
+    },
+    {
+      "id": 386,
+      "name": "Trap Door (Open)",
+      "argb": "#FF7F5C45"
+    },
+    {
+      "id": 387,
+      "name": "Trap Door (Closed)",
+      "argb": "#FF7F5C45"
+    },
+    {
+      "id": 388,
+      "name": "Tall Gate (Closed)",
+      "argb": "#FF7F5C45"
+    },
+    {
+      "id": 389,
+      "name": "Tall Gate (Open)",
+      "argb": "#FF7F5C45"
+    },
+    {
+      "id": 390,
+      "name": "Lava Lamp",
+      "argb": "#FFFD2003"
+    },
+    {
+      "id": 391,
+      "name": "Cage Enchanted Nightcrawler",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 392,
+      "name": "Buggy Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 393,
+      "name": "Grubby Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 394,
+      "name": "Sluggy Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 395,
+      "name": "Item Frame",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 396,
+      "name": "Sandstone Block",
+      "argb": "#FFC67C4E"
+    },
+    {
+      "id": 397,
+      "name": "Hardened Sand Block",
+      "argb": "#FFD4C064"
+    },
+    {
+      "id": 398,
+      "name": "Corrupt Hardened Sand Block",
+      "argb": "#FF64527E"
+    },
+    {
+      "id": 399,
+      "name": "Crimson Hardened Sand Block",
+      "argb": "#FF4D4C42"
+    },
+    {
+      "id": 400,
+      "name": "Corrupt Sandstone Block",
+      "argb": "#FF604475"
+    },
+    {
+      "id": 401,
+      "name": "Crimson Sandstone Block",
+      "argb": "#FF443C33"
+    },
+    {
+      "id": 402,
+      "name": "Hallow Hardened Sand Block",
+      "argb": "#FFAEA8BA"
+    },
+    {
+      "id": 403,
+      "name": "Hallow Sandstone Block",
+      "argb": "#FFCD98BA"
+    },
+    {
+      "id": 404,
+      "name": "Desert Fossil Block",
+      "argb": "#FFD49458"
+    },
+    {
+      "id": 405,
+      "name": "Fireplace",
+      "argb": "#FF8C8C8C"
+    },
+    {
+      "id": 406,
+      "name": "Chimney",
+      "argb": "#FF787878"
+    },
+    {
+      "id": 407,
+      "name": "Sturdy Fossil Block",
+      "argb": "#FFFFE384"
+    },
+    {
+      "id": 408,
+      "name": "Luminite Ore",
+      "argb": "#FF555352"
+    },
+    {
+      "id": 409,
+      "name": "Luminite Brick",
+      "argb": "#FF555352"
+    },
+    {
+      "id": 410,
+      "name": "Lunar Monoliths",
+      "argb": "#FF4B8BA6"
+    },
+    {
+      "id": 411,
+      "name": "Detonator",
+      "argb": "#FFE32E2E"
+    },
+    {
+      "id": 412,
+      "name": "Lunar Crafting Station",
+      "argb": "#FF4B8BA6"
+    },
+    {
+      "id": 413,
+      "name": "Red Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 414,
+      "name": "Gold Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 415,
+      "name": "Solar Fragment Block",
+      "argb": "#FFF94B07"
+    },
+    {
+      "id": 416,
+      "name": "Vortex Fragment Block",
+      "argb": "#FF00A0AA"
+    },
+    {
+      "id": 417,
+      "name": "Nebula Fragment Block",
+      "argb": "#FFA057EA"
+    },
+    {
+      "id": 418,
+      "name": "Stardust Fragment Block",
+      "argb": "#FF16ADFE"
+    },
+    {
+      "id": 419,
+      "name": "Logic Lamp",
+      "argb": "#FF585F72"
+    },
+    {
+      "id": 420,
+      "name": "Logic Gates",
+      "argb": "#FF63FF6B"
+    },
+    {
+      "id": 421,
+      "name": "Conveyor Belt (CW)",
+      "argb": "#FF414B5A"
+    },
+    {
+      "id": 422,
+      "name": "Conveyor Belt (CCW)",
+      "argb": "#FF414B5A"
+    },
+    {
+      "id": 423,
+      "name": "Logic Sensor",
+      "argb": "#FFF5C501"
+    },
+    {
+      "id": 424,
+      "name": "Junction Box",
+      "argb": "#FF929BBB"
+    },
+    {
+      "id": 425,
+      "name": "Announcement Box",
+      "argb": "#FF929BBB"
+    },
+    {
+      "id": 426,
+      "name": "Red Team Block",
+      "argb": "#FFA8262F"
+    },
+    {
+      "id": 427,
+      "name": "Red Team Platform",
+      "argb": "#FFB7353E"
+    },
+    {
+      "id": 428,
+      "name": "Weighted Pressure Plates",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 429,
+      "name": "Wire Bulb",
+      "argb": "#FFDCDCDC"
+    },
+    {
+      "id": 430,
+      "name": "Green Team Block",
+      "argb": "#FF27A860"
+    },
+    {
+      "id": 431,
+      "name": "Blue Team Block",
+      "argb": "#FF275EA8"
+    },
+    {
+      "id": 432,
+      "name": "Yellow Team Block",
+      "argb": "#FFF2DD64"
+    },
+    {
+      "id": 433,
+      "name": "Pink Team Block",
+      "argb": "#FFE064F2"
+    },
+    {
+      "id": 434,
+      "name": "White Team Block",
+      "argb": "#FFC5C1D8"
+    },
+    {
+      "id": 435,
+      "name": "Green Team Platform",
+      "argb": "#FF36B76F"
+    },
+    {
+      "id": 436,
+      "name": "Blue Team Platform",
+      "argb": "#FF366DB7"
+    },
+    {
+      "id": 437,
+      "name": "Yellow Team Platform",
+      "argb": "#FFFFEC73"
+    },
+    {
+      "id": 438,
+      "name": "Pink Team Platform",
+      "argb": "#FFEF73FF"
+    },
+    {
+      "id": 439,
+      "name": "White Team Platform",
+      "argb": "#FFD4D0E7"
+    },
+    {
+      "id": 440,
+      "name": "Gem Locks",
+      "argb": "#FFEE3335"
+    },
+    {
+      "id": 441,
+      "name": "Trapped Chests",
+      "argb": "#FFAE815C"
+    },
+    {
+      "id": 442,
+      "name": "Teal Pressure Pad",
+      "argb": "#FF0390C9"
+    },
+    {
+      "id": 443,
+      "name": "Geyser",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 444,
+      "name": "Bee Hive",
+      "argb": "#FFBFB07C"
+    },
+    {
+      "id": 445,
+      "name": "Pixel Box",
+      "argb": "#FFF0F0F0"
+    },
+    {
+      "id": 446,
+      "name": "Silly Pink Balloon Block",
+      "argb": "#FFFF4298"
+    },
+    {
+      "id": 447,
+      "name": "Silly Purple Balloon Block",
+      "argb": "#FFB384FF"
+    },
+    {
+      "id": 448,
+      "name": "Silly Green Balloon Block",
+      "argb": "#FF00CEB4"
+    },
+    {
+      "id": 449,
+      "name": "Blue Streamer",
+      "argb": "#FF5BBAF0"
+    },
+    {
+      "id": 450,
+      "name": "Green Streamer",
+      "argb": "#FF5CF05B"
+    },
+    {
+      "id": 451,
+      "name": "Pink Streamer",
+      "argb": "#FFF05B93"
+    },
+    {
+      "id": 452,
+      "name": "Silly Balloon Machine",
+      "argb": "#FFFF96B5"
+    },
+    {
+      "id": 453,
+      "name": "Silly Tied Balloon",
+      "argb": "#FFB384FF"
+    },
+    {
+      "id": 454,
+      "name": "Pigronata",
+      "argb": "#FFAE10B0"
+    },
+    {
+      "id": 455,
+      "name": "Party Center",
+      "argb": "#FF30E16E"
+    },
+    {
+      "id": 456,
+      "name": "Silly Tied Bundle of Balloons",
+      "argb": "#FFB384FF"
+    },
+    {
+      "id": 457,
+      "name": "Party Presents",
+      "argb": "#FF96A4CE"
+    },
+    {
+      "id": 458,
+      "name": "Sandfall Block",
+      "argb": "#FFD3C66F"
+    },
+    {
+      "id": 459,
+      "name": "Snowfall Block",
+      "argb": "#FFBEDFE8"
+    },
+    {
+      "id": 460,
+      "name": "Snow Cloud Block",
+      "argb": "#FF8DA3B5"
+    },
+    {
+      "id": 461,
+      "name": "Sand Drip",
+      "argb": "#FFD4C064"
+    },
+    {
+      "id": 462,
+      "name": "Desert Spirit Lamp",
+      "argb": "#FFE7B21C"
+    },
+    {
+      "id": 463,
+      "name": "Defender's Forge",
+      "argb": "#FF9BD6F0"
+    },
+    {
+      "id": 464,
+      "name": "War Table",
+      "argb": "#FFE9B780"
+    },
+    {
+      "id": 465,
+      "name": "War Table Banner",
+      "argb": "#FF3354C3"
+    },
+    {
+      "id": 466,
+      "name": "Elder Cystal Stand",
+      "argb": "#FFCD9949"
+    },
+    {
+      "id": 467,
+      "name": "Chests (Group 2)",
+      "argb": "#FF813879"
+    },
+    {
+      "id": 468,
+      "name": "Trapped Chests (Group 2)",
+      "argb": "#FF813879"
+    },
+    {
+      "id": 469,
+      "name": "Tables (Group 2)",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 470,
+      "name": "Mannequins",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 471,
+      "name": "Weapon Rack",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 472,
+      "name": "Iron Brick",
+      "argb": "#FFBEA08C"
+    },
+    {
+      "id": 473,
+      "name": "Lead Brick",
+      "argb": "#FF55727B"
+    },
+    {
+      "id": 474,
+      "name": "Lesion Block",
+      "argb": "#FF745E61"
+    },
+    {
+      "id": 475,
+      "name": "Hat Rack",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 476,
+      "name": "Golf Cup",
+      "argb": "#FFA0A0A0"
+    },
+    {
+      "id": 477,
+      "name": "Mowed Grass Block",
+      "argb": "#FF1CD85E"
+    },
+    {
+      "id": 478,
+      "name": "Crimstone Brick",
+      "argb": "#FF6C2223"
+    },
+    {
+      "id": 479,
+      "name": "Smooth Sandstone Block",
+      "argb": "#FFB27244"
+    },
+    {
+      "id": 480,
+      "name": "Blood Moon Monolith",
+      "argb": "#FF783232"
+    },
+    {
+      "id": 481,
+      "name": "Cracked Blue Brick",
+      "argb": "#FF42546D"
+    },
+    {
+      "id": 482,
+      "name": "Cracked Green Brick",
+      "argb": "#FF54643F"
+    },
+    {
+      "id": 483,
+      "name": "Cracked Pink Brick",
+      "argb": "#FF6B4463"
+    },
+    {
+      "id": 484,
+      "name": "Rolling Cactus",
+      "argb": "#FF497811"
+    },
+    {
+      "id": 485,
+      "name": "Antlion Larva",
+      "argb": "#FFC68658"
+    },
+    {
+      "id": 486,
+      "name": "Drum Set",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 487,
+      "name": "Picnic Tables",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 488,
+      "name": "Fallen Log",
+      "argb": "#FF7F5C45"
+    },
+    {
+      "id": 489,
+      "name": "Pin Wheel",
+      "argb": "#FFFF1D88"
+    },
+    {
+      "id": 490,
+      "name": "Weather Vane",
+      "argb": "#FFD3D3D3"
+    },
+    {
+      "id": 491,
+      "name": "Void Vault",
+      "argb": "#FF3C14A0"
+    },
+    {
+      "id": 492,
+      "name": "Hallowed Mowed Grass Block",
+      "argb": "#FF4EC1E3"
+    },
+    {
+      "id": 493,
+      "name": "Pin Flags",
+      "argb": "#FFFAF9FC"
+    },
+    {
+      "id": 494,
+      "name": "Golf Tee",
+      "argb": "#FFE0DBEC"
+    },
+    {
+      "id": 495,
+      "name": "Shell Pile Block",
+      "argb": "#FFFDE3D7"
+    },
+    {
+      "id": 496,
+      "name": "Anti-Portal Block",
+      "argb": "#FFA59F99"
+    },
+    {
+      "id": 497,
+      "name": "Toilets",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 498,
+      "name": "Spider Nest Block",
+      "argb": "#FFCAAEA5"
+    },
+    {
+      "id": 499,
+      "name": "Decay Chamber",
+      "argb": "#FFA0BB8E"
+    },
+    {
+      "id": 500,
+      "name": "Solar Brick",
+      "argb": "#FFFE9E23"
+    },
+    {
+      "id": 501,
+      "name": "Vortex Brick",
+      "argb": "#FF22DD97"
+    },
+    {
+      "id": 502,
+      "name": "Nebula Brick",
+      "argb": "#FFF9AAEC"
+    },
+    {
+      "id": 503,
+      "name": "Stardust Brick",
+      "argb": "#FF23C8FE"
+    },
+    {
+      "id": 504,
+      "name": "Mystic Snake Rope",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 505,
+      "name": "Gold Fish Bowl",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 506,
+      "name": "Bast Statue",
+      "argb": "#FF3D3D3D"
+    },
+    {
+      "id": 507,
+      "name": "Gold Starry Block",
+      "argb": "#FF050505"
+    },
+    {
+      "id": 508,
+      "name": "Blue Starry Block",
+      "argb": "#FF050505"
+    },
+    {
+      "id": 509,
+      "name": "Void Monolith",
+      "argb": "#FF32323C"
+    },
+    {
+      "id": 510,
+      "name": "Arrow Sign",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 511,
+      "name": "Painted Arrow Sign",
+      "argb": "#FFBB444A"
+    },
+    {
+      "id": 512,
+      "name": "Green Moss Brick",
+      "argb": "#FF318672"
+    },
+    {
+      "id": 513,
+      "name": "Brown Moss Brick",
+      "argb": "#FF7E8631"
+    },
+    {
+      "id": 514,
+      "name": "Red Moss Brick",
+      "argb": "#FF863B31"
+    },
+    {
+      "id": 515,
+      "name": "Blue Moss Brick",
+      "argb": "#FF2B568C"
+    },
+    {
+      "id": 516,
+      "name": "Purple Moss Brick",
+      "argb": "#FF793186"
+    },
+    {
+      "id": 517,
+      "name": "Lava Moss Brick",
+      "argb": "#FFFE7902"
+    },
+    {
+      "id": 518,
+      "name": "Lily Pads",
+      "argb": "#FF1AC454"
+    },
+    {
+      "id": 519,
+      "name": "Cattails",
+      "argb": "#FF1CD86D"
+    },
+    {
+      "id": 520,
+      "name": "Plate",
+      "argb": "#FFE0DBEC"
+    },
+    {
+      "id": 521,
+      "name": "Black Dragonfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 522,
+      "name": "Blue Dragonfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 523,
+      "name": "Green Dragonfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 524,
+      "name": "Orange Dragonfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 525,
+      "name": "Red Dragonfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 526,
+      "name": "Yellow Dragonfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 527,
+      "name": "Gold Dragonfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 528,
+      "name": "Mushroom Vines",
+      "argb": "#FFB6AF82"
+    },
+    {
+      "id": 529,
+      "name": "Sea Oats",
+      "argb": "#FF639608"
+    },
+    {
+      "id": 530,
+      "name": "Oasis Plants",
+      "argb": "#FF6BB600"
+    },
+    {
+      "id": 531,
+      "name": "Boulder Statue",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 532,
+      "name": "Maggot Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 533,
+      "name": "Rat Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 534,
+      "name": "Krypton Moss Block",
+      "argb": "#FF72FE02"
+    },
+    {
+      "id": 535,
+      "name": "Krypton Moss Brick",
+      "argb": "#FF72FE02"
+    },
+    {
+      "id": 536,
+      "name": "Xenon Moss Block",
+      "argb": "#FF00C5D0"
+    },
+    {
+      "id": 537,
+      "name": "Xenon Moss Brick",
+      "argb": "#FF00C5D0"
+    },
+    {
+      "id": 538,
+      "name": "Ladybug Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 539,
+      "name": "Argon Moss Block",
+      "argb": "#FFD0007E"
+    },
+    {
+      "id": 540,
+      "name": "Argon Moss Brick",
+      "argb": "#FFD0007E"
+    },
+    {
+      "id": 541,
+      "name": "Echo Block",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 542,
+      "name": "Owl Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 543,
+      "name": "Pupfish Bowl",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 544,
+      "name": "Gold Ladybug Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 545,
+      "name": "Lawn Flamingo",
+      "argb": "#FFFF7E91"
+    },
+    {
+      "id": 546,
+      "name": "Grate Block",
+      "argb": "#FF3C3C3C"
+    },
+    {
+      "id": 547,
+      "name": "Potted Trees",
+      "argb": "#FF786E64"
+    },
+    {
+      "id": 548,
+      "name": "Potted Trees (Group 2)",
+      "argb": "#FF786E64"
+    },
+    {
+      "id": 549,
+      "name": "Seaweed",
+      "argb": "#FF365314"
+    },
+    {
+      "id": 550,
+      "name": "Turtle Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 551,
+      "name": "Jungle Turtle Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 552,
+      "name": "Sandcastle Bucket",
+      "argb": "#FFBAA854"
+    },
+    {
+      "id": 553,
+      "name": "Grebe Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 554,
+      "name": "Seagull Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 555,
+      "name": "Water Strider Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 556,
+      "name": "Gold Water Strider Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 557,
+      "name": "Grate Block closed",
+      "argb": "#FF3C3C3C"
+    },
+    {
+      "id": 558,
+      "name": "Seahorse Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 559,
+      "name": "Gold Seahorse Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 560,
+      "name": "Golf Trophies",
+      "argb": "#FF964316"
+    },
+    {
+      "id": 561,
+      "name": "Marble Column",
+      "argb": "#FF949EB8"
+    },
+    {
+      "id": 562,
+      "name": "Bamboo Block",
+      "argb": "#FFA5A81A"
+    },
+    {
+      "id": 563,
+      "name": "Large Bamboo Block",
+      "argb": "#FFA5A81A"
+    },
+    {
+      "id": 564,
+      "name": "Plasma Lamp",
+      "argb": "#FF577FDC"
+    },
+    {
+      "id": 565,
+      "name": "Fog Machine",
+      "argb": "#FF636363"
+    },
+    {
+      "id": 566,
+      "name": "Amber Stone Block",
+      "argb": "#FFE9B45A"
+    },
+    {
+      "id": 567,
+      "name": "Garden Gnome",
+      "argb": "#FF909490"
+    },
+    {
+      "id": 568,
+      "name": "Pink Fairy Jar",
+      "argb": "#FFF8CBE9"
+    },
+    {
+      "id": 569,
+      "name": "Green Fairy Jar",
+      "argb": "#FFCBF8DA"
+    },
+    {
+      "id": 570,
+      "name": "Blue Fairy Jar",
+      "argb": "#FFA0F2FF"
+    },
+    {
+      "id": 571,
+      "name": "Bamboo",
+      "argb": "#FFA5A81A"
+    },
+    {
+      "id": 572,
+      "name": "Souls in a Bottle",
+      "argb": "#FFFFBAD4"
+    },
+    {
+      "id": 573,
+      "name": "Tattered Wood Sign",
+      "argb": "#FFBF8E6F"
+    },
+    {
+      "id": 574,
+      "name": "Boreal Beam",
+      "argb": "#FF4C392C"
+    },
+    {
+      "id": 575,
+      "name": "Rich Mahogany Beam",
+      "argb": "#FF7D3D41"
+    },
+    {
+      "id": 576,
+      "name": "Granite Column",
+      "argb": "#FF1E1A54"
+    },
+    {
+      "id": 577,
+      "name": "Sandstone Column",
+      "argb": "#FFB2683A"
+    },
+    {
+      "id": 578,
+      "name": "Mushroom Beam",
+      "argb": "#FFAC9B6E"
+    },
+    {
+      "id": 579,
+      "name": "Rock Golem Head",
+      "argb": "#FF636363"
+    },
+    {
+      "id": 580,
+      "name": "Hell Butterfly Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 581,
+      "name": "Lavafly in a Bottle",
+      "argb": "#FFFF9696"
+    },
+    {
+      "id": 582,
+      "name": "Magma Snail Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 583,
+      "name": "Topaz Tree",
+      "argb": "#FF7F7F7F"
+    },
+    {
+      "id": 584,
+      "name": "Amethyst Tree",
+      "argb": "#FF7F7F7F"
+    },
+    {
+      "id": 585,
+      "name": "Sapphire Tree",
+      "argb": "#FF7F7F7F"
+    },
+    {
+      "id": 586,
+      "name": "Emerald Tree",
+      "argb": "#FF7F7F7F"
+    },
+    {
+      "id": 587,
+      "name": "Ruby Tree",
+      "argb": "#FF7F7F7F"
+    },
+    {
+      "id": 588,
+      "name": "Diamond Tree",
+      "argb": "#FF7F7F7F"
+    },
+    {
+      "id": 589,
+      "name": "Amber Tree",
+      "argb": "#FF7F7F7F"
+    },
+    {
+      "id": 590,
+      "name": "Gem Saplings",
+      "argb": "#FF7F7F7F"
+    },
+    {
+      "id": 591,
+      "name": "Hanging Pots",
+      "argb": "#FF725138"
+    },
+    {
+      "id": 592,
+      "name": "Hanging Brazier",
+      "argb": "#FFFE7902"
+    },
+    {
+      "id": 593,
+      "name": "Mini Volcano",
+      "argb": "#FF77694F"
+    },
+    {
+      "id": 594,
+      "name": "Large Volcano",
+      "argb": "#FF77694F"
+    },
+    {
+      "id": 595,
+      "name": "Sakura Sapling",
+      "argb": "#FF976B4B"
+    },
+    {
+      "id": 596,
+      "name": "Vanity Tree Sakura",
+      "argb": "#FF976B4B"
+    },
+    {
+      "id": 597,
+      "name": "Pylons",
+      "argb": "#FF1CD85E"
+    },
+    {
+      "id": 598,
+      "name": "Lava Serpent Bowl",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 599,
+      "name": "Amethyst Bunny Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 600,
+      "name": "Topaz Bunny Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 601,
+      "name": "Sapphire Bunny Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 602,
+      "name": "Emerald Bunny Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 603,
+      "name": "Ruby Bunny Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 604,
+      "name": "Diamond Bunny Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 605,
+      "name": "Amber Bunny Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 606,
+      "name": "Amethyst Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 607,
+      "name": "Topaz Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 608,
+      "name": "Sapphire Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 609,
+      "name": "Emerald Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 610,
+      "name": "Ruby Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 611,
+      "name": "Diamond Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 612,
+      "name": "Amber Squirrel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 613,
+      "name": "Potted Lava Plants",
+      "argb": "#FFFA6432"
+    },
+    {
+      "id": 614,
+      "name": "Potted Ember Tendrils",
+      "argb": "#FFFA6432"
+    },
+    {
+      "id": 615,
+      "name": "Yellow Willow Sapling",
+      "argb": "#FF976B4B"
+    },
+    {
+      "id": 616,
+      "name": "Vanity Tree Yellow Willow",
+      "argb": "#FF976B4B"
+    },
+    {
+      "id": 617,
+      "name": "Relic Base",
+      "argb": "#FFE9CF5E"
+    },
+    {
+      "id": 618,
+      "name": "Stone Accent Slab",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 619,
+      "name": "Truffle Worm Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 620,
+      "name": "Prismatic Lacewing Jar",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 621,
+      "name": "Slice of Cake",
+      "argb": "#FFFAFAFA"
+    },
+    {
+      "id": 622,
+      "name": "Teapot",
+      "argb": "#FFEBEBF9"
+    },
+    {
+      "id": 623,
+      "name": "Potted Crystal Plants",
+      "argb": "#FFDCD2F5"
+    },
+    {
+      "id": 624,
+      "name": "Abigail's Flower",
+      "argb": "#FFD25B4D"
+    },
+    {
+      "id": 625,
+      "name": "Neon Moss Block",
+      "argb": "#FFDC0CED"
+    },
+    {
+      "id": 626,
+      "name": "Neon Moss Brick",
+      "argb": "#FFDC0CED"
+    },
+    {
+      "id": 627,
+      "name": "Helium Moss Block",
+      "argb": "#FFFF4C4C"
+    },
+    {
+      "id": 628,
+      "name": "Helium Moss Brick",
+      "argb": "#FFFF4C4C"
+    },
+    {
+      "id": 629,
+      "name": "Stinkbug Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 630,
+      "name": "Stinkbug Blocker",
+      "argb": "#FF759149"
+    },
+    {
+      "id": 631,
+      "name": "Ghostly Stinkbug Blocker",
+      "argb": "#FF7AEAE1"
+    },
+    {
+      "id": 632,
+      "name": "Scarlet Macaw Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 633,
+      "name": "Ash Grass Block",
+      "argb": "#FFD28C64"
+    },
+    {
+      "id": 634,
+      "name": "Ash Tree",
+      "argb": "#FF917878"
+    },
+    {
+      "id": 635,
+      "name": "Ash Wood",
+      "argb": "#FF917878"
+    },
+    {
+      "id": 636,
+      "name": "Corrupt Vines",
+      "argb": "#FF7A74DA"
+    },
+    {
+      "id": 637,
+      "name": "Ash Short Plants",
+      "argb": "#FFC8784B"
+    },
+    {
+      "id": 638,
+      "name": "Ash Vines",
+      "argb": "#FFC8784B"
+    },
+    {
+      "id": 639,
+      "name": "Mana Crystal",
+      "argb": "#FF6E69FF"
+    },
+    {
+      "id": 640,
+      "name": "Blue Macaw Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 641,
+      "name": "Reef Block",
+      "argb": "#FFEB7D96"
+    },
+    {
+      "id": 642,
+      "name": "Chlorophyte Extractinator",
+      "argb": "#FF95D459"
+    },
+    {
+      "id": 643,
+      "name": "Toucan Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 644,
+      "name": "Yellow Cockatiel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 645,
+      "name": "Gray Cockatiel Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 646,
+      "name": "Shadow Candle",
+      "argb": "#FF6C858C"
+    },
+    {
+      "id": 647,
+      "name": "Large Rubble (3x2)",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 648,
+      "name": "Large Rubble (3x2) (Group 2)",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 649,
+      "name": "Medium Rubble (2x1)",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 650,
+      "name": "Small Rubble (1x1)",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 651,
+      "name": "Large Rubble (3x2) (Group 3)",
+      "argb": "#FF6BB61D"
+    },
+    {
+      "id": 652,
+      "name": "Medium Rubble (2x2)",
+      "argb": "#FF6BB61D"
+    },
+    {
+      "id": 653,
+      "name": "Pots (Rubblemaker)",
+      "argb": "#FF974F50"
+    },
+    {
+      "id": 654,
+      "name": "TNT Barrel",
+      "argb": "#FFC82C1C"
+    },
+    {
+      "id": 655,
+      "name": "Plantera Thorns",
+      "argb": "#FFE180CE"
+    },
+    {
+      "id": 656,
+      "name": "Glow Tulip",
+      "argb": "#FF157CD4"
+    },
+    {
+      "id": 657,
+      "name": "Echo Chamber",
+      "argb": "#FF23CDD7"
+    },
+    {
+      "id": 658,
+      "name": "Aether Monolith",
+      "argb": "#FFC869E6"
+    },
+    {
+      "id": 659,
+      "name": "Aetherium Block",
+      "argb": "#FFF7E4FE"
+    },
+    {
+      "id": 660,
+      "name": "Faeling in a Bottle",
+      "argb": "#FFFF9696"
+    },
+    {
+      "id": 661,
+      "name": "Corrupt Jungle Grass Block",
+      "argb": "#FF8D89DF"
+    },
+    {
+      "id": 662,
+      "name": "Crimson Jungle Grass Block",
+      "argb": "#FFD05050"
+    },
+    {
+      "id": 663,
+      "name": "Enchanted Moondial",
+      "argb": "#FF18CBE9"
+    },
+    {
+      "id": 664,
+      "name": "Bouncy Boulder",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 665,
+      "name": "Life Crystal Boulder",
+      "argb": "#FFAE1845"
+    },
+    {
+      "id": 666,
+      "name": "Poo",
+      "argb": "#FF733C28"
+    },
+    {
+      "id": 667,
+      "name": "Aetherium Brick",
+      "argb": "#FFF7E4FE"
+    },
+    {
+      "id": 668,
+      "name": "The Dirtiest Block",
+      "argb": "#FF976B4B"
+    },
+    {
+      "id": 669,
+      "name": "Lunar Rust Brick",
+      "argb": "#FF532E39"
+    },
+    {
+      "id": 670,
+      "name": "Dark Celestial Brick",
+      "argb": "#FF5B57A7"
+    },
+    {
+      "id": 671,
+      "name": "Astra Brick",
+      "argb": "#FF172151"
+    },
+    {
+      "id": 672,
+      "name": "Cosmic Ember Brick",
+      "argb": "#FF358567"
+    },
+    {
+      "id": 673,
+      "name": "Cryocore Brick",
+      "argb": "#FF0B4350"
+    },
+    {
+      "id": 674,
+      "name": "Mercury Brick",
+      "argb": "#FF28313C"
+    },
+    {
+      "id": 675,
+      "name": "Star Royale Brick",
+      "argb": "#FF150D4D"
+    },
+    {
+      "id": 676,
+      "name": "Heavenforge Brick",
+      "argb": "#FFC3C9D7"
+    },
+    {
+      "id": 677,
+      "name": "Ancient Blue Brick",
+      "argb": "#FF42546D"
+    },
+    {
+      "id": 678,
+      "name": "Ancient Green Brick",
+      "argb": "#FF54643F"
+    },
+    {
+      "id": 679,
+      "name": "Ancient Pink Brick",
+      "argb": "#FF6B4463"
+    },
+    {
+      "id": 680,
+      "name": "Ancient Gold Brick",
+      "argb": "#FFB9A417"
+    },
+    {
+      "id": 681,
+      "name": "Ancient Silver Brick",
+      "argb": "#FFB9C2C3"
+    },
+    {
+      "id": 682,
+      "name": "Ancient Copper Brick",
+      "argb": "#FF964316"
+    },
+    {
+      "id": 683,
+      "name": "Ancient Obsidian Brick",
+      "argb": "#FF645ABE"
+    },
+    {
+      "id": 684,
+      "name": "Ancient Hellstone Brick",
+      "argb": "#FF8E4242"
+    },
+    {
+      "id": 685,
+      "name": "Ancient Cobalt Brick",
+      "argb": "#FF0B508F"
+    },
+    {
+      "id": 686,
+      "name": "Ancient Mythril Brick",
+      "argb": "#FF5BA9A9"
+    },
+    {
+      "id": 687,
+      "name": "Lava Moss Brick",
+      "argb": "#FFFE7902"
+    },
+    {
+      "id": 688,
+      "name": "Argon Moss Brick",
+      "argb": "#FFD0007E"
+    },
+    {
+      "id": 689,
+      "name": "Krypton Moss Brick",
+      "argb": "#FF72FE02"
+    },
+    {
+      "id": 690,
+      "name": "Xenon Moss Brick",
+      "argb": "#FF00C5D0"
+    },
+    {
+      "id": 691,
+      "name": "Neon Moss Brick",
+      "argb": "#FFDC0CED"
+    },
+    {
+      "id": 692,
+      "name": "Helium Moss Brick",
+      "argb": "#FFFF4C4C"
+    },
+    {
+      "id": 693,
+      "name": "Mitey-Titey",
+      "argb": "#FF73ADE5"
+    },
+    {
+      "id": 694,
+      "name": "Stalactite 1x2 Echo",
+      "argb": "#FF73ADE5"
+    },
+    {
+      "id": 695,
+      "name": "Replica Demon Altar",
+      "argb": "#FF77657D"
+    },
+    {
+      "id": 696,
+      "name": "Replica Shadow Orb",
+      "argb": "#FF8D78A8"
+    },
+    {
+      "id": 697,
+      "name": "Decorative Cobweb",
+      "argb": "#FFC0CACB"
+    },
+    {
+      "id": 698,
+      "name": "Item Flask",
+      "argb": "#FFC8C8C8"
+    },
+    {
+      "id": 699,
+      "name": "Alchemy Flask",
+      "argb": "#FF8D6B59"
+    },
+    {
+      "id": 700,
+      "name": "Abigails Flower Replica",
+      "argb": "#FFD25B4D"
+    },
+    {
+      "id": 701,
+      "name": "Glow Tulip Replica",
+      "argb": "#FF157CD4"
+    },
+    {
+      "id": 702,
+      "name": "Life Fruit Replica",
+      "argb": "#FF95E857"
+    },
+    {
+      "id": 703,
+      "name": "Jungle Plants Echo",
+      "argb": "#FF87C41A"
+    },
+    {
+      "id": 704,
+      "name": "Fallen Log Echo",
+      "argb": "#FF7F5C45"
+    },
+    {
+      "id": 705,
+      "name": "Oasis Plants Echo",
+      "argb": "#FF6BB600"
+    },
+    {
+      "id": 706,
+      "name": "Terragrim Shrine Echo",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 707,
+      "name": "Books Echo",
+      "argb": "#FFAA3072"
+    },
+    {
+      "id": 708,
+      "name": "Shimmerfall Block",
+      "argb": "#FFEDDAF4"
+    },
+    {
+      "id": 709,
+      "name": "Magic Shimmer Dropper",
+      "argb": "#FFF7E4FE"
+    },
+    {
+      "id": 710,
+      "name": "Pufferfish Cage",
+      "argb": "#FF7AD9E8"
+    },
+    {
+      "id": 711,
+      "name": "Rainbow Boulder",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 712,
+      "name": "Poo Boulder",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 713,
+      "name": "Lava Boulder",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 714,
+      "name": "Spider Boulder",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 715,
+      "name": "Ghoulder",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 716,
+      "name": "Friendly Boulder",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 717,
+      "name": "Lava Cloud",
+      "argb": "#FF7E6676"
+    },
+    {
+      "id": 718,
+      "name": "Star Cloud",
+      "argb": "#FFF5D7C4"
+    },
+    {
+      "id": 719,
+      "name": "Rainbow Cloud",
+      "argb": "#FFDFFFFF"
+    },
+    {
+      "id": 720,
+      "name": "CRT Monolith",
+      "argb": "#FFA4AFAF"
+    },
+    {
+      "id": 721,
+      "name": "Retro Monolith",
+      "argb": "#FF4DB090"
+    },
+    {
+      "id": 722,
+      "name": "Fallen Star Block",
+      "argb": "#FFB9BE14"
+    },
+    {
+      "id": 723,
+      "name": "Kite Anchor",
+      "argb": "#FFB9BE14"
+    },
+    {
+      "id": 724,
+      "name": "Critter Anchor",
+      "argb": "#FFB9BE14"
+    },
+    {
+      "id": 725,
+      "name": "Film Projector",
+      "argb": "#FFE54141"
+    },
+    {
+      "id": 726,
+      "name": "Cannonball",
+      "argb": "#FF1E1E24"
+    },
+    {
+      "id": 727,
+      "name": "Dull Red Team Block",
+      "argb": "#FF771634"
+    },
+    {
+      "id": 728,
+      "name": "Dull Green Team Block",
+      "argb": "#FF17774F"
+    },
+    {
+      "id": 729,
+      "name": "Dull Blue Team Block",
+      "argb": "#FF173677"
+    },
+    {
+      "id": 730,
+      "name": "Dull Yellow Team Block",
+      "argb": "#FF774417"
+    },
+    {
+      "id": 731,
+      "name": "Dull Pink Team Block",
+      "argb": "#FF4A1777"
+    },
+    {
+      "id": 732,
+      "name": "Dull White Team Block",
+      "argb": "#FF4E526D"
+    },
+    {
+      "id": 733,
+      "name": "Radio Thing",
+      "argb": "#FF73451B"
+    },
+    {
+      "id": 734,
+      "name": "Feywood",
+      "argb": "#FFA07350"
+    },
+    {
+      "id": 735,
+      "name": "Hallowed Brick",
+      "argb": "#FFEBC814"
+    },
+    {
+      "id": 736,
+      "name": "Easter Block",
+      "argb": "#FFF082A0"
+    },
+    {
+      "id": 737,
+      "name": "Gothic Brick",
+      "argb": "#FF414B41"
+    },
+    {
+      "id": 738,
+      "name": "Flinx Fur Block",
+      "argb": "#FFD2AAD7"
+    },
+    {
+      "id": 739,
+      "name": "Jellyfish Block",
+      "argb": "#FF5A7DEB"
+    },
+    {
+      "id": 740,
+      "name": "Toybreaker Brick",
+      "argb": "#FFD3D3D3"
+    },
+    {
+      "id": 741,
+      "name": "Pine Wood",
+      "argb": "#FFA05A32"
+    },
+    {
+      "id": 742,
+      "name": "Harpy Block",
+      "argb": "#FF1A8DCC"
+    },
+    {
+      "id": 743,
+      "name": "Moonplate Block",
+      "argb": "#FFE3E3E3"
+    },
+    {
+      "id": 744,
+      "name": "Librarian Block",
+      "argb": "#FF6A6760"
+    },
+    {
+      "id": 745,
+      "name": "Spike Block",
+      "argb": "#FF78726C"
+    },
+    {
+      "id": 746,
+      "name": "Office Block",
+      "argb": "#FF7A4E15"
+    },
+    {
+      "id": 747,
+      "name": "Forbidden Block",
+      "argb": "#FFE7B21C"
+    },
+    {
+      "id": 748,
+      "name": "Aquarium Block",
+      "argb": "#FF0272CE"
+    },
+    {
+      "id": 749,
+      "name": "Boulder Block",
+      "argb": "#FF7A7A7A"
+    },
+    {
+      "id": 750,
+      "name": "Sharp Spike Block",
+      "argb": "#FF7A7A7A"
+    },
+    {
+      "id": 751,
+      "name": "Sleeping Digtoise",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 752,
+      "name": "Chillet Egg",
+      "argb": "#FF808080"
+    },
+    {
+      "id": 753,
+      "name": "Giant Tiki",
+      "argb": "#FF8A4D51"
+    }
+  ],
+  "walls": [
+    {
+      "id": 0,
+      "name": "Sky",
+      "argb": "#FF000000"
+    },
+    {
+      "id": 1,
+      "name": "Stone Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 2,
+      "name": "Dirt Wall (natural)",
+      "argb": "#FF583D2E"
+    },
+    {
+      "id": 3,
+      "name": "Ebonstone Wall (natural)",
+      "argb": "#FF3D3A4E"
+    },
+    {
+      "id": 4,
+      "name": "Wood Wall",
+      "argb": "#FF493324"
+    },
+    {
+      "id": 5,
+      "name": "Gray Brick Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 6,
+      "name": "Red Brick Wall",
+      "argb": "#FF5B1E1E"
+    },
+    {
+      "id": 7,
+      "name": "Cursed Blue Brick Wall",
+      "argb": "#FF1B1F2A"
+    },
+    {
+      "id": 8,
+      "name": "Cursed Green Brick Wall",
+      "argb": "#FF1F271A"
+    },
+    {
+      "id": 9,
+      "name": "Cursed Pink Brick Wall",
+      "argb": "#FF291C24"
+    },
+    {
+      "id": 10,
+      "name": "Gold Brick Wall",
+      "argb": "#FF4A3E0C"
+    },
+    {
+      "id": 11,
+      "name": "Silver Brick Wall",
+      "argb": "#FF2E383B"
+    },
+    {
+      "id": 12,
+      "name": "Copper Brick Wall",
+      "argb": "#FF4B200B"
+    },
+    {
+      "id": 13,
+      "name": "Hellstone Brick Wall (natural)",
+      "argb": "#FF432525"
+    },
+    {
+      "id": 14,
+      "name": "Obsidian Brick Wall (natural)",
+      "argb": "#FF0F0F0F"
+    },
+    {
+      "id": 15,
+      "name": "Mud Wall (natural)",
+      "argb": "#FF342B2D"
+    },
+    {
+      "id": 16,
+      "name": "Dirt Wall",
+      "argb": "#FF583D2E"
+    },
+    {
+      "id": 17,
+      "name": "Blue Brick Wall",
+      "argb": "#FF1B1F2A"
+    },
+    {
+      "id": 18,
+      "name": "Green Brick Wall",
+      "argb": "#FF1F271A"
+    },
+    {
+      "id": 19,
+      "name": "Pink Brick Wall",
+      "argb": "#FF291C24"
+    },
+    {
+      "id": 20,
+      "name": "Obsidian Brick Wall",
+      "argb": "#FF0F0F0F"
+    },
+    {
+      "id": 21,
+      "name": "Glass Wall",
+      "argb": "#FF365962"
+    },
+    {
+      "id": 22,
+      "name": "Pearlstone Brick Wall",
+      "argb": "#FF716363"
+    },
+    {
+      "id": 23,
+      "name": "Iridescent Brick Wall",
+      "argb": "#FF26262B"
+    },
+    {
+      "id": 24,
+      "name": "Mudstone Brick Wall",
+      "argb": "#FF352729"
+    },
+    {
+      "id": 25,
+      "name": "Cobalt Brick Wall",
+      "argb": "#FF0B233E"
+    },
+    {
+      "id": 26,
+      "name": "Mythril Brick Wall",
+      "argb": "#FF153F46"
+    },
+    {
+      "id": 27,
+      "name": "Planked Wall",
+      "argb": "#FF583D2E"
+    },
+    {
+      "id": 28,
+      "name": "Pearlstone Wall (natural)",
+      "argb": "#FF515465"
+    },
+    {
+      "id": 29,
+      "name": "Red Candy Cane Wall",
+      "argb": "#FF581717"
+    },
+    {
+      "id": 30,
+      "name": "Green Candy Cane Wall",
+      "argb": "#FF1C5817"
+    },
+    {
+      "id": 31,
+      "name": "Snow Brick Wall",
+      "argb": "#FF4E5763"
+    },
+    {
+      "id": 32,
+      "name": "Adamantite Beam Wall",
+      "argb": "#FF561128"
+    },
+    {
+      "id": 33,
+      "name": "Demonite Brick Wall",
+      "argb": "#FF312F53"
+    },
+    {
+      "id": 34,
+      "name": "Sandstone Brick Wall",
+      "argb": "#FF454329"
+    },
+    {
+      "id": 35,
+      "name": "Ebonstone Brick Wall",
+      "argb": "#FF333346"
+    },
+    {
+      "id": 36,
+      "name": "Red Stucco Wall",
+      "argb": "#FF573B37"
+    },
+    {
+      "id": 37,
+      "name": "Yellow Stucco Wall",
+      "argb": "#FF454329"
+    },
+    {
+      "id": 38,
+      "name": "Green Stucco Wall",
+      "argb": "#FF313931"
+    },
+    {
+      "id": 39,
+      "name": "Gray Stucco Wall",
+      "argb": "#FF4E4F49"
+    },
+    {
+      "id": 40,
+      "name": "Snow Wall (natural)",
+      "argb": "#FF556667"
+    },
+    {
+      "id": 41,
+      "name": "Ebonwood Wall",
+      "argb": "#FF34323E"
+    },
+    {
+      "id": 42,
+      "name": "Rich Mahogany Wall",
+      "argb": "#FF472A2C"
+    },
+    {
+      "id": 43,
+      "name": "Pearlwood Wall",
+      "argb": "#FF494232"
+    },
+    {
+      "id": 44,
+      "name": "Rainbow Brick Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 45,
+      "name": "Tin Brick Wall",
+      "argb": "#FF3C3B33"
+    },
+    {
+      "id": 46,
+      "name": "Tungsten Brick Wall",
+      "argb": "#FF30392F"
+    },
+    {
+      "id": 47,
+      "name": "Platinum Brick Wall",
+      "argb": "#FF474D55"
+    },
+    {
+      "id": 48,
+      "name": "Amethyst Wall (natural)",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 49,
+      "name": "Topaz Wall (natural)",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 50,
+      "name": "Sapphire Wall (natural)",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 51,
+      "name": "Emerald Wall (natural)",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 52,
+      "name": "Ruby Wall (natural)",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 53,
+      "name": "Diamond Wall (natural)",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 54,
+      "name": "Green Mossy Wall (natural)",
+      "argb": "#FF283832"
+    },
+    {
+      "id": 55,
+      "name": "Brown Mossy Wall (natural)",
+      "argb": "#FF313024"
+    },
+    {
+      "id": 56,
+      "name": "Red Mossy Wall (natural)",
+      "argb": "#FF2B2120"
+    },
+    {
+      "id": 57,
+      "name": "Blue Mossy Wall (natural)",
+      "argb": "#FF1F2831"
+    },
+    {
+      "id": 58,
+      "name": "Purple Mossy Wall (natural)",
+      "argb": "#FF302334"
+    },
+    {
+      "id": 59,
+      "name": "Rocky Dirt Wall (natural)",
+      "argb": "#FF583D2E"
+    },
+    {
+      "id": 60,
+      "name": "Living Leaf Wall (natural)",
+      "argb": "#FF013414"
+    },
+    {
+      "id": 61,
+      "name": "Old Stone Wall (natural)",
+      "argb": "#FF37271A"
+    },
+    {
+      "id": 62,
+      "name": "Infested Spider Wall",
+      "argb": "#FF27211A"
+    },
+    {
+      "id": 63,
+      "name": "Grass Wall (natural)",
+      "argb": "#FF1E5030"
+    },
+    {
+      "id": 64,
+      "name": "Jungle Wall (natural)",
+      "argb": "#FF35501E"
+    },
+    {
+      "id": 65,
+      "name": "Flower Wall (natural)",
+      "argb": "#FF1E5030"
+    },
+    {
+      "id": 66,
+      "name": "Grass Wall",
+      "argb": "#FF1E5030"
+    },
+    {
+      "id": 67,
+      "name": "Jungle Wall",
+      "argb": "#FF35501E"
+    },
+    {
+      "id": 68,
+      "name": "Flower Wall",
+      "argb": "#FF1E5030"
+    },
+    {
+      "id": 69,
+      "name": "Corrupt Grass Wall (natural)",
+      "argb": "#FF2B2A44"
+    },
+    {
+      "id": 70,
+      "name": "Hallowed Grass Wall (natural)",
+      "argb": "#FF1E4650"
+    },
+    {
+      "id": 71,
+      "name": "Ice Wall (natural)",
+      "argb": "#FF4E6987"
+    },
+    {
+      "id": 72,
+      "name": "Cactus Wall",
+      "argb": "#FF34540C"
+    },
+    {
+      "id": 73,
+      "name": "Cloud Wall",
+      "argb": "#FFBECCDF"
+    },
+    {
+      "id": 74,
+      "name": "Mushroom Wall",
+      "argb": "#FF403E50"
+    },
+    {
+      "id": 75,
+      "name": "Bone Block Wall",
+      "argb": "#FF414123"
+    },
+    {
+      "id": 76,
+      "name": "Slime Block Wall",
+      "argb": "#FF142E68"
+    },
+    {
+      "id": 77,
+      "name": "Flesh Block Wall",
+      "argb": "#FF3D0D10"
+    },
+    {
+      "id": 78,
+      "name": "Living Wood Wall",
+      "argb": "#FF3F271A"
+    },
+    {
+      "id": 79,
+      "name": "Obsidian Wall (natural)",
+      "argb": "#FF332F60"
+    },
+    {
+      "id": 80,
+      "name": "Mushroom Wall (natural)",
+      "argb": "#FF403E50"
+    },
+    {
+      "id": 81,
+      "name": "Crimson Grass Wall (natural)",
+      "argb": "#FF653333"
+    },
+    {
+      "id": 82,
+      "name": "Disc Wall",
+      "argb": "#FF4D4022"
+    },
+    {
+      "id": 83,
+      "name": "Crimstone Wall (natural)",
+      "argb": "#FF3E2629"
+    },
+    {
+      "id": 84,
+      "name": "Ice Brick Wall",
+      "argb": "#FF304E5D"
+    },
+    {
+      "id": 85,
+      "name": "Shadewood Wall",
+      "argb": "#FF363F45"
+    },
+    {
+      "id": 86,
+      "name": "Hive Wall (natural)",
+      "argb": "#FF8A4926"
+    },
+    {
+      "id": 87,
+      "name": "Forbidden Lihzahrd Brick Wall",
+      "argb": "#FF320F08"
+    },
+    {
+      "id": 88,
+      "name": "Purple Stained Glass",
+      "argb": "#FF73447C"
+    },
+    {
+      "id": 89,
+      "name": "Yellow Stained Glass",
+      "argb": "#FF81724A"
+    },
+    {
+      "id": 90,
+      "name": "Blue Stained Glass",
+      "argb": "#FF3E567B"
+    },
+    {
+      "id": 91,
+      "name": "Green Stained Glass",
+      "argb": "#FF5A795E"
+    },
+    {
+      "id": 92,
+      "name": "Red Stained Glass",
+      "argb": "#FF873E3D"
+    },
+    {
+      "id": 93,
+      "name": "Multicolored Stained Glass",
+      "argb": "#FF646067"
+    },
+    {
+      "id": 94,
+      "name": "Cursed Blue Slab Wall",
+      "argb": "#FF20282D"
+    },
+    {
+      "id": 95,
+      "name": "Cursed Blue Tiled Wall",
+      "argb": "#FF2C2932"
+    },
+    {
+      "id": 96,
+      "name": "Cursed Pink Slab Wall",
+      "argb": "#FF48324D"
+    },
+    {
+      "id": 97,
+      "name": "Cursed Pink Tiled Wall",
+      "argb": "#FF4E3245"
+    },
+    {
+      "id": 98,
+      "name": "Cursed Green Slab Wall",
+      "argb": "#FF242D2C"
+    },
+    {
+      "id": 99,
+      "name": "Cursed Green Tiled Wall",
+      "argb": "#FF263132"
+    },
+    {
+      "id": 100,
+      "name": "Blue Slab Wall",
+      "argb": "#FF20282D"
+    },
+    {
+      "id": 101,
+      "name": "Blue Tiled Wall",
+      "argb": "#FF2C2932"
+    },
+    {
+      "id": 102,
+      "name": "Pink Slab Wall",
+      "argb": "#FF48324D"
+    },
+    {
+      "id": 103,
+      "name": "Pink Tiled Wall",
+      "argb": "#FF4E3245"
+    },
+    {
+      "id": 104,
+      "name": "Green Slab Wall",
+      "argb": "#FF242D2C"
+    },
+    {
+      "id": 105,
+      "name": "Green Tiled Wall",
+      "argb": "#FF263132"
+    },
+    {
+      "id": 106,
+      "name": "Wooden Fence",
+      "argb": "#FF94744A"
+    },
+    {
+      "id": 107,
+      "name": "Lead Fence",
+      "argb": "#FF3C3C3C"
+    },
+    {
+      "id": 108,
+      "name": "Hive Wall",
+      "argb": "#FF8A4926"
+    },
+    {
+      "id": 109,
+      "name": "Palladium Column Wall",
+      "argb": "#FF5E1911"
+    },
+    {
+      "id": 110,
+      "name": "Bubblegum Block Wall",
+      "argb": "#FF7D247A"
+    },
+    {
+      "id": 111,
+      "name": "Titanstone Block Wall",
+      "argb": "#FF33231B"
+    },
+    {
+      "id": 112,
+      "name": "Lihzahrd Brick Wall",
+      "argb": "#FF320F08"
+    },
+    {
+      "id": 113,
+      "name": "Pumpkin Wall",
+      "argb": "#FF873A00"
+    },
+    {
+      "id": 114,
+      "name": "Hay Wall",
+      "argb": "#FF41340F"
+    },
+    {
+      "id": 115,
+      "name": "Spooky Wood Wall",
+      "argb": "#FF272A33"
+    },
+    {
+      "id": 116,
+      "name": "Christmas Tree Wallpaper",
+      "argb": "#FF591A1B"
+    },
+    {
+      "id": 117,
+      "name": "Ornament Wallpaper",
+      "argb": "#FF7E7B73"
+    },
+    {
+      "id": 118,
+      "name": "Candy Cane Wallpaper",
+      "argb": "#FF083213"
+    },
+    {
+      "id": 119,
+      "name": "Festive Wallpaper",
+      "argb": "#FF5F1518"
+    },
+    {
+      "id": 120,
+      "name": "Stars Wallpaper",
+      "argb": "#FF111F41"
+    },
+    {
+      "id": 121,
+      "name": "Squiggles Wallpaper",
+      "argb": "#FFC0AD8F"
+    },
+    {
+      "id": 122,
+      "name": "Snowflake Wallpaper",
+      "argb": "#FF727283"
+    },
+    {
+      "id": 123,
+      "name": "Krampus Horn Wallpaper",
+      "argb": "#FF887707"
+    },
+    {
+      "id": 124,
+      "name": "Bluegreen Wallpaper",
+      "argb": "#FF084803"
+    },
+    {
+      "id": 125,
+      "name": "Grinch Finger Wallpaper",
+      "argb": "#FF758452"
+    },
+    {
+      "id": 126,
+      "name": "Fancy Gray Wallpaper",
+      "argb": "#FF646672"
+    },
+    {
+      "id": 127,
+      "name": "Ice Floe Wallpaper",
+      "argb": "#FF1E76E2"
+    },
+    {
+      "id": 128,
+      "name": "Music Wallpaper",
+      "argb": "#FF5D0666"
+    },
+    {
+      "id": 129,
+      "name": "Purple Rain Wallpaper",
+      "argb": "#FF4028A9"
+    },
+    {
+      "id": 130,
+      "name": "Rainbow Wallpaper",
+      "argb": "#FF2722B4"
+    },
+    {
+      "id": 131,
+      "name": "Sparkle Stone Wallpaper",
+      "argb": "#FF575E7D"
+    },
+    {
+      "id": 132,
+      "name": "Starlit Heaven Wallpaper",
+      "argb": "#FF060606"
+    },
+    {
+      "id": 133,
+      "name": "Bubble Wallpaper",
+      "argb": "#FF4548BA"
+    },
+    {
+      "id": 134,
+      "name": "Copper Pipe Wallpaper",
+      "argb": "#FF823E10"
+    },
+    {
+      "id": 135,
+      "name": "Ducky Wallpaper",
+      "argb": "#FF167BA3"
+    },
+    {
+      "id": 136,
+      "name": "Waterfall Wall",
+      "argb": "#FF285697"
+    },
+    {
+      "id": 137,
+      "name": "Lavafall Wall",
+      "argb": "#FFB74B0F"
+    },
+    {
+      "id": 138,
+      "name": "Ebonwood Fence",
+      "argb": "#FF535064"
+    },
+    {
+      "id": 139,
+      "name": "Rich Mahogany Fence",
+      "argb": "#FF734144"
+    },
+    {
+      "id": 140,
+      "name": "Pearlwood Fence",
+      "argb": "#FF776C51"
+    },
+    {
+      "id": 141,
+      "name": "Shadewood Fence",
+      "argb": "#FF3B4347"
+    },
+    {
+      "id": 142,
+      "name": "White Dynasty Wall",
+      "argb": "#FFDED8CA"
+    },
+    {
+      "id": 143,
+      "name": "Blue Dynasty Wall",
+      "argb": "#FF5A7069"
+    },
+    {
+      "id": 144,
+      "name": "Arcane Rune Wall",
+      "argb": "#FF3E1C57"
+    },
+    {
+      "id": 145,
+      "name": "Iron Fence",
+      "argb": "#FF909090"
+    },
+    {
+      "id": 146,
+      "name": "Copper Plating Wall",
+      "argb": "#FF783B13"
+    },
+    {
+      "id": 147,
+      "name": "Stone Slab Wall",
+      "argb": "#FF3B3B3B"
+    },
+    {
+      "id": 148,
+      "name": "Sail",
+      "argb": "#FFE5DAA1"
+    },
+    {
+      "id": 149,
+      "name": "Boreal Wood Wall",
+      "argb": "#FF493B32"
+    },
+    {
+      "id": 150,
+      "name": "Boreal Wood Fence",
+      "argb": "#FF493B32"
+    },
+    {
+      "id": 151,
+      "name": "Palm Wood Wall",
+      "argb": "#FF664B22"
+    },
+    {
+      "id": 152,
+      "name": "Palm Wood Fence",
+      "argb": "#FF664B22"
+    },
+    {
+      "id": 153,
+      "name": "Amber Gemspark Wall",
+      "argb": "#FFFF914F"
+    },
+    {
+      "id": 154,
+      "name": "Amethyst Gemspark Wall",
+      "argb": "#FFDD4FFF"
+    },
+    {
+      "id": 155,
+      "name": "Diamond Gemspark Wall",
+      "argb": "#FFF0F0F7"
+    },
+    {
+      "id": 156,
+      "name": "Emerald Gemspark Wall",
+      "argb": "#FF4FFF59"
+    },
+    {
+      "id": 157,
+      "name": "Offline Amber Gemspark Wall",
+      "argb": "#FF9A5331"
+    },
+    {
+      "id": 158,
+      "name": "Offline Amethyst Gemspark Wall",
+      "argb": "#FF6B319A"
+    },
+    {
+      "id": 159,
+      "name": "Offline Diamond Gemspark Wall",
+      "argb": "#FF555976"
+    },
+    {
+      "id": 160,
+      "name": "Offline Emerald Gemspark Wall",
+      "argb": "#FF319A44"
+    },
+    {
+      "id": 161,
+      "name": "Offline Ruby Gemspark Wall",
+      "argb": "#FF9A314D"
+    },
+    {
+      "id": 162,
+      "name": "Offline Sapphire Gemspark Wall",
+      "argb": "#FF31319A"
+    },
+    {
+      "id": 163,
+      "name": "Offline Topaz Gemspark Wall",
+      "argb": "#FF9A9431"
+    },
+    {
+      "id": 164,
+      "name": "Ruby Gemspark Wall",
+      "argb": "#FFFF4F4F"
+    },
+    {
+      "id": 165,
+      "name": "Sapphire Gemspark Wall",
+      "argb": "#FF4F66FF"
+    },
+    {
+      "id": 166,
+      "name": "Topaz Gemspark Wall",
+      "argb": "#FFFAFF4F"
+    },
+    {
+      "id": 167,
+      "name": "Tin Plating Wall",
+      "argb": "#FF464433"
+    },
+    {
+      "id": 168,
+      "name": "Confetti Wall",
+      "argb": "#FF546154"
+    },
+    {
+      "id": 169,
+      "name": "Midnight Confetti Wall",
+      "argb": "#FF050505"
+    },
+    {
+      "id": 170,
+      "name": "Cave Dirt Wall (natural)",
+      "argb": "#FF3B2716"
+    },
+    {
+      "id": 171,
+      "name": "Rough Dirt Wall (natural)",
+      "argb": "#FF3B2716"
+    },
+    {
+      "id": 172,
+      "name": "Honeyfall Wall",
+      "argb": "#FFA36000"
+    },
+    {
+      "id": 173,
+      "name": "Chlorophyte Brick Wall",
+      "argb": "#FF5EA32E"
+    },
+    {
+      "id": 174,
+      "name": "Crimtane Brick Wall",
+      "argb": "#FF75203B"
+    },
+    {
+      "id": 175,
+      "name": "Shroomite Plating Wall",
+      "argb": "#FF140BCB"
+    },
+    {
+      "id": 176,
+      "name": "Martian Conduit Wall",
+      "argb": "#FF4A4558"
+    },
+    {
+      "id": 177,
+      "name": "Hellstone Brick Wall",
+      "argb": "#FF3C1E1E"
+    },
+    {
+      "id": 178,
+      "name": "Marble Wall (natural)",
+      "argb": "#FF6F7587"
+    },
+    {
+      "id": 179,
+      "name": "Smooth Marble Wall",
+      "argb": "#FF6F7587"
+    },
+    {
+      "id": 180,
+      "name": "Granite Wall (natural)",
+      "argb": "#FF191736"
+    },
+    {
+      "id": 181,
+      "name": "Smooth Granite Wall",
+      "argb": "#FF191736"
+    },
+    {
+      "id": 182,
+      "name": "Meteorite Brick Wall",
+      "argb": "#FF4A4781"
+    },
+    {
+      "id": 183,
+      "name": "Marble Wall",
+      "argb": "#FF6F7587"
+    },
+    {
+      "id": 184,
+      "name": "Granite Wall",
+      "argb": "#FF191736"
+    },
+    {
+      "id": 185,
+      "name": "Craggy Stone Wall (natural)",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 186,
+      "name": "Crystal Block Wall",
+      "argb": "#FF260942"
+    },
+    {
+      "id": 187,
+      "name": "Treacherous Sandstone Wall",
+      "argb": "#FF955033"
+    },
+    {
+      "id": 188,
+      "name": "Corrupt Growth Wall (natural)",
+      "argb": "#FF523F50"
+    },
+    {
+      "id": 189,
+      "name": "Corrupt Mass Wall (natural)",
+      "argb": "#FF413D4D"
+    },
+    {
+      "id": 190,
+      "name": "Corrupt Pustule Wall (natural)",
+      "argb": "#FF40415C"
+    },
+    {
+      "id": 191,
+      "name": "Corrupt Tendril Wall (natural)",
+      "argb": "#FF4C3554"
+    },
+    {
+      "id": 192,
+      "name": "Crimson Crust Wall (natural)",
+      "argb": "#FF904334"
+    },
+    {
+      "id": 193,
+      "name": "Crimson Scab Wall (natural)",
+      "argb": "#FF953030"
+    },
+    {
+      "id": 194,
+      "name": "Crimson Teeth Wall (natural)",
+      "argb": "#FF6F2024"
+    },
+    {
+      "id": 195,
+      "name": "Crimson Blister Wall (natural)",
+      "argb": "#FF933037"
+    },
+    {
+      "id": 196,
+      "name": "Layered Dirt Wall (natural)",
+      "argb": "#FF614333"
+    },
+    {
+      "id": 197,
+      "name": "Crumbling Dirt Wall (natural)",
+      "argb": "#FF70503E"
+    },
+    {
+      "id": 198,
+      "name": "Cracked Dirt Wall (natural)",
+      "argb": "#FF583D2E"
+    },
+    {
+      "id": 199,
+      "name": "Wavy Dirt Wall (natural)",
+      "argb": "#FF7F5E4C"
+    },
+    {
+      "id": 200,
+      "name": "Hallowed Prism Wall (natural)",
+      "argb": "#FF8F327B"
+    },
+    {
+      "id": 201,
+      "name": "Hallowed Cavern Wall (natural)",
+      "argb": "#FF887883"
+    },
+    {
+      "id": 202,
+      "name": "Hallowed Shard Wall (natural)",
+      "argb": "#FFDB5C8F"
+    },
+    {
+      "id": 203,
+      "name": "Hallowed Crystalline Wall (natural)",
+      "argb": "#FF714096"
+    },
+    {
+      "id": 204,
+      "name": "Lichen Stone Wall (natural)",
+      "argb": "#FF4A433C"
+    },
+    {
+      "id": 205,
+      "name": "Leafy Jungle Wall (natural)",
+      "argb": "#FF3C4E3B"
+    },
+    {
+      "id": 206,
+      "name": "Ivy Stone Wall (natural)",
+      "argb": "#FF003615"
+    },
+    {
+      "id": 207,
+      "name": "Jungle Vine Wall (natural)",
+      "argb": "#FF4A6148"
+    },
+    {
+      "id": 208,
+      "name": "Ember Wall (natural)",
+      "argb": "#FF282523"
+    },
+    {
+      "id": 209,
+      "name": "Cinder Wall (natural)",
+      "argb": "#FF4D3F42"
+    },
+    {
+      "id": 210,
+      "name": "Magma Wall (natural)",
+      "argb": "#FF6F0606"
+    },
+    {
+      "id": 211,
+      "name": "Smouldering Stone Wall (natural)",
+      "argb": "#FF58433B"
+    },
+    {
+      "id": 212,
+      "name": "Worn Stone Wall (natural)",
+      "argb": "#FF585750"
+    },
+    {
+      "id": 213,
+      "name": "Stalactite Stone Wall (natural)",
+      "argb": "#FF474743"
+    },
+    {
+      "id": 214,
+      "name": "Mottled Stone Wall (natural)",
+      "argb": "#FF4C343C"
+    },
+    {
+      "id": 215,
+      "name": "Fractured Stone Wall (natural)",
+      "argb": "#FF59303B"
+    },
+    {
+      "id": 216,
+      "name": "Treacherous Hardened Sand Wall",
+      "argb": "#FF9E6440"
+    },
+    {
+      "id": 217,
+      "name": "Treacherous Hardened Ebonsand Wall",
+      "argb": "#FF3E2D4B"
+    },
+    {
+      "id": 218,
+      "name": "Treacherous Hardened Crimsand Wall",
+      "argb": "#FF390E0C"
+    },
+    {
+      "id": 219,
+      "name": "Treacherous Hardened Pearlsand Wall",
+      "argb": "#FF604885"
+    },
+    {
+      "id": 220,
+      "name": "Treacherous Ebonsandstone Wall",
+      "argb": "#FF433750"
+    },
+    {
+      "id": 221,
+      "name": "Treacherous Crimsandstone Wall",
+      "argb": "#FF40251D"
+    },
+    {
+      "id": 222,
+      "name": "Treacherous Pearlsandstone Wall",
+      "argb": "#FF46335B"
+    },
+    {
+      "id": 223,
+      "name": "Desert Fossil Wall (natural)",
+      "argb": "#FF331204"
+    },
+    {
+      "id": 224,
+      "name": "Luminite Brick Wall",
+      "argb": "#FF393734"
+    },
+    {
+      "id": 225,
+      "name": "Cog Wall",
+      "argb": "#FF444444"
+    },
+    {
+      "id": 226,
+      "name": "Sandfall Wall",
+      "argb": "#FF948A4A"
+    },
+    {
+      "id": 227,
+      "name": "Snowfall Wall",
+      "argb": "#FF5F89BF"
+    },
+    {
+      "id": 228,
+      "name": "Silly Pink Balloon Wall",
+      "argb": "#FFA0024B"
+    },
+    {
+      "id": 229,
+      "name": "Silly Purple Balloon Wall",
+      "argb": "#FF6437A4"
+    },
+    {
+      "id": 230,
+      "name": "Silly Green Balloon Wall",
+      "argb": "#FF007565"
+    },
+    {
+      "id": 231,
+      "name": "Iron Brick Wall",
+      "argb": "#FF6E5A4E"
+    },
+    {
+      "id": 232,
+      "name": "Lead Brick Wall",
+      "argb": "#FF2F454B"
+    },
+    {
+      "id": 233,
+      "name": "Lesion Block Wall",
+      "argb": "#FF5B4346"
+    },
+    {
+      "id": 234,
+      "name": "Crimstone Brick Wall",
+      "argb": "#FF3C2427"
+    },
+    {
+      "id": 235,
+      "name": "Smooth Sandstone Wall",
+      "argb": "#FF8C4B30"
+    },
+    {
+      "id": 236,
+      "name": "Spider Nest Wall",
+      "argb": "#FF7F312C"
+    },
+    {
+      "id": 237,
+      "name": "Solar Brick Wall",
+      "argb": "#FFC82C12"
+    },
+    {
+      "id": 238,
+      "name": "Vortex Brick Wall",
+      "argb": "#FF185D42"
+    },
+    {
+      "id": 239,
+      "name": "Nebula Brick Wall",
+      "argb": "#FFA057EA"
+    },
+    {
+      "id": 240,
+      "name": "Stardust Brick Wall",
+      "argb": "#FF066AFF"
+    },
+    {
+      "id": 241,
+      "name": "Orange Stained Glass",
+      "argb": "#FF925F35"
+    },
+    {
+      "id": 242,
+      "name": "Gold Starry Wall",
+      "argb": "#FF050505"
+    },
+    {
+      "id": 243,
+      "name": "Blue Starry Wall",
+      "argb": "#FF050505"
+    },
+    {
+      "id": 244,
+      "name": "Living Wood Wall (natural)",
+      "argb": "#FF3F271A"
+    },
+    {
+      "id": 245,
+      "name": "Wrought Iron Fence",
+      "argb": "#FF666666"
+    },
+    {
+      "id": 246,
+      "name": "Ebonstone Wall",
+      "argb": "#FF3D3A4E"
+    },
+    {
+      "id": 247,
+      "name": "Mud Wall",
+      "argb": "#FF342B2D"
+    },
+    {
+      "id": 248,
+      "name": "Pearlstone Wall",
+      "argb": "#FF515465"
+    },
+    {
+      "id": 249,
+      "name": "Snow Wall",
+      "argb": "#FF556667"
+    },
+    {
+      "id": 250,
+      "name": "Amethyst Stone Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 251,
+      "name": "Topaz Stone Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 252,
+      "name": "Sapphire Stone Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 253,
+      "name": "Emerald Stone Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 254,
+      "name": "Ruby Stone Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 255,
+      "name": "Diamond Stone Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 256,
+      "name": "Green Mossy Wall",
+      "argb": "#FF283832"
+    },
+    {
+      "id": 257,
+      "name": "Brown Mossy Wall",
+      "argb": "#FF313024"
+    },
+    {
+      "id": 258,
+      "name": "Red Mossy Wall",
+      "argb": "#FF2B2120"
+    },
+    {
+      "id": 259,
+      "name": "Blue Mossy Wall",
+      "argb": "#FF1F2831"
+    },
+    {
+      "id": 260,
+      "name": "Purple Mossy Wall",
+      "argb": "#FF302334"
+    },
+    {
+      "id": 261,
+      "name": "Rocky Dirt Wall",
+      "argb": "#FF583D2E"
+    },
+    {
+      "id": 262,
+      "name": "Old Stone Wall",
+      "argb": "#FF37271A"
+    },
+    {
+      "id": 263,
+      "name": "Spider Wall",
+      "argb": "#FF27211A"
+    },
+    {
+      "id": 264,
+      "name": "Corrupt Grass Wall",
+      "argb": "#FF2B2A44"
+    },
+    {
+      "id": 265,
+      "name": "Hallowed Grass Wall",
+      "argb": "#FF1E4650"
+    },
+    {
+      "id": 266,
+      "name": "Ice Wall",
+      "argb": "#FF4E6987"
+    },
+    {
+      "id": 267,
+      "name": "Obsidian Wall",
+      "argb": "#FF332F60"
+    },
+    {
+      "id": 268,
+      "name": "Crimson Grass Wall",
+      "argb": "#FF653333"
+    },
+    {
+      "id": 269,
+      "name": "Crimstone Wall",
+      "argb": "#FF3E2629"
+    },
+    {
+      "id": 270,
+      "name": "Cave Dirt Wall",
+      "argb": "#FF3B2716"
+    },
+    {
+      "id": 271,
+      "name": "Rough Dirt Wall",
+      "argb": "#FF3B2716"
+    },
+    {
+      "id": 272,
+      "name": "Marble Wall (unused)",
+      "argb": "#FF6F7587"
+    },
+    {
+      "id": 273,
+      "name": "Granite Wall (unused)",
+      "argb": "#FF191736"
+    },
+    {
+      "id": 274,
+      "name": "Craggy Stone Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 275,
+      "name": "Sandstone Wall",
+      "argb": "#FF955033"
+    },
+    {
+      "id": 276,
+      "name": "Corrupt Growth Wall",
+      "argb": "#FF523F50"
+    },
+    {
+      "id": 277,
+      "name": "Corrupt Mass Wall",
+      "argb": "#FF413D4D"
+    },
+    {
+      "id": 278,
+      "name": "Corrupt Pustule Wall",
+      "argb": "#FF40415C"
+    },
+    {
+      "id": 279,
+      "name": "Corrupt Tendril Wall",
+      "argb": "#FF4C3554"
+    },
+    {
+      "id": 280,
+      "name": "Crimson Crust Wall",
+      "argb": "#FF904334"
+    },
+    {
+      "id": 281,
+      "name": "Crimson Scab Wall",
+      "argb": "#FF953030"
+    },
+    {
+      "id": 282,
+      "name": "Crimson Teeth Wall",
+      "argb": "#FF6F2024"
+    },
+    {
+      "id": 283,
+      "name": "Crimson Blister Wall",
+      "argb": "#FF933037"
+    },
+    {
+      "id": 284,
+      "name": "Layered Dirt Wall",
+      "argb": "#FF614333"
+    },
+    {
+      "id": 285,
+      "name": "Crumbling Dirt Wall",
+      "argb": "#FF70503E"
+    },
+    {
+      "id": 286,
+      "name": "Cracked Dirt Wall",
+      "argb": "#FF583D2E"
+    },
+    {
+      "id": 287,
+      "name": "Wavy Dirt Wall",
+      "argb": "#FF7F5E4C"
+    },
+    {
+      "id": 288,
+      "name": "Hallowed Prism Wall",
+      "argb": "#FF8F327B"
+    },
+    {
+      "id": 289,
+      "name": "Hallowed Cavern Wall",
+      "argb": "#FF887883"
+    },
+    {
+      "id": 290,
+      "name": "Hallowed Shard Wall",
+      "argb": "#FFDB5C8F"
+    },
+    {
+      "id": 291,
+      "name": "Hallowed Crystalline Wall",
+      "argb": "#FF714096"
+    },
+    {
+      "id": 292,
+      "name": "Lichen Stone Wall",
+      "argb": "#FF4A433C"
+    },
+    {
+      "id": 293,
+      "name": "Leafy Jungle Wall",
+      "argb": "#FF3C4E3B"
+    },
+    {
+      "id": 294,
+      "name": "Ivy Stone Wall",
+      "argb": "#FF003615"
+    },
+    {
+      "id": 295,
+      "name": "Jungle Vine Wall",
+      "argb": "#FF4A6148"
+    },
+    {
+      "id": 296,
+      "name": "Ember Wall",
+      "argb": "#FF282523"
+    },
+    {
+      "id": 297,
+      "name": "Cinder Wall",
+      "argb": "#FF4D3F42"
+    },
+    {
+      "id": 298,
+      "name": "Magma Wall",
+      "argb": "#FF6F0606"
+    },
+    {
+      "id": 299,
+      "name": "Smouldering Stone Wall",
+      "argb": "#FF58433B"
+    },
+    {
+      "id": 300,
+      "name": "Worn Stone Wall",
+      "argb": "#FF585750"
+    },
+    {
+      "id": 301,
+      "name": "Stalactite Stone Wall",
+      "argb": "#FF474743"
+    },
+    {
+      "id": 302,
+      "name": "Mottled Stone Wall",
+      "argb": "#FF4C343C"
+    },
+    {
+      "id": 303,
+      "name": "Fractured Stone Wall",
+      "argb": "#FF59303B"
+    },
+    {
+      "id": 304,
+      "name": "Hardened Sand Wall",
+      "argb": "#FF9E6440"
+    },
+    {
+      "id": 305,
+      "name": "Hardened Ebonsand Wall",
+      "argb": "#FF3E2D4B"
+    },
+    {
+      "id": 306,
+      "name": "Hardened Crimsand Wall",
+      "argb": "#FF390E0C"
+    },
+    {
+      "id": 307,
+      "name": "Hardened Pearlsand Wall",
+      "argb": "#FF604885"
+    },
+    {
+      "id": 308,
+      "name": "Ebonsandstone Wall",
+      "argb": "#FF433750"
+    },
+    {
+      "id": 309,
+      "name": "Crimsandstone Wall",
+      "argb": "#FF40251D"
+    },
+    {
+      "id": 310,
+      "name": "Pearlsandstone Wall",
+      "argb": "#FF46335B"
+    },
+    {
+      "id": 311,
+      "name": "Desert Fossil Wall",
+      "argb": "#FF331204"
+    },
+    {
+      "id": 312,
+      "name": "Bamboo Wall",
+      "argb": "#FF4E6E33"
+    },
+    {
+      "id": 313,
+      "name": "Large Bamboo Wall",
+      "argb": "#FF4E6E33"
+    },
+    {
+      "id": 314,
+      "name": "Amber Stone Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 315,
+      "name": "Bamboo Fence",
+      "argb": "#FFB5E61D"
+    },
+    {
+      "id": 316,
+      "name": "Ash Wood Wall",
+      "argb": "#FF7D6464"
+    },
+    {
+      "id": 317,
+      "name": "Ash Wood Fence",
+      "argb": "#FF8F7579"
+    },
+    {
+      "id": 318,
+      "name": "Echo Wall",
+      "argb": "#FF060622"
+    },
+    {
+      "id": 319,
+      "name": "Reef Wall",
+      "argb": "#FF69336C"
+    },
+    {
+      "id": 320,
+      "name": "Poo Wall",
+      "argb": "#FF4B1E0F"
+    },
+    {
+      "id": 321,
+      "name": "Aetherium Wall",
+      "argb": "#FF5B6C82"
+    },
+    {
+      "id": 322,
+      "name": "Aetherium Brick Wall",
+      "argb": "#FF5B6C82"
+    },
+    {
+      "id": 323,
+      "name": "Lunar Rust Brick Wall",
+      "argb": "#FF371921"
+    },
+    {
+      "id": 324,
+      "name": "Dark Celestial Brick Wall",
+      "argb": "#FF3C3791"
+    },
+    {
+      "id": 325,
+      "name": "Astra Brick Wall",
+      "argb": "#FF0A0532"
+    },
+    {
+      "id": 326,
+      "name": "Cosmic Ember Brick Wall",
+      "argb": "#FF1E694B"
+    },
+    {
+      "id": 327,
+      "name": "Cryocore Brick Wall",
+      "argb": "#FF052D37"
+    },
+    {
+      "id": 328,
+      "name": "Mercury Brick Wall",
+      "argb": "#FF141923"
+    },
+    {
+      "id": 329,
+      "name": "Star Royale Brick Wall",
+      "argb": "#FF0F0A32"
+    },
+    {
+      "id": 330,
+      "name": "Heavenforge Brick Wall",
+      "argb": "#FF99A4BB"
+    },
+    {
+      "id": 331,
+      "name": "Ancient Blue Brick Wall",
+      "argb": "#FF1B1F2A"
+    },
+    {
+      "id": 332,
+      "name": "Ancient Green Brick Wall",
+      "argb": "#FF1F271A"
+    },
+    {
+      "id": 333,
+      "name": "Ancient Pink Brick Wall",
+      "argb": "#FF291C24"
+    },
+    {
+      "id": 334,
+      "name": "Ancient Gold Brick Wall",
+      "argb": "#FF4A3E0C"
+    },
+    {
+      "id": 335,
+      "name": "Ancient Silver Brick Wall",
+      "argb": "#FF2E383B"
+    },
+    {
+      "id": 336,
+      "name": "Ancient Copper Brick Wall",
+      "argb": "#FF4B200B"
+    },
+    {
+      "id": 337,
+      "name": "Ancient Obsidian Brick Wall",
+      "argb": "#FF0F0F0F"
+    },
+    {
+      "id": 338,
+      "name": "Ancient Hellstone Brick Wall",
+      "argb": "#FF432525"
+    },
+    {
+      "id": 339,
+      "name": "Ancient Cobalt Brick Wall",
+      "argb": "#FF0B233E"
+    },
+    {
+      "id": 340,
+      "name": "Ancient Mythril Brick Wall",
+      "argb": "#FF153F46"
+    },
+    {
+      "id": 341,
+      "name": "Lava Moss Brick Wall",
+      "argb": "#FF642801"
+    },
+    {
+      "id": 342,
+      "name": "Argon Moss Brick Wall",
+      "argb": "#FF5C1E48"
+    },
+    {
+      "id": 343,
+      "name": "Krypton Moss Brick Wall",
+      "argb": "#FF2A5101"
+    },
+    {
+      "id": 344,
+      "name": "Xenon Moss Brick Wall",
+      "argb": "#FF01516D"
+    },
+    {
+      "id": 345,
+      "name": "Neon Moss Brick Wall",
+      "argb": "#FF381661"
+    },
+    {
+      "id": 346,
+      "name": "Helium Moss Brick Wall",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 347,
+      "name": "Shimmerfall Wall",
+      "argb": "#FF644182"
+    },
+    {
+      "id": 348,
+      "name": "Fallen Star Wall",
+      "argb": "#FF784B4B"
+    },
+    {
+      "id": 349,
+      "name": "Wall_349",
+      "argb": "#FF343434"
+    },
+    {
+      "id": 350,
+      "name": "Wall_350",
+      "argb": "#FF00FF00"
+    },
+    {
+      "id": 351,
+      "name": "Feywood Wall",
+      "argb": "#FF503A28"
+    },
+    {
+      "id": 352,
+      "name": "Hallowed Brick Wall",
+      "argb": "#FF76640A"
+    },
+    {
+      "id": 353,
+      "name": "Pine Tree Wall",
+      "argb": "#FF0E3723"
+    },
+    {
+      "id": 354,
+      "name": "Easter Wall",
+      "argb": "#FF784150"
+    },
+    {
+      "id": 355,
+      "name": "Gothic Brick Wall",
+      "argb": "#FF212621"
+    },
+    {
+      "id": 356,
+      "name": "Flinx Fur Wall",
+      "argb": "#FF69556C"
+    },
+    {
+      "id": 357,
+      "name": "Jellyfish Wall",
+      "argb": "#FF2D3F76"
+    },
+    {
+      "id": 358,
+      "name": "Pine Wood Wall",
+      "argb": "#FF502D19"
+    },
+    {
+      "id": 359,
+      "name": "Harpy Wall",
+      "argb": "#FF0D4766"
+    },
+    {
+      "id": 360,
+      "name": "Crescent Wall",
+      "argb": "#FF495D74"
+    },
+    {
+      "id": 361,
+      "name": "Librarian Wall",
+      "argb": "#FF353430"
+    },
+    {
+      "id": 362,
+      "name": "Spike Wall",
+      "argb": "#FF3C3936"
+    },
+    {
+      "id": 363,
+      "name": "Office Wall",
+      "argb": "#FF3D270B"
+    },
+    {
+      "id": 364,
+      "name": "Forbidden Wall",
+      "argb": "#FF74590E"
+    },
+    {
+      "id": 365,
+      "name": "Aquarium Wall",
+      "argb": "#FF013967"
+    },
+    {
+      "id": 366,
+      "name": "Boulder Wall",
+      "argb": "#FF3D3D3D"
+    }
+  ],
+  "liquids": [
+    {
+      "kind": "Water",
+      "argb": "#FF093DBF"
+    },
+    {
+      "kind": "Lava",
+      "argb": "#FFFD2003"
+    },
+    {
+      "kind": "Honey",
+      "argb": "#FFFEC214"
+    },
+    {
+      "kind": "Shimmer",
+      "argb": "#FFA17FFF"
+    }
+  ],
+  "sky": [
+    {
+      "depth": 0.0,
+      "argb": "#FF000000"
+    },
+    {
+      "depth": 1.0,
+      "argb": "#FF000000"
+    }
+  ],
+  "markers": {
+    "chest": {
+      "argb": "#FFFFD21F",
+      "outlineArgb": "#FF101010",
+      "outlinePixels": 1,
+      "radiusByScale": {
+        "1": 1,
+        "2": 2
+      }
+    },
+    "pot": {
+      "argb": "#FFFF8C1A",
+      "outlineArgb": "#FF101010",
+      "outlinePixels": 1,
+      "radiusByScale": {
+        "1": 1,
+        "2": 2
+      }
+    },
+    "ore": {
+      "outlineArgb": "#FF101010",
+      "outlinePixels": 1,
+      "radiusByScale": {
+        "1": 0,
+        "2": 1
+      }
+    }
+  },
+  "legend": {
+    "backgroundArgb": "#FF111820",
+    "textArgb": "#FFF2F6FA",
+    "mutedTextArgb": "#FF9FB1C3",
+    "fontFamily": "sans-serif",
+    "fontSizePx": 16,
+    "paddingPx": 8,
+    "swatchGapPx": 6,
+    "entryGapPx": 18,
+    "rowGapPx": 5,
+    "swatchRadiusPx": 5,
+        "noteText": "地形颜色为近似值。"
+  },
+  "fallback": {
+    "tileArgb": "#FF808080",
+    "wallArgb": "#FF3A3A3A",
+    "liquidArgb": "#FF093DBF",
+    "skyArgb": "#FF000000"
+  }
+}
